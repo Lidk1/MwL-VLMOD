@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_131_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.666464632741244, 1788.669067, 298.563324, 1919.0, 384.738464, 1.269281, 1.822831, 4.233452, 19.8074941274, -3.36619757731, 46.2580567845, 3.07103882433, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_131_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "objectName : car",
+                "distance : 74.4 m"
+            ],
+            "public_description": "Vehicles, which are facing me and identified as cars, are located within approximately 74.4 meters, and have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8110917921891392, 82.137024, 301.544556, 193.169357, 372.473267, 1.118033, 1.580064, 4.226029, -21.1017964741, -4.3914173592, 55.8445976285, 1.44981049421, 'black']",
+                "['car', 0, 0, 1.7062355543106824, 265.807251, 267.781677, 344.314758, 330.280151, 1.232504, 1.562084, 4.232195, -19.6406782038, -6.19918834423, 65.0551911492, 1.41302928428, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_131_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and not occluded, have a length of approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.4969540690848482, 726.105225, 190.317444, 767.360535, 238.828003, 1.592929, 1.362073, 4.597204, -9.63459782176, -12.6596033426, 95.6203538632, -1.59737401125, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_241_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars with no occlusion, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.580341241260629, 1102.618042, 598.456665, 1312.580811, 796.028076, 0.681694, 1.553243, 4.179781, 2.45789874892, 1.29041363895, 22.1080069199, 4.69106340719, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_241_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing me",
+                "distance : 100.9 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing me, partially occluded, and located within approximately 100 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6238095910453059, 731.443909, 133.833817, 776.070984, 169.613526, 1.231317, 1.763523, 4.240845, -9.06975268072, -17.8997536939, 98.6409453342, 1.53212026137, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_241_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "distance : 99.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, are located within approximately 100 meters, and have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5678532082158034, 853.119995, 551.718933, 1017.354919, 733.484863, 0.688642, 1.602304, 4.376994, -0.200599282598, 0.812543990714, 23.5290914276, -1.57637858724, 'white']",
+                "['car', 0, 0, 2.8244244270054484, 1589.232178, 170.497894, 1735.876709, 231.052322, 1.673468, 1.841679, 4.071343, 23.0559387104, -11.0234166201, 71.2218434132, 3.13749821987, 'yellow-orange']",
+                "['car', 0, 0, 4.580341241260629, 1102.618042, 598.456665, 1312.580811, 796.028076, 0.681694, 1.553243, 4.179781, 2.45789874892, 1.29041363895, 22.1080069199, 4.69106340719, 'white']",
+                "['car', 0, 0, 1.6570284330356653, 654.260071, 130.089951, 706.235718, 173.492737, 1.519585, 1.896299, 4.296878, -12.2117851166, -17.4939942308, 97.2571222908, 1.53212026137, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_28_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "objectName : car",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene and are not occluded, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7308092562514177, 564.604187, 189.024155, 625.972412, 236.272049, 1.369502, 1.667238, 4.356735, -15.7579802875, -11.6925173595, 87.5211085887, 1.55267004915, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_28_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "place : bottom",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the bottom of the scene, are cars with a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.641662900945255, 973.587341, 761.724365, 1222.422851, 1039.040527, 0.498987, 1.738934, 4.474044, 0.786168912651, 2.92735685687, 18.3225788138, 4.68454370948, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_28_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : white",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located in the top left area, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.104590845564936, 254.835052, 167.660721, 472.728027, 285.356171, 2.728055, 1.798311, 10.408971, -20.6520985992, -8.65284081454, 73.2709809942, 1.82985895922, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

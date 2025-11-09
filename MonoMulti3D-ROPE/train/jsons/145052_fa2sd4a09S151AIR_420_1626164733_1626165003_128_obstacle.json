@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_128_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : van",
+                "occlusion : no occluded",
+                "distance : 134.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are vans that are not occluded, appear white and are located within approximately 134.7 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.798260505252728, 1637.522583, 236.543213, 1858.1604, 328.835846, 2.264342, 1.974434, 5.510841, 22.4669466902, -6.78803064681, 63.267437591, 3.13948104875, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_128_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.67360469892315, 1004.779602, 144.423889, 1033.825073, 170.21112, 1.540496, 1.935327, 4.679012, 3.61107634453, -27.8707198363, 159.95305611, 4.69617671558, 'white']",
+                "['van', 0, 0, 2.798260505252728, 1637.522583, 236.543213, 1858.1604, 328.835846, 2.264342, 1.974434, 5.510841, 22.4669466902, -6.78803064681, 63.267437591, 3.13948104875, 'white']",
+                "['car', 0, 0, 0.48051249301754784, 1092.991089, 274.709229, 1285.169922, 376.669922, 1.84899, 1.818713, 4.190135, 5.24652621914, -4.7144813663, 52.6022678417, 0.579923261848, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_128_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.67360469892315, 1004.779602, 144.423889, 1033.825073, 170.21112, 1.540496, 1.935327, 4.679012, 3.61107634453, -27.8707198363, 159.95305611, 4.69617671558, 'white']",
+                "['van', 0, 0, -1.1831782004431177, 1576.212402, 423.948761, 1807.632202, 596.244751, 1.610903, 1.56251, 4.701458, 10.9712970189, -0.179299498121, 33.0740750197, -0.862881305456, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

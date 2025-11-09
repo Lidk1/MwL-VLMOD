@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_269_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : center",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "distance : 45.2 m"
+            ],
+            "public_description": "Vehicles, which are located at the center, facing sideways towards me, not occluded, and within approximately 45 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.07360168632289053, 968.938538, 345.157654, 1205.083496, 459.215027, 1.738168, 1.918214, 4.307768, 2.15553159366, -2.20095723152, 41.4323984757, -0.0216232809204, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_269_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : side facing me",
+                "appearance : white",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, white in appearance, and not occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.1560784274419931, 557.774292, 341.432373, 780.679871, 428.241119, 1.326468, 2.181512, 4.207854, -6.10462218848, -2.98067193207, 44.715738809, 0.0203965593143, 'white']",
+                "['car', 0, 0, 2.7969009405714496, 1656.294922, 259.578278, 1812.562866, 315.994965, 1.384469, 1.927925, 3.968729, 23.1889365254, -7.45322339922, 66.2572367963, 3.13356101875, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_269_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 45.2 m",
+                "place : center",
+                "facing_direction : side facing me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are located approximately 45 meters away in the center of the scene and are side-facing me, are vans with a width ranging from about 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.07360168632289053, 968.938538, 345.157654, 1205.083496, 459.215027, 1.738168, 1.918214, 4.307768, 2.15553159366, -2.20095723152, 41.4323984757, -0.0216232809204, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_250_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : van",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are vans and partially occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.8896184112403893, 132.582016, 265.820587, 250.677368, 352.344177, 1.558921, 1.305168, 4.589805, -18.8774022492, -5.21624185626, 66.4251567544, 1.61272804952, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_250_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : side facing me",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are side facing me and located on the left, have a height ranging approximately between 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.291727834155818, 0.0, 350.985504, 242.713181, 469.165558, 1.617851, 2.10516, 5.374752, -15.9461467776, -1.93133618068, 48.997672755, 2.97709167036, 'red']",
+                "['van', 0, 1, -0.3778426709416908, 264.360687, 347.276245, 569.13501, 482.877441, 1.663473, 1.953042, 4.632662, -9.49833109991, -1.73311356242, 46.9488529355, -0.577460618204, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_250_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 1, 0, 3.291727834155818, 0.0, 350.985504, 242.713181, 469.165558, 1.617851, 2.10516, 5.374752, -15.9461467776, -1.93133618068, 48.997672755, 2.97709167036, 'red']",
+                "['van', 0, 0, -0.024555673414905138, 466.890167, 389.542175, 824.490112, 544.89093, 1.805847, 1.969552, 5.123501, -4.91952973491, -0.605557655005, 41.0768277337, -0.143752052019, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

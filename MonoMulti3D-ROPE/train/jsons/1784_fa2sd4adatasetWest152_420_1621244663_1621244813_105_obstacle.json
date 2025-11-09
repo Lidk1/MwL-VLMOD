@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_105_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are located at the center of the scene, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.50118309402824, 723.402222, 591.081116, 896.471985, 751.238404, 0.933476, 1.757024, 4.257553, -2.11438330916, 1.48026664698, 33.0807455934, -1.56501209965, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_105_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles which are facing away from me, have a black appearance, and are located at the top, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 4.638165489487368, 1175.822266, 187.790421, 1231.56836, 229.906434, 1.514295, 2.131238, 4.251181, 9.30747125863, -14.7157920343, 121.914449108, 4.71436196654, 'black']",
+                "['car', 0, 1, 4.668581933834393, 989.94342, 143.194214, 1023.767517, 176.799027, 1.901339, 2.034861, 4.225984, 0.93567573145, -25.054540588, 180.964692808, 4.67375237553, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_105_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 70.8 m",
+                "place : top",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located approximately 70.8 meters away, positioned at the top, facing away from me, and not occluded, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5521600731865712, 966.919189, 305.186188, 1049.454223, 395.809418, 1.56948, 1.841898, 4.247503, 0.400779028464, -4.27698617095, 64.4916567163, -1.54594572098, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

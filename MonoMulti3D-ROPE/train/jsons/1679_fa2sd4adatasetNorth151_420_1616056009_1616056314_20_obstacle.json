@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_20_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a height ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6272880158603436, 631.47052, 129.086441, 669.764221, 167.313583, 1.907024, 1.963109, 4.289531, -17.2071245487, -22.4426251289, 129.940985975, 1.4956314053, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_20_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6082868478366255, 953.973022, 414.790924, 1059.622558, 527.699463, 1.123147, 1.438791, 4.18565, 1.12098506879, -1.09607480345, 38.7282034843, 4.63722369665, 'silver-grey']",
+                "['car', 0, 1, 1.6272880158603436, 631.47052, 129.086441, 669.764221, 167.313583, 1.907024, 1.963109, 4.289531, -17.2071245487, -22.4426251289, 129.940985975, 1.4956314053, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_20_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "appearance : silver-grey",
+                "place : center",
+                "distance : 38.8 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear in silver-grey, are located at the center, and are within approximately 38.8 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6082868478366255, 953.973022, 414.790924, 1059.622558, 527.699463, 1.123147, 1.438791, 4.18565, 1.12098506879, -1.09607480345, 38.7282034843, 4.63722369665, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

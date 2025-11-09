@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_168_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : white",
+                "distance : 133.1 m"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, appear white, and are located within approximately 133 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 1, 0, -0.2596567669920428, 1851.400146, 354.979492, 1919.0, 453.140533, 1.421099, 1.885646, 4.667364, 20.3434347874, -2.49331927991, 43.6480471545, 0.176487647505, 'white']",
+                "['car', 1, 0, 3.063525962548212, 0.0, 237.057938, 110.953003, 294.047882, 1.442481, 1.991041, 5.225425, -31.7133705618, -8.95728060954, 72.9453765318, 2.65342180258, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_168_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.6965553131757699, 944.976746, 306.809937, 1137.589966, 381.260041, 1.115491, 1.230855, 4.896142, 1.62142965782, -4.53842778321, 51.367111384, 0.728110357146, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_168_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top, have a height ranging approximately between 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6353012866974017, 731.951904, 165.692001, 775.301147, 217.712783, 2.06994, 1.768694, 5.40433, -10.6725719673, -16.6875291728, 107.819384261, 1.53663704045, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

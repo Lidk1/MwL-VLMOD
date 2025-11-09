@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_259_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing me, have a width of approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7772593572035469, 279.228088, 271.344452, 371.673889, 353.71698, 1.473693, 1.251904, 4.286084, -15.5644302464, -5.13924217389, 65.997863079, 1.54565876693, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_259_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8066525759969545, 189.048843, 251.617218, 289.279541, 337.275879, 1.679962, 1.409815, 4.368391, -18.682764775, -5.8190390207, 69.9503809273, 1.54565876693, 'black']",
+                "['car', 1, 0, 2.6777255108468023, 1770.353882, 364.843719, 1919.0, 458.419952, 1.296704, 1.850632, 4.39425, 16.868401429, -2.10251995261, 49.8516892089, 3.00400373152, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_259_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, are approximately 1.3 to 1.7 meters in height.",
+            "label_3": [
+                "['car', 1, 1, 2.681526601164938, 1758.262695, 331.637756, 1919.0, 431.816406, 1.538383, 1.803913, 4.769008, 17.7129198841, -2.69642762687, 53.0103417277, 3.00400373152, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

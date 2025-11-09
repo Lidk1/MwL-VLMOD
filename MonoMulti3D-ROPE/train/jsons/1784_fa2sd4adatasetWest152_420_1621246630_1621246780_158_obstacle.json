@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_158_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "occlusion : partially occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top left of the scene, have heights ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7035528055228804, 440.265015, 285.474426, 524.158142, 352.462372, 1.270448, 1.587637, 4.225079, -13.389960443, -5.84616727555, 72.6799913941, 1.52136398878, 'white']",
+                "['car', 0, 1, 1.6577410768101857, 546.929565, 236.987747, 613.792297, 288.418762, 1.239245, 1.735302, 4.551793, -13.3977937665, -9.13938317576, 89.980745783, 1.50993078584, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_158_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : center",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles located at the center of the scene, which are white in appearance, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.05873322178187264, 565.322632, 453.540344, 848.8349, 569.685547, 1.392762, 1.776889, 4.205391, -4.32264190638, -0.28035410009, 42.4571125842, -0.0427291281525, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_158_obstacle.json",
+            "public_properties": [
+                "length : 11.7 to 12.1 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a length of approximately 11.7 to 12.1 meters.",
+            "label_3": [
+                "['bus', 1, 1, 2.746871358645293, 1738.704956, 318.917969, 1919.0, 497.871918, 2.615519, 3.102375, 11.864921, 19.7017885439, -1.60608270607, 49.3614887869, 3.12662991405, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_215_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 2.8 to 3.2 meters in height.",
+            "label_3": [
+                "['truck', 0, 0, -1.5669864184112485, 952.72406, 68.734032, 995.128662, 119.067917, 2.8108, 2.668323, 6.582593, -1.04262021301, -26.5228378952, 145.271273585, -1.5741633522, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_215_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "place : top",
+                "distance : 131.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top of the scene, are approximately within 131.3 meters and identified as cars, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5918560329075313, 821.944275, 112.460381, 855.794312, 141.438492, 1.348289, 1.847682, 4.245645, -8.91196319701, -22.3022163614, 129.053040988, 1.52290890054, 'black']",
+                "['car', 0, 0, 1.6292160516503758, 770.726501, 154.466171, 815.801757, 194.651748, 1.3923, 1.749845, 4.259789, -8.99345286722, -15.1075649148, 100.223230125, 1.53972153328, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_215_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "objectName : bus",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are buses with a white appearance, have a height ranging from approximately 2.8 to 3.2 meters.",
+            "label_3": [
+                "['bus', 0, 1, 4.672663117227786, 1005.077576, 45.930962, 1034.685547, 85.769318, 2.969425, 2.060455, 12.469893, 2.60281811405, -38.0481609834, 193.464587155, 4.68611602419, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

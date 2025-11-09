@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "61832_fa2sd4a2West152_420_1625823527_1625823896_213_obstacle.json",
+            "public_properties": [
+                "length : 3.3 to 3.7 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have lengths ranging from approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.7084616061984381, 96.878578, 357.791321, 256.385536, 426.774262, 1.351947, 1.872259, 3.547495, -21.8986061804, -2.8878590991, 59.8111262801, 0.357490571459, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "61832_fa2sd4a2West152_420_1625823527_1625823896_213_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are approximately 2.7 to 3.1 meters in height.",
+            "label_3": [
+                "['bus', 2, 0, 4.674023753914119, 1674.328979, 429.771271, 1919.0, 1079.0, 2.83078, 2.522269, 11.522899, 7.29721463026, 3.05176272093, 17.8416870685, 5.06226289465, 'white']",
+                "['bus', 2, 0, -1.412232317922958, 1055.282349, 510.846252, 1597.761719, 1079.0, 2.909326, 2.391029, 8.711539, 3.25917394866, 3.61537675351, 17.1403098643, -1.22432875329, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "61832_fa2sd4a2West152_420_1625823527_1625823896_213_obstacle.json",
+            "public_properties": [
+                "width : 0.5 to 0.9 m",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white cars partially occluded, have a width ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.3650190860423717, 1015.518799, 192.243118, 1097.767822, 234.411895, 1.298127, 0.664208, 4.514095, 3.45320789259, -12.9222041342, 99.6566746123, 2.39965627234, 'white']",
+                "['car', 0, 1, 2.0121775192315345, 1114.101074, 177.675522, 1166.170776, 214.544266, 1.260247, 0.709336, 4.331618, 7.8074692821, -14.8013695004, 107.490050257, 2.08468453251, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.969252,0.000000,982.541072,0,0.000000,2334.065991,530.992877,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.09104858,-0.9770212,-0.1927169,6.88000822067"
+        }
+    ]
+]

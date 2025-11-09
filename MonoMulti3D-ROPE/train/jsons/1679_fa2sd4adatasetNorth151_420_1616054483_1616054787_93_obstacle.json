@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_93_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars that are not occluded and are side-facing me, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.04750105634225968, 984.652771, 377.449432, 1245.886475, 483.091858, 1.470785, 1.859362, 4.720404, 3.27170798921, -1.69973608679, 40.7721880559, 0.127573108701, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_93_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located in the top left of the scene, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.895034565579095, 163.523956, 247.819122, 270.285431, 327.906402, 1.668487, 1.472053, 4.259286, -20.2463738997, -6.57401046342, 61.4373079089, 1.57669713843, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_93_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 82.2 m",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 82.2 meters away in the top left area and identified as cars, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8563145074591696, 251.95166, 235.871857, 334.143524, 294.715821, 1.334796, 1.268316, 4.269981, -20.3358539138, -8.29025453584, 68.8598491907, 1.56915462146, 'white']",
+                "['car', 0, 1, 1.914241779456437, 63.520309, 244.968872, 177.446075, 317.012878, 1.524375, 1.619687, 4.463089, -23.9056701485, -7.13832965457, 63.9781968963, 1.55665222124, 'black']",
+                "['car', 0, 0, 1.7356374882675047, 451.441376, 203.765717, 520.878968, 254.977066, 1.401827, 1.748381, 4.290001, -16.5345794667, -10.8983733497, 79.7763836774, 1.53126948815, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

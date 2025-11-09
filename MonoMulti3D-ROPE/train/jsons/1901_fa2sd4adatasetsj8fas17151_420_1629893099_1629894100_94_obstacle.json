@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_94_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top left of the scene, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.84787774001692, 98.320747, 166.715973, 200.100311, 272.155213, 2.67198, 1.364482, 6.112107, -27.2443088915, -8.73239430939, 87.2494845468, 1.54521378114, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_94_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : silver-grey",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and identified as cars, are located at the top of the scene, with lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.8733970043022925, 1153.480347, 274.574585, 1321.612183, 339.840973, 1.167376, 1.937191, 4.118543, 5.71223011629, -5.62048403219, 72.5661396523, 3.95195258531, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_94_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, identified as cars, facing me, and appearing black, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8504789822208707, 322.464417, 208.364975, 399.285248, 274.024353, 1.555662, 1.161399, 4.181199, -20.0704735149, -8.36652106634, 84.8585247189, 1.61823001379, 'black']",
+                "['car', 0, 0, 1.8880862982077997, 210.314026, 217.082474, 289.097656, 274.812195, 1.31466, 1.015773, 4.271267, -23.3934940729, -8.31888676488, 84.5741321514, 1.61823001379, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

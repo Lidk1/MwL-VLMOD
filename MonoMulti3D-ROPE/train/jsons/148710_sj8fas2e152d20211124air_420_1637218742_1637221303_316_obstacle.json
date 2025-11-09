@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_316_obstacle.json",
+            "public_properties": [
+                "height : 0.3 to 0.7 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are identified as cars, have a height ranging approximately from 0.3 to 0.7 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.684661078248798, 1702.843872, 765.244263, 1919.0, 1079.0, 0.490651, 1.58715, 4.617848, 6.20260396757, 2.80298398556, 16.1169017338, 5.05204005216, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_316_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.684661078248798, 1702.843872, 765.244263, 1919.0, 1079.0, 0.490651, 1.58715, 4.617848, 6.20260396757, 2.80298398556, 16.1169017338, 5.05204005216, 'yellow-orange']",
+                "['van', 0, 0, -1.4331334252739947, 1345.913086, 604.510376, 1574.111206, 880.298462, 1.045839, 1.375533, 4.509954, 4.51364223797, 2.1967486386, 20.1210339247, -1.21246196198, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_316_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 97.6 m",
+                "objectName : car",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are located approximately 97.6 meters away in the bottom right of the scene, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.684661078248798, 1702.843872, 765.244263, 1919.0, 1079.0, 0.490651, 1.58715, 4.617848, 6.20260396757, 2.80298398556, 16.1169017338, 5.05204005216, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.969252,0.000000,982.541072,0,0.000000,2334.065991,530.992877,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.09104858,-0.9770212,-0.1927169,6.88000822067"
+        }
+    ]
+]

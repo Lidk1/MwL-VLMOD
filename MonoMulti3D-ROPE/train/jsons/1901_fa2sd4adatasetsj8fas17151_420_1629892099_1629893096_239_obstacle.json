@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_239_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are trucks, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.7870042361995209, 222.895203, 114.620033, 302.007447, 198.287079, 3.015803, 1.934704, 6.08544, -32.195156393, -14.6512229956, 118.430545761, 1.52157038124, 'black']",
+                "['truck', 0, 0, 4.600089378588411, 1103.343018, 678.236389, 1414.636353, 1058.455566, 1.300793, 1.774565, 5.548134, 1.74687249039, 2.78249585259, 22.139335181, 4.67882980813, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_239_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : car",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are black cars facing me, have a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7397928324624665, 257.665192, 191.33931, 327.639252, 247.863449, 1.532964, 1.6423, 4.209772, -25.1962668334, -10.3267260933, 96.4671943902, 1.48431044442, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_239_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.7 to 2.1 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 3.163046382218153, 1591.85498, 314.532715, 1800.940185, 391.867462, 1.295327, 1.812038, 4.627967, 15.9044942558, -3.90171083121, 65.0707059091, 3.40276515326, 'silver-grey']",
+                "['truck', 0, 0, 4.600089378588411, 1103.343018, 678.236389, 1414.636353, 1058.455566, 1.300793, 1.774565, 5.548134, 1.74687249039, 2.78249585259, 22.139335181, 4.67882980813, 'white']",
+                "['car', 0, 0, 1.7006861582509054, 311.406342, 208.745514, 394.63559, 277.692658, 1.596523, 1.872019, 4.204199, -19.9071441098, -8.11001153873, 83.1966866093, 1.46582388371, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

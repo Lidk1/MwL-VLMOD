@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_220_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.2566266940264692, 890.695313, 257.481323, 1006.764283, 341.316345, 1.387685, 1.663587, 4.251714, -0.333915521256, -5.80333228907, 54.5097191164, -1.26275241527, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_220_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.56867263186231, 833.553101, 201.999496, 897.607789, 264.267425, 1.344024, 1.899706, 4.219825, -3.03640801812, -9.255654567, 67.3799950497, 1.52363915994, 'white']",
+                "['car', 0, 1, 1.6051588026266188, 854.38623, 188.687119, 911.799316, 241.181916, 1.268518, 1.824092, 4.235443, -2.75718491651, -11.0556677329, 75.377352964, 1.56859667744, 'white']",
+                "['car', 0, 0, 1.5738007523221458, 817.311462, 237.776031, 890.664245, 303.186981, 1.151769, 1.914253, 4.228393, -2.98352905242, -7.23153755671, 59.428461508, 1.52363915994, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_220_obstacle.json",
+            "public_properties": [
+                "length : 8.7 to 9.1 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 8.7 to 9.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.596584804221146, 867.787354, 80.112427, 935.455628, 186.138047, 3.883409, 2.778012, 8.92147, -2.77594614155, -16.9632280846, 99.1570923259, 1.56859667744, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

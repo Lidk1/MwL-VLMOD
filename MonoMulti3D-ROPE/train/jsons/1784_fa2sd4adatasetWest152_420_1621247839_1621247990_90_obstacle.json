@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_90_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.680302981577534, 928.611572, 164.307571, 972.870178, 206.601669, 1.720477, 2.003139, 4.286966, -2.03544141185, -17.2103491907, 133.888477755, 4.66510163894, 'silver-grey']",
+                "['van', 0, 0, -1.5415779831555518, 960.620117, 281.894409, 1030.219848, 371.346161, 1.688508, 1.596478, 4.385025, 0.1042041824, -5.10266470534, 68.6050527743, -1.54005908479, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_90_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7993382334726342, 266.478638, 307.63681, 367.352784, 383.861847, 1.300756, 1.381642, 4.211543, -16.1351369844, -4.64425568572, 66.1595848583, 1.56012585211, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_90_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear white, and are partially occluded, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.641851077242743, 1013.041199, 755.933167, 1248.479248, 1016.630127, 0.961469, 1.732546, 4.245256, 1.11288776141, 2.94542895927, 24.0826263296, 4.68802945402, 'white']",
+                "['van', 0, 1, -1.5203545423380218, 675.855408, 733.370422, 911.524292, 1005.487976, 0.992288, 1.786602, 4.57092, -1.62795334258, 2.81024620929, 24.087961905, -1.58783561569, 'white']",
+                "['car', 0, 1, -1.5206036709192, 926.842712, 247.988464, 986.31018, 304.96231, 1.344127, 1.634594, 4.212824, -1.08956649486, -8.22861806378, 85.8126053878, -1.53330003347, 'white']",
+                "['car', 0, 1, -0.7304349631723246, 691.15155, 350.509125, 910.658447, 450.631806, 1.371309, 1.807348, 4.200877, -3.75618437729, -2.67937951627, 54.8031313145, -0.798867533197, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

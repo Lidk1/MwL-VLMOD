@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_10_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 0.6 to 1.0 meters in height.",
+            "label_3": [
+                "['car', 0, 0, -1.5639537470843308, 850.297729, 609.719666, 1039.6958, 818.347413, 0.669443, 1.647966, 4.223135, -0.076981541222, 1.38679891764, 21.151978558, -1.56759317973, 'black']",
+                "['car', 0, 0, 2.6452335008789802, 1884.261475, 210.129456, 1919.0, 252.455719, 0.955956, 1.908241, 4.248479, 30.147404741, -9.45097881451, 64.7048240943, 3.08124903672, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_10_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 74.4 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and located within approximately 74.4 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.786537473643733, 1464.0896, 188.717117, 1627.365113, 252.398407, 1.521511, 1.885456, 4.128925, 17.2604854942, -9.33907316399, 63.8854341869, 3.05041588679, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_10_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.557482878973348, 1129.994995, 569.959412, 1366.18457, 809.133484, 0.933303, 1.604382, 4.640177, 2.80003882967, 1.29805492233, 21.8290286457, 4.6850575811, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

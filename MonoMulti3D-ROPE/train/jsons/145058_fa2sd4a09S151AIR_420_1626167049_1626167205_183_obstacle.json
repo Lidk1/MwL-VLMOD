@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_183_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : no occluded",
+                "distance : 70.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 70.4 meters, and are facing away from me, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.585998347839547, 1100.936157, 745.5578, 1335.599365, 996.227173, 0.685492, 1.480803, 4.007788, 2.02811698043, 2.64155620969, 18.8119494154, 4.69339358255, 'white']",
+                "['car', 0, 0, -1.410937528564972, 467.945007, 636.873596, 712.76886, 856.93811, 0.844244, 1.719883, 4.279329, -3.67338790448, 1.94988038485, 21.8361356161, -1.5776022157, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_183_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6824543377631789, 733.806641, 191.305984, 777.491516, 226.486236, 1.234991, 1.548972, 4.274303, -9.94058819091, -15.2744770441, 101.279733726, 1.5846178748, 'red']",
+                "['car', 0, 1, 3.5457692841906203, 92.563477, 254.972504, 244.195054, 311.902253, 1.391005, 1.69879, 3.849493, -24.1428661077, -7.51126794004, 65.7541056781, 3.19388180274, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_183_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.6 to 5.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.29243472641046053, 1298.526489, 158.662567, 1386.197021, 193.925171, 1.737833, 1.755249, 4.78986, 22.2700988839, -21.404864534, 130.342943518, 0.461658398878, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

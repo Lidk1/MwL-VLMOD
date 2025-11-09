@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_254_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a black appearance, and are facing me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8549991847525351, 514.964905, 232.842361, 597.402466, 295.414184, 1.568375, 1.469571, 4.65975, -13.9474220577, -8.63295573499, 73.5386167592, 1.6675642572, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_254_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "distance : 99.3 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are approximately within 99.3 meters, facing away from me, and located at the top, have a width ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.8305533408362454, 601.75238, 277.93927, 765.696838, 371.540344, 1.751927, 1.410976, 4.641704, -7.26678652272, -4.82888915749, 55.8158270169, -0.960017367332, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_254_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : car",
+                "distance : 34.8 m",
+                "place : bottom",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars located at the bottom and facing away from me at a distance of approximately 34.8 meters, have a length ranging from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5189520580163145, 876.666199, 686.199951, 1062.094849, 889.632568, 0.58477, 1.582368, 4.130808, 0.08989581718, 2.2942302922, 21.1741383554, -1.51470653569, 'black']",
+                "['car', 0, 0, 4.639041994835819, 1163.926392, 743.98761, 1386.218262, 987.946839, 0.586441, 1.616995, 4.237312, 2.61777634736, 2.74327844257, 19.3306984593, 4.77364385093, 'white']",
+                "['car', 0, 0, -1.3913230126852565, 570.208435, 637.772522, 793.808105, 830.836121, 0.669198, 1.534598, 4.14241, -2.82608524636, 1.92650542853, 22.1925684366, -1.5179850459, 'red']",
+                "['car', 2, 0, -1.4697111966550507, 675.930969, 941.256836, 1006.073913, 1079.0, 0.951574, 1.794778, 4.166982, -0.719279305288, 4.16108542751, 14.8884023558, -1.5179850459, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

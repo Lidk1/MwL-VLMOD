@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_151_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, identified as cars, and have a black appearance, are approximately 1.0 to 1.4 meters in height.",
+            "label_3": [
+                "['car', 2, 0, 4.503720849930852, 1272.723511, 808.506592, 1663.809815, 1079.0, 1.244146, 1.91822, 4.196544, 3.42364745869, 3.37639623271, 20.1038700608, 4.6724005546, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_151_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.673715208915951, 905.630249, 149.40065, 942.031128, 182.056793, 1.563477, 1.904511, 4.332695, -3.0282846818, -20.9977265525, 156.926258872, 4.65442010252, 'white']",
+                "['car', 2, 0, 4.503720849930852, 1272.723511, 808.506592, 1663.809815, 1079.0, 1.244146, 1.91822, 4.196544, 3.42364745869, 3.37639623271, 20.1038700608, 4.6724005546, 'black']",
+                "['car', 2, 0, 4.638965663885922, 937.982056, 800.495361, 1212.966675, 1079.0, 1.285089, 1.69427, 4.23356, 0.624019033967, 3.38344222771, 20.405121965, 4.66953762571, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_151_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 2, 0, 4.638965663885922, 937.982056, 800.495361, 1212.966675, 1079.0, 1.285089, 1.69427, 4.23356, 0.624019033967, 3.38344222771, 20.405121965, 4.66953762571, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

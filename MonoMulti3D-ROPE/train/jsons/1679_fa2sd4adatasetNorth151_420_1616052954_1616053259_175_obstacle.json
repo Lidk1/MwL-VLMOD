@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_175_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.1 to 1.5 meters in width.",
+            "label_3": [
+                "['car', 2, 0, 1.946886766949998, 0.0, 338.188538, 148.653015, 454.625031, 1.475138, 1.314753, 4.606319, -17.075761472, -2.48235046486, 43.0279192006, 1.56909620811, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_175_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.275300877844129, 395.70166, 337.056061, 539.597778, 434.181763, 1.185371, 1.562603, 4.598839, -9.69475123737, -2.94658037783, 44.6668501664, 1.0615701521, 'black']",
+                "['car', 0, 0, 1.8426144402546856, 270.382965, 205.295975, 345.116241, 252.723297, 1.299208, 1.491533, 4.338587, -23.3932762683, -11.1372779168, 80.9895998597, 1.56142462405, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_175_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are white cars that are not occluded and have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.656151958091954, 966.282288, 128.344589, 997.628357, 155.436371, 1.508158, 1.874934, 4.307041, 2.77331815692, -26.1680210172, 147.31972028, 4.67497490055, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

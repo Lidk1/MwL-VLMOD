@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_124_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 71.5 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 71.5 meters, are not occluded and appear white, with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.647550715709524, 1020.35022, 534.978699, 1170.500977, 669.079346, 0.913245, 1.73601, 4.219417, 1.32420720226, 0.727286527327, 37.0698435732, 4.6832574857, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_124_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom left",
+                "distance : 185.6 m"
+            ],
+            "public_description": "Vehicles, which are located at the bottom left of the scene and are approximately within 185.6 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.3773305196166041, 190.699448, 849.855713, 539.131516, 1079.0, 1.015019, 1.837063, 4.23009, -4.79411308971, 3.62051538459, 21.7743381118, -1.59404547035, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_124_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "place : top",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located at the top, are white cars that have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5515188490524794, 937.486633, 160.019577, 973.994812, 195.58432, 1.545115, 1.808186, 4.235766, -1.88922747137, -18.9495151269, 143.342656012, -1.56469788553, 'white']",
+                "['car', 0, 1, 4.692923644417283, 1035.754395, 208.729462, 1088.363892, 256.429688, 1.452698, 1.930507, 4.275084, 2.64967360364, -11.8489725444, 105.876878444, 4.71794441087, 'white']",
+                "['car', 0, 0, 4.707907844541109, 934.03125, 224.232483, 987.13385, 271.636902, 1.284246, 1.826351, 4.210253, -1.12954289477, -10.4029796588, 97.3164731621, 4.69630146241, 'white']",
+                "['car', 0, 1, -1.400767888322057, 1071.675415, 168.318771, 1118.300903, 203.661422, 1.455212, 1.636816, 4.313128, 5.16527298708, -17.9515585597, 138.593943001, -1.36351601881, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

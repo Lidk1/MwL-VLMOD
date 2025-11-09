@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_53_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width of approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.256347951313871, 1577.310303, 852.254456, 1919.0, 1079.0, 0.982713, 2.200226, 4.251685, 7.06371316156, 3.94287357976, 18.4907083669, 4.62125383189, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_53_obstacle.json",
+            "public_properties": [
+                "length : 10.3 to 10.7 m",
+                "facing_direction : facing away from me",
+                "distance : 84.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately within 84.4 meters without any occlusion, have lengths ranging from 10.3 to 10.7 meters.",
+            "label_3": [
+                "['truck', 2, 0, 4.699832814109573, 490.603027, 608.49823, 1157.724853, 1079.0, 3.147052, 2.919822, 10.516689, -0.937659957676, 4.47924186668, 15.2656040994, 4.63848683557, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_53_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : partially occluded",
+                "distance : 86.6 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located approximately within 86.6 meters, have lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.499687676420462, 1126.80835, 737.987793, 1429.378296, 1047.38147, 1.067846, 1.686684, 4.722238, 2.65678700719, 3.14542051768, 19.5613065546, 4.6346801514, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

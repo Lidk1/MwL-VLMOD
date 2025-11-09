@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_2_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.7359293819790718, 205.759949, 158.792053, 383.750977, 304.775604, 2.558519, 2.490278, 11.164704, -16.7484823222, -6.68475947669, 70.6352093607, 1.5031165403, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_2_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7875973812795185, 156.396591, 269.03714, 277.3172, 350.646607, 1.154238, 1.522009, 4.549835, -15.9165729982, -4.48260368811, 59.5418037935, 1.526387356, 'black']",
+                "['car', 2, 0, 1.8778143438425718, 0.0, 213.672775, 35.575977, 276.936645, 1.292419, 1.421681, 4.415081, -27.5158181213, -7.69566620349, 78.2417957855, 1.53964656876, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_2_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, facing me, and are not occluded, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.824930078349641, 0.0, 266.561768, 110.477173, 365.40979, 1.483275, 1.890352, 4.455302, -19.6345959712, -4.16374990007, 59.1010121328, 1.50418097883, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

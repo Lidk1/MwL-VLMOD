@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_230_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : white",
+                "distance : 22.7 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, white cars located approximately within 22.7 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.6399911458677625, 1013.76355, 834.654846, 1282.73291, 1079.0, 1.150361, 1.789755, 4.280622, 1.12500887722, 3.64278434646, 21.880641577, 4.69136162757, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_230_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.4803470549715034, 613.126038, 821.177917, 880.807129, 1079.0, 0.952948, 1.748553, 4.232933, -1.87785018265, 3.37010409094, 22.3735030416, -1.56408267656, 'white']",
+                "['car', 2, 1, 4.6399911458677625, 1013.76355, 834.654846, 1282.73291, 1079.0, 1.150361, 1.789755, 4.280622, 1.12500887722, 3.64278434646, 21.880641577, 4.69136162757, 'white']",
+                "['truck', 2, 1, 4.399571340106148, 1436.38269, 813.878113, 1919.0, 1079.0, 1.622436, 1.550948, 6.10772, 4.61603233731, 3.97796502034, 19.4507399118, 4.63257990488, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_230_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : bottom",
+                "distance : 32.8 m"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and are approximately within 32.8 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.4803470549715034, 613.126038, 821.177917, 880.807129, 1079.0, 0.952948, 1.748553, 4.232933, -1.87785018265, 3.37010409094, 22.3735030416, -1.56408267656, 'white']",
+                "['car', 2, 1, 4.6399911458677625, 1013.76355, 834.654846, 1282.73291, 1079.0, 1.150361, 1.789755, 4.280622, 1.12500887722, 3.64278434646, 21.880641577, 4.69136162757, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

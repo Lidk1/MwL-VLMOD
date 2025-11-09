@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62512_fa2sd4a10East154_420_1625822987_1625823739_3_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "objectName : van",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are vans facing me and not occluded, have a height of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7746894013858636, 544.508484, 188.608307, 618.789551, 253.83696, 1.72997, 1.61337, 4.567956, -13.3301315853, -10.7114000084, 76.3213116989, 1.60177554174, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62512_fa2sd4a10East154_420_1625822987_1625823739_3_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the scene, which have a height ranging approximately from 1.1 to 1.5 meters, are positioned in the area.",
+            "label_3": [
+                "['car', 0, 0, 1.9488452320670737, 145.886154, 344.54541, 309.246979, 460.813507, 1.264155, 1.154288, 4.66182, -13.507820839, -2.37375726952, 40.3217760602, 1.62559485182, 'black']",
+                "['car', 0, 0, 2.0870253113721224, 0.0, 474.29776, 46.361279, 666.039429, 1.391776, 1.74937, 4.276951, -13.9996276027, 0.574604984172, 28.7823631863, 1.63431997576, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62512_fa2sd4a10East154_420_1625822987_1625823739_3_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "objectName : car",
+                "distance : 116.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, are located within approximately 116.8 meters, and have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.9488452320670737, 145.886154, 344.54541, 309.246979, 460.813507, 1.264155, 1.154288, 4.66182, -13.507820839, -2.37375726952, 40.3217760602, 1.62559485182, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_27_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and identified as cars, have a length ranging approximately from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6764591029856106, 620.449707, 217.06012, 670.9953, 261.812561, 1.280169, 1.473733, 4.244568, -12.5183739883, -11.4853326864, 84.3064147703, 1.52904956799, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_27_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are identified as cars, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6764591029856106, 620.449707, 217.06012, 670.9953, 261.812561, 1.280169, 1.473733, 4.244568, -12.5183739883, -11.4853326864, 84.3064147703, 1.52904956799, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_27_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me and are not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.481807202847183, 183.205887, 257.104279, 349.092957, 313.349366, 1.355171, 1.809145, 4.309159, -21.0834062477, -7.43814179082, 65.42634952, 3.17006784417, 'black']",
+                "['car', 0, 0, 3.033939571444918, 1063.793091, 250.716934, 1243.066284, 334.677856, 1.951007, 1.804971, 4.697174, 4.9973673174, -6.27951403538, 60.0314593142, 3.11699388069, 'black']",
+                "['car', 1, 0, 4.1645443616850235, 0.0, 678.326965, 389.687714, 971.15509, 1.195812, 1.836447, 4.173022, -7.28609277446, 2.58806335489, 19.657884288, 3.80959739708, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

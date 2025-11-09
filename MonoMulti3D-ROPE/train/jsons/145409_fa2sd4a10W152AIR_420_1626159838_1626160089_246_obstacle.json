@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_246_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a white appearance, are approximately 1.4 to 1.8 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 4.533418383124352, 1215.21228, 593.600037, 1479.00708, 863.718933, 1.559427, 1.828471, 4.441177, 3.6185259171, 2.15245925052, 27.8000703521, 4.66285315706, 'white']",
+                "['van', 0, 0, 4.67684591586229, 858.021423, 469.28241, 1028.155517, 673.747254, 1.659291, 1.990162, 4.524937, -0.491413916791, 0.737737895537, 35.1168665818, 4.66285315706, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_246_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.510988959991136, 274.474518, 576.948669, 447.526734, 769.055419, 1.073248, 1.538013, 4.153097, -6.61122250098, 1.49162725574, 29.9309340982, -1.72838096176, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_246_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "distance : 72.2 m",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are side facing me and located approximately within 72.2 meters, are white cars with a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6652663756461608, 1885.799561, 363.676117, 1919.0, 416.617218, 0.701852, 1.859858, 3.756226, 19.8680289185, -2.97770633172, 53.4232973678, 3.02131490334, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

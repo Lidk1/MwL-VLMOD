@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_162_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "appearance : silver-grey",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a silver-grey appearance and are not occluded, with lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.683337351837661, 1056.052734, 273.982056, 1126.995605, 344.275269, 1.424587, 1.794367, 4.265355, 2.66119581933, -6.22602341086, 74.9556715777, 4.71882604079, 'silver-grey']",
+                "['car', 0, 0, 4.70467792322016, 997.46637, 149.15152, 1029.511353, 177.281861, 1.392008, 1.864375, 4.290899, 1.23693563472, -22.6231555162, 163.529076187, 4.71224178938, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_162_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a width ranging from approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.627200700310065, 691.243958, 142.378738, 730.17157, 171.712143, 1.552079, 2.151559, 4.291111, -17.5746721938, -24.167608996, 172.35275844, 1.52558273141, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_162_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are white vans, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['van', 2, 0, 1.8617818050896833, 0.0, 606.7854, 243.476776, 900.849365, 1.79712, 1.48352, 4.246776, -8.76871640952, 2.46212649703, 27.5867625123, 1.55402167641, 'white']",
+                "['van', 0, 0, 4.654927799325888, 899.064331, 161.611908, 935.666321, 199.385315, 1.593892, 1.599657, 4.220442, -3.79988273472, -18.2464818466, 139.343827255, 4.62766472417, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

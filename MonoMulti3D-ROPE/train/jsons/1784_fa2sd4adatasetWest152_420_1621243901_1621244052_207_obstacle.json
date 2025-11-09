@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_207_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "distance : 75.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and are located within approximately 75 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7346235127504206, 340.236847, 281.312988, 435.225739, 349.305511, 1.295641, 1.720687, 4.395393, -15.980755132, -5.9722902834, 73.1879388914, 1.51964537857, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_207_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 44.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located within approximately 44.5 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.614865604823359, 1015.167419, 834.950317, 1283.373901, 1079.0, 1.442514, 1.68777, 4.239784, 1.13701073851, 3.93331962438, 21.9529034127, 4.66661254966, 'white']",
+                "['car', 2, 1, -1.4547973363513904, 599.50946, 824.322327, 875.516845, 1079.0, 1.402461, 1.699894, 4.260228, -1.9490207302, 3.84335394881, 22.4169350906, -1.54152336792, 'white']",
+                "['car', 2, 0, 1.823402003565243, 0.0, 455.504608, 140.852264, 602.124084, 1.36499, 1.737348, 4.56232, -14.4016009931, -0.075182160875, 42.0921937009, 1.49374271688, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_207_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "distance : 121.0 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the top and approximately within 121.0 meters, facing away from me, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.662607024004203, 997.454895, 184.125031, 1045.747437, 228.886277, 1.594838, 1.889887, 4.279671, 1.252016889, -14.5417243307, 120.087851236, 4.67303248766, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

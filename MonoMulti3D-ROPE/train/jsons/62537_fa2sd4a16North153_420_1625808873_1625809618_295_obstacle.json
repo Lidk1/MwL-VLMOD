@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_295_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "distance : 27.6 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear black, and are located within approximately 27.6 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.454909041509619, 1428.86438, 950.948853, 1901.3125, 1079.0, 0.875054, 1.901582, 4.335235, 4.22276626646, 3.90191611626, 18.1705030809, 4.68325258757, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_295_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are not occluded, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.484045632266205, 553.558655, 633.023621, 765.169983, 838.131287, 0.957258, 1.686517, 4.239581, -3.18804728177, 2.02273001378, 27.3866824167, -1.59993271961, 'white']",
+                "['car', 0, 0, 4.528837723639255, 1296.151001, 694.652771, 1574.092529, 914.550842, 0.781016, 1.687352, 4.49401, 3.94789390459, 2.39853508661, 25.3632715012, 4.68325258757, 'white']",
+                "['van', 0, 0, 4.583103665037617, 954.454956, 967.30896, 1408.652222, 1079.0, 1.44337, 1.776122, 4.55185, 0.82793183965, 4.1487090859, 14.8715620367, 4.63871840571, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_295_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.454909041509619, 1428.86438, 950.948853, 1901.3125, 1079.0, 0.875054, 1.901582, 4.335235, 4.22276626646, 3.90191611626, 18.1705030809, 4.68325258757, 'black']",
+                "['car', 0, 1, 4.68391541935648, 905.798157, 603.587097, 1084.548828, 783.557617, 0.886368, 1.736707, 4.238226, -0.019294216466, 1.6852051404, 29.1087635561, 4.68325258757, 'black']",
+                "['car', 0, 1, 4.653271138038967, 962.945007, 771.812378, 1215.940674, 1000.036987, 0.46203, 1.760144, 4.639916, 0.694768543605, 2.61876837859, 22.4969432367, 4.68414412308, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

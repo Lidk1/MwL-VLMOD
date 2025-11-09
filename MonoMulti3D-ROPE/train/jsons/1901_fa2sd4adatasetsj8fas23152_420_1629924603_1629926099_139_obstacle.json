@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_139_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black in appearance, partially occluded, and located at the top of the scene, have lengths ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6509089753014161, 771.609253, 152.67363, 822.423462, 198.2603, 1.574649, 1.865901, 4.36416, -8.65302398512, -14.6938996348, 98.4103985603, 1.563206586, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_139_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.7187349570399153, 1146.130005, 179.357925, 1269.283203, 227.541015, 1.396931, 1.888914, 4.130262, 7.97473685886, -10.967508124, 80.2544725501, 3.81777795658, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_139_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top",
+                "objectName : car",
+                "distance : 99.9 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located on the top and identified as cars, are approximately within 99.9 meters and have a black appearance, with widths ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6509089753014161, 771.609253, 152.67363, 822.423462, 198.2603, 1.574649, 1.865901, 4.36416, -8.65302398512, -14.6938996348, 98.4103985603, 1.563206586, 'black']",
+                "['car', 0, 0, 3.7187349570399153, 1146.130005, 179.357925, 1269.283203, 227.541015, 1.396931, 1.888914, 4.130262, 7.97473685886, -10.967508124, 80.2544725501, 3.81777795658, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_42_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top right",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene, partially occluded, and identified as cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.6017496221774303, 1775.139526, 299.846069, 1919.0, 382.094513, 1.192785, 1.834065, 3.806662, 19.3700364994, -3.43341131596, 46.4219460491, 2.99704647804, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_42_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing away from me, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.3392969189812325, 867.301636, 243.211929, 958.425476, 298.215789, 1.228067, 1.374423, 4.356274, -1.78697817682, -7.54069041251, 69.8062861556, 4.3137034075, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_42_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "appearance : yellow-orange",
+                "objectName : car",
+                "distance : 50.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a yellow-orange appearance, are identified as cars, and are located within approximately 50 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.731965456202284, 1453.893066, 308.905914, 1674.822754, 399.446716, 1.30842, 1.745898, 4.0527, 12.3720135628, -3.04650312203, 45.5742228786, 2.99704647804, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

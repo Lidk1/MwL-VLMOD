@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_276_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and partially occluded, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8846969764390107, 205.9702, 212.366486, 289.240082, 268.991211, 1.461595, 1.420595, 4.177122, -23.6441018533, -9.78320932069, 74.7908676078, 1.57850283703, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_276_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.748286603853705, 1578.545288, 367.224335, 1834.644409, 456.498017, 1.352194, 1.772648, 4.359346, 15.1316718441, -2.24918201048, 43.4226108732, 3.08360174151, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_276_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are partially occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8486638594884601, 256.570435, 237.427704, 330.039917, 294.507111, 1.285843, 1.038705, 4.233261, -20.3423204402, -8.2976782991, 68.8873514225, 1.56152607778, 'black']",
+                "['car', 0, 1, 1.7948314301936719, 417.173859, 208.663391, 483.457367, 262.917145, 1.462185, 1.346843, 4.209551, -17.4132255195, -10.3763906413, 77.8630061071, 1.57481253105, 'blue']",
+                "['car', 0, 1, 1.8846969764390107, 205.9702, 212.366486, 289.240082, 268.991211, 1.461595, 1.420595, 4.177122, -23.6441018533, -9.78320932069, 74.7908676078, 1.57850283703, 'yellow-orange']",
+                "['car', 0, 1, 1.8373143980448376, 308.939514, 219.033157, 377.320373, 267.419525, 1.203992, 1.148118, 4.263896, -20.6013802703, -9.9341766306, 75.5485911642, 1.57109661099, 'white']",
+                "['car', 0, 1, 1.7968832640939516, 380.192688, 227.632584, 448.163513, 286.2836, 1.380522, 1.143055, 4.276799, -16.9024777631, -8.71940572102, 70.4067219214, 1.56127295588, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

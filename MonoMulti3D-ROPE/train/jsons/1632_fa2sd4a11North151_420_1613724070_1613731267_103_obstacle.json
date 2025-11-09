@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_103_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : yellow-orange",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and not occluded, are cars that have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.303765647970715, 284.378998, 410.456635, 475.454956, 545.165406, 1.274565, 1.312436, 4.262478, -8.97430898141, -0.772640404382, 34.8989063159, 4.05206749217, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_103_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are facing me, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7726349923728537, 436.873077, 244.782074, 525.946411, 306.464874, 1.264495, 1.663601, 4.463241, -13.4712394732, -7.46735555132, 64.4237368539, 1.56650142917, 'black']",
+                "['car', 0, 1, 1.72535628346008, 493.220062, 225.900696, 560.755615, 278.889771, 1.236058, 1.481331, 4.336661, -13.4928343804, -9.08328282978, 71.5544122382, 1.53897731826, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_103_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "place : top left",
+                "appearance : yellow-orange",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, have a yellow-orange appearance and are partially occluded, with heights ranging from approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['van', 0, 1, 3.4870227013656296, 72.889168, 126.571022, 172.972534, 171.127121, 2.237324, 2.215939, 4.70982, -46.5305179998, -21.2678329987, 124.582368755, 3.12957476881, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_261_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "distance : 47.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 47.1 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 0.05163824414918372, 1637.429199, 432.070007, 1919.0, 544.389282, 1.236591, 1.810501, 5.310315, 13.3686116568, -0.794646878151, 45.1228487805, 0.33967084634, 'black']",
+                "['car', 0, 1, 4.4837811942860455, 1369.010498, 832.963623, 1707.62146, 1079.0, 1.162428, 1.813249, 4.167686, 4.40127701084, 3.72787144974, 22.9923683828, 4.67291657367, 'white']",
+                "['car', 2, 1, 4.608271641822076, 1052.498901, 838.315552, 1316.81604, 1079.0, 1.04068, 1.671047, 4.379528, 1.45583265186, 3.63830207543, 22.4890658279, 4.67291657367, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_261_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5430256780740947, 941.186829, 200.202515, 992.277771, 254.724808, 1.677081, 1.822038, 4.789783, -0.961148034032, -11.93364853, 105.930539752, -1.55209880903, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_261_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5430256780740947, 941.186829, 200.202515, 992.277771, 254.724808, 1.677081, 1.822038, 4.789783, -0.961148034032, -11.93364853, 105.930539752, -1.55209880903, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

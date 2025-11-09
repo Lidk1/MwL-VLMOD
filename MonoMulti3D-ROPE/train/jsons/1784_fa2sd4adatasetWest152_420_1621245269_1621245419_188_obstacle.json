@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_188_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : white",
+                "distance : 77.1 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located approximately within 77.1 meters, not occluded, and identified as cars, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6931088732118016, 525.087219, 267.500641, 625.169861, 374.807617, 2.119002, 1.891356, 4.203729, -10.2760390095, -5.0016102215, 68.3907912419, 1.54396982256, 'white']",
+                "['car', 0, 0, 4.666284471420862, 978.397949, 496.727966, 1120.374267, 626.177978, 1.038513, 1.851812, 4.233254, 0.770565972222, 0.257889020468, 39.9659908346, 4.68556262503, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_188_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.631382915016596, 722.235718, 251.303696, 776.989441, 310.999054, 1.368193, 1.376961, 4.267612, -7.34286378812, -7.87308619402, 83.7878131884, 1.54396982256, 'white']",
+                "['car', 0, 1, -1.4057644474572526, 318.09613, 751.158875, 570.59021, 968.259095, 0.704002, 1.530704, 4.212051, -4.84252699808, 2.69884991601, 24.9296755634, -1.59762268215, 'black']",
+                "['car', 0, 1, 1.6294337370174474, 729.587036, 227.617035, 780.721435, 283.86084, 1.453305, 1.417901, 4.240517, -7.83389041211, -9.40918778595, 91.4398555872, 1.54396982256, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_188_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me",
+                "distance : 77.1 m",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and located approximately 77 meters away in the top left area, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6931088732118016, 525.087219, 267.500641, 625.169861, 374.807617, 2.119002, 1.891356, 4.203729, -10.2760390095, -5.0016102215, 68.3907912419, 1.54396982256, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

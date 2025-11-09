@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_39_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "place : top left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing me, not occluded, located at the top left, and have a black appearance, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7449695131680294, 308.540192, 206.540924, 393.869324, 273.761352, 1.556657, 1.7556, 4.397608, -20.1670662468, -8.31019787594, 84.0563409794, 1.50949715165, 'black']",
+                "['car', 0, 0, 1.7129192055152995, 419.763306, 161.175476, 471.109864, 200.185104, 1.326523, 1.581817, 4.307386, -24.8733890712, -14.7827429471, 120.583520886, 1.50949715165, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_39_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are not occluded, black in appearance, facing me, and located at the top left, have a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7129192055152995, 419.763306, 161.175476, 471.109864, 200.185104, 1.326523, 1.581817, 4.307386, -24.8733890712, -14.7827429471, 120.583520886, 1.50949715165, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_39_obstacle.json",
+            "public_properties": [
+                "length : 6.5 to 6.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing away from me, and located at the bottom left, have a length of approximately 6.5 to 6.9 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.2738184829259511, 0.0, 521.347473, 172.706375, 1079.0, 2.933377, 2.396115, 6.54834, -8.65269118361, 3.16833370304, 21.9734057883, -1.64895145338, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

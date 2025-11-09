@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_47_obstacle.json",
+            "public_properties": [
+                "width : 2.7 to 3.1 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 2.7 to 3.1 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.682291063346857, 399.580994, 111.193329, 497.388794, 196.753632, 2.986199, 2.992366, 11.131055, -25.1476607355, -15.4301145917, 123.022515597, 1.48065383483, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_47_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded",
+                "distance : 59.6 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located within approximately 60 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.136888637106846, 843.221619, 314.073792, 1055.348511, 392.107972, 1.286818, 1.847481, 4.452006, -1.48124718423, -3.51023574987, 59.4683693367, 3.1119856343, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_47_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top left",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, are not occluded, side-facing me, and have a black appearance, with a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.5016252380964915, 353.204224, 252.859741, 543.032776, 339.658264, 1.666505, 1.831183, 4.158024, -13.9141633833, -5.22831253878, 67.8809537362, -0.703803588059, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

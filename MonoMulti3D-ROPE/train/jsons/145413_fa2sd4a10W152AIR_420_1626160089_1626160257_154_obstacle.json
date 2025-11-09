@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_154_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, and facing away from me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.349485613149442, 100.95694, 763.442017, 407.753876, 1012.858094, 0.672618, 1.406412, 4.1765, -5.54477735112, 2.5741277686, 21.6171230397, -1.60057186684, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_154_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "objectName : car",
+                "appearance : yellow-orange",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars facing away from me and not occluded, have a height of approximately 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.64021286218449, 916.851135, 676.705811, 1124.245117, 900.776734, 0.817918, 1.528217, 4.262319, 0.312518620279, 2.13585518161, 24.5393222019, 4.65294759558, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_154_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7486344331863284, 277.772644, 271.663544, 372.289307, 355.79541, 1.506215, 1.409611, 4.301936, -15.5685273748, -5.0954997344, 65.9813727768, 1.51691918766, 'white']",
+                "['car', 0, 0, 4.64021286218449, 916.851135, 676.705811, 1124.245117, 900.776734, 0.817918, 1.528217, 4.262319, 0.312518620279, 2.13585518161, 24.5393222019, 4.65294759558, 'yellow-orange']",
+                "['car', 0, 0, -1.349485613149442, 100.95694, 763.442017, 407.753876, 1012.858094, 0.672618, 1.406412, 4.1765, -5.54477735112, 2.5741277686, 21.6171230397, -1.60057186684, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

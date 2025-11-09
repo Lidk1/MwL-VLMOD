@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_46_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.683769469833866, 944.569458, 241.431763, 999.24884, 296.747437, 1.218305, 1.594023, 4.288629, 0.958522451102, -8.22119729427, 68.7469879075, 4.69771132205, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_46_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a width of approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.674767083270738, 877.661926, 131.908432, 912.178344, 166.52774, 1.799599, 1.980268, 4.203953, -2.85130705993, -23.5111995053, 135.912927805, 4.65379123561, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_46_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles facing me, which are cars, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7482198020128563, 428.503387, 206.843445, 500.515899, 261.642761, 1.432265, 1.667994, 4.249115, -16.5101220611, -10.1846539668, 76.0512996877, 1.53444501805, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

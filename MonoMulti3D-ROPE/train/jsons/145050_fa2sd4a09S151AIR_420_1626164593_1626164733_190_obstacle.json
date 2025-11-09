@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_190_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.3695793226224906, 315.265198, 509.0867, 680.991577, 968.440368, 2.386859, 2.023451, 5.047436, -3.89582331759, 2.30453809833, 19.2342223912, -1.56942218144, 'white']",
+                "['car', 0, 0, -1.5624536487354421, 760.020325, 712.213257, 986.227234, 950.492066, 0.396479, 1.814698, 5.141207, -0.865545530699, 2.2967461999, 20.0632176986, -1.60556782792, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_190_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and are not occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.1127416169408852, 990.811707, 271.416962, 1167.888306, 333.213593, 1.340248, 2.053116, 4.797658, 2.99590107041, -6.38811097869, 60.4582289815, 3.16225435588, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_190_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and have a black appearance, are approximately 1.6 to 2.0 meters in height.",
+            "label_3": [
+                "['van', 0, 1, 2.7434907175405137, 1613.797974, 277.550049, 1815.781128, 352.36615, 1.619058, 1.885315, 4.491991, 19.3779025037, -5.52346179295, 56.9130885099, 3.07166153499, 'black']",
+                "['car', 1, 1, 2.6521880728037073, 1854.87207, 267.502197, 1919.0, 338.380859, 1.644355, 1.904193, 3.989026, 27.0847887793, -6.24912543064, 60.7362400137, 3.07166153499, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

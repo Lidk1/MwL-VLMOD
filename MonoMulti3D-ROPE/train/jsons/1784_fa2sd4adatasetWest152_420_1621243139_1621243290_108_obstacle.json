@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_108_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red in appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6850371239965936, 510.874054, 312.632782, 605.420837, 389.433044, 1.261596, 1.685424, 4.284506, -10.1713105254, -4.45099205125, 64.9579845595, 1.52971541843, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_108_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and are partially occluded, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.635177314029668, 657.99939, 284.49115, 739.00531, 366.377228, 1.508693, 1.693859, 4.327086, -7.25896057065, -5.21518246493, 68.574802831, 1.52971541843, 'white']",
+                "['car', 0, 1, 1.644507702045798, 688.884644, 255.322144, 762.053284, 328.53714, 1.607561, 1.730752, 4.281496, -7.55512239603, -6.92944367418, 78.5197376056, 1.54858359754, 'silver-grey']",
+                "['car', 0, 1, 1.6679789413940538, 717.515747, 243.657578, 775.969421, 298.533021, 1.312398, 1.413945, 4.27697, -7.74308683196, -8.56073333173, 87.3112265469, 1.57952659572, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_108_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : left",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located on the left side, facing me, and identified as cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7630284944209507, 343.469635, 328.104828, 462.146423, 428.039307, 1.513614, 1.599182, 4.371273, -12.4284256205, -3.28710583732, 58.5066941738, 1.55371255443, 'black']",
+                "['car', 0, 0, 1.7503650776534858, 349.462067, 416.145813, 493.427338, 548.827942, 1.382769, 1.461767, 4.312308, -9.07830318933, -0.798484174927, 44.2646176095, 1.54807853453, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62535_fa2sd4a16North153_420_1625807368_1625808118_177_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : black",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and partially occluded, have a width ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.681716233242299, 926.889343, 345.538239, 1012.097656, 426.297425, 1.015708, 1.548848, 4.471232, -0.457479883446, -2.77612877626, 54.9229554056, 4.67338694177, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62535_fa2sd4a16North153_420_1625807368_1625808118_177_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.368554792665436, 164.639328, 633.502502, 428.014084, 859.7677, 1.008591, 1.520322, 4.507952, -6.52478582904, 2.08308155741, 26.5197302956, -1.60979836541, 'black']",
+                "['car', 0, 0, 4.552502715976229, 1245.79126, 516.259033, 1421.176148, 666.624573, 0.994273, 1.477749, 4.417838, 4.22717630616, 0.800336297344, 34.7983007782, 4.67338694177, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62535_fa2sd4a16North153_420_1625807368_1625808118_177_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located on the top of the scene, have a height ranging from approximately 2.1 to 2.5 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.6866790312825355, 877.767761, 144.464859, 914.814697, 193.508804, 2.140196, 1.755676, 7.563191, -5.02338859218, -18.3991091632, 146.446010451, 4.65239049211, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

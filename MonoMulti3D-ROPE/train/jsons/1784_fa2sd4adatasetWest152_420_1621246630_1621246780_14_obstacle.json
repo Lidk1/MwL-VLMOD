@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_14_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : partially occluded",
+                "distance : 154.5 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 150 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.5347209545964902, 803.350098, 301.251465, 876.529602, 388.26648, 1.482905, 1.541178, 4.511989, -3.55832046832, -4.49533118789, 65.0800992413, -1.58934258286, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_14_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 143.2 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are approximately 143.2 meters away, not occluded, facing away from me, and located at the bottom, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5086647860100275, 668.759827, 648.796631, 854.305359, 852.359192, 1.003251, 1.630397, 4.241242, -2.31666110137, 2.13714176054, 28.6526491642, -1.58934258286, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_14_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 70.9 m",
+                "place : top",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately within 70.9 meters, located at the top, and have a black appearance, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6637126031872034, 639.698181, 299.371033, 730.556152, 376.273865, 1.360271, 1.797436, 4.227118, -7.4774403928, -4.91138812935, 67.5669889538, 1.55349403378, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

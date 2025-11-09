@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_205_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and identified as vans, have a width ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.2845517145724079, 1427.981445, 324.679504, 1700.266113, 443.722015, 1.931553, 2.136438, 4.754734, 11.8530338031, -2.62847844315, 43.9059968894, -0.0208735349817, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_205_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded",
+                "distance : 49.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located within approximately 50 meters, have a width ranging from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.11251695346118208, 635.104309, 336.153076, 874.564819, 435.54071, 1.567716, 2.017678, 4.607059, -4.29935234422, -2.80247767814, 44.2301123409, 0.0156171868213, 'white']",
+                "['van', 0, 0, -0.2845517145724079, 1427.981445, 324.679504, 1700.266113, 443.722015, 1.931553, 2.136438, 4.754734, 11.8530338031, -2.62847844315, 43.9059968894, -0.0208735349817, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_205_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "objectName : car",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are black cars facing me, have a width of approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.650718147047307, 659.649109, 192.49884, 710.787781, 231.972686, 1.398713, 1.977036, 4.244088, -13.0579852282, -14.8678944228, 100.125513991, 1.52103391929, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

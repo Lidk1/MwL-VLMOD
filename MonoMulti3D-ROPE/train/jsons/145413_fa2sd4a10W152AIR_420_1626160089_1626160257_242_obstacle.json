@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_242_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene and are not occluded, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7703183655749912, 278.321777, 271.870728, 372.348053, 357.012757, 1.54277, 1.340139, 4.14188, -15.5483605194, -5.05501273319, 65.9229391204, 1.53869478678, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_242_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and partially occluded, have a width of approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7997512385937406, 190.043228, 251.799377, 287.934631, 341.0, 1.775149, 1.419843, 4.149714, -18.6571025151, -5.71365133722, 69.8367501796, 1.53869478678, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_242_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 72.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and are approximately within 72.5 meters, appear white and have a length ranging from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7703183655749912, 278.321777, 271.870728, 372.348053, 357.012757, 1.54277, 1.340139, 4.14188, -15.5483605194, -5.05501273319, 65.9229391204, 1.53869478678, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

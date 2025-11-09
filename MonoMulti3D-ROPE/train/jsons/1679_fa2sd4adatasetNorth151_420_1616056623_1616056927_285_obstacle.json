@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_285_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 64.2 m",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are located approximately 64.2 meters to the left, are partially occluded and side-facing me, with widths ranging from about 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 1, 0.06317338777311332, 0.0, 361.95578, 221.526657, 466.810455, 1.413006, 1.8876, 3.93289, -15.7747915141, -2.06647786418, 41.6145041301, -0.299160328302, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_285_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8108598999891083, 379.92804, 210.175644, 467.596528, 285.659546, 1.900155, 1.690908, 4.316246, -16.5985892114, -8.75425288574, 70.5327384424, 1.5797336227, 'white']",
+                "['car', 0, 0, 2.969687935078987, 680.795776, 351.592804, 943.319885, 476.641388, 1.744769, 1.789578, 4.579538, -2.38532240764, -1.84247670813, 40.5993927494, 2.9110027355, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_285_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "distance : 42.0 m",
+                "facing_direction : side facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me and appear white, are located approximately within 42.0 meters, with heights ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.743439903822895, 97.378067, 388.495575, 370.487747, 513.975891, 1.337747, 1.635003, 3.961329, -11.8223893551, -1.22630407345, 36.8369186928, 2.43288577036, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

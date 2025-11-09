@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_447_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 73.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 73.4 meters and not occluded, have heights ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 0.21390375239534976, 226.096695, 418.820953, 441.065582, 530.469726, 1.720184, 2.219959, 3.670222, -12.5908662469, -0.837303626571, 43.8787050196, -0.0655352876029, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_447_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.64263303561065, 756.567871, 837.629944, 1030.803223, 1079.0, 1.217042, 1.903973, 4.465672, -0.69307111978, 4.00994832161, 18.0012155119, 4.60415069176, 'red']",
+                "['car', 2, 0, -1.4345641416202006, 175.022949, 871.404785, 494.239685, 1079.0, 1.010467, 1.864892, 4.444654, -5.04081877301, 4.12354106945, 18.1426181631, -1.70557252939, 'black']",
+                "['car', 0, 0, 4.5064745999653075, 1153.723267, 782.359497, 1406.652955, 1012.608032, 0.528456, 1.413654, 4.484445, 2.80743827747, 3.06287638002, 20.199165675, 4.64457769448, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_447_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and have a silver-grey appearance, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 3.0100369860360554, 963.476746, 327.237366, 1164.235108, 421.367829, 2.035413, 1.977565, 5.083267, 2.63886924048, -3.70461922355, 57.8780239535, 3.05559906289, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

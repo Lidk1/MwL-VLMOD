@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_42_obstacle.json",
+            "public_properties": [
+                "height : 3.1 to 3.5 m",
+                "occlusion : partially occluded",
+                "appearance : black",
+                "place : top",
+                "distance : 154.8 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, black in appearance, located at the top, and within approximately 150 meters, have a height ranging from 3.1 to 3.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.604169089064958, 864.616943, 60.022686, 914.907531, 118.654778, 3.340328, 3.15062, 9.102135, -5.09733328164, -30.0546766377, 151.763396613, 1.5705943411, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_42_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "occlusion : no occluded",
+                "appearance : black",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded, appear black, and are identified as vans, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.51206793863065, 941.541077, 215.88591, 1008.880005, 284.809479, 1.429124, 1.729398, 4.236752, 0.37135251396, -8.37499197239, 64.9175844293, -1.50634763239, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_42_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "place : left",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are black in appearance, partially occluded, and located on the left side of the scene, are identified as vans with a width ranging approximately from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['van', 1, 1, 0.40363596270996893, 0.0, 315.546387, 212.677307, 455.544251, 1.804043, 2.270266, 4.820144, -15.8897372001, -2.2237595779, 37.9482891713, 0.00709587078314, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

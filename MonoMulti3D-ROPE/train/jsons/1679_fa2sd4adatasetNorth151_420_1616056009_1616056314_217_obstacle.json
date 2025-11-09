@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_217_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a white appearance, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3955241439352049, 318.869293, 606.024536, 531.920471, 779.504089, 0.684771, 1.599181, 4.312292, -5.7591758767, 1.59380391381, 24.9427473106, -1.62244316906, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_217_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.2572586233470755, 281.766113, 367.175873, 490.933899, 516.155945, 1.635132, 1.477251, 4.624372, -9.41257492874, -1.26010607496, 37.0572524703, 4.00851798049, 'white']",
+                "['car', 0, 1, 1.7432604856087903, 648.5271, 138.779861, 687.18158, 176.15126, 1.738357, 1.413134, 4.193563, -15.2420236353, -20.6797580803, 122.378520098, 1.61935037113, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_217_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : black",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located in the top left of the scene, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.764345208906711, 407.230347, 246.454086, 498.235352, 315.761841, 1.38647, 1.630206, 4.479501, -13.7576733005, -6.95395067354, 61.9487226589, 1.5458102432, 'black']",
+                "['car', 0, 0, 1.915396675544762, 20.972506, 270.916748, 135.499896, 338.369537, 1.257106, 1.497259, 4.181319, -23.3805975764, -6.11326877226, 59.4831871212, 1.54088535579, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

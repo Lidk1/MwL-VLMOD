@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_186_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located at the top, have a height ranging approximately from 2.7 to 3.1 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6565194960418284, 764.992432, 139.026886, 832.37085, 220.578705, 3.026977, 2.221431, 8.791495, -8.59915033245, -15.4343981616, 123.511634061, 1.58700947302, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_186_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, have a length ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5253415531087107, 698.931885, 794.165771, 922.483887, 1048.780395, 0.82635, 1.679318, 4.183033, -1.45344984874, 3.10130870067, 23.4636682259, -1.58720720302, 'silver-grey']",
+                "['car', 0, 0, -1.5174408314582413, 613.11499, 1033.056641, 943.447143, 1079.0, 0.80439, 1.813509, 4.211105, -1.21974880159, 4.23106784752, 17.4549593417, -1.58720720302, 'white']",
+                "['car', 2, 1, 4.636288442556921, 1044.140747, 852.595398, 1296.355225, 1079.0, 1.077632, 1.673156, 4.246891, 1.32545763718, 3.74215541316, 22.1794376039, 4.69597810416, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_186_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are cars located at the bottom of the scene, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.636288442556921, 1044.140747, 852.595398, 1296.355225, 1079.0, 1.077632, 1.673156, 4.246891, 1.32545763718, 3.74215541316, 22.1794376039, 4.69597810416, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

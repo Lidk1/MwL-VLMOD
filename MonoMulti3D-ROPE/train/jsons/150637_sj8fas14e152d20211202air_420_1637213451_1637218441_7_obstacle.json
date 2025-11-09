@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_7_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "place : top left",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are not occluded and are side-facing me, identified as buses, have a height ranging approximately from 2.9 to 3.3 meters.",
+            "label_3": [
+                "['bus', 1, 0, 0.44759422384283465, 0.0, 179.567062, 311.058411, 328.55783, 3.053053, 3.335753, 11.675591, -23.2720641314, -5.70682504684, 56.6863745917, 0.0580341887887, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_7_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, are cars that are not occluded and have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4772140330953005, 730.157532, 690.647156, 1002.391785, 981.406433, 0.848636, 1.874659, 4.395642, -0.70872773255, 2.58658663831, 18.8110062489, -1.51487244768, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_7_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side facing me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.7737808857463198, 1840.622925, 172.404282, 1919.0, 236.446091, 1.426258, 1.923134, 4.649461, 27.2418390238, -8.4078798449, 61.4107376408, 3.19130032693, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

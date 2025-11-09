@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_296_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, are cars facing me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7219131313200007, 348.180084, 151.046555, 410.286346, 202.977875, 1.564737, 1.628527, 4.29478, -22.0220644451, -12.8450032167, 105.114709672, 1.51539501122, 'white']",
+                "['car', 0, 0, 1.7840667206262308, 142.42392, 210.885818, 247.865021, 294.409545, 1.673513, 1.741927, 4.18744, -19.9779034967, -6.72564057445, 72.5602111804, 1.51539501122, 'black']",
+                "['car', 0, 0, 1.7429807495048584, 283.386383, 183.881256, 352.257324, 236.847198, 1.298237, 1.444858, 4.183272, -20.8869627559, -10.0264256763, 90.1862139738, 1.51539501122, 'white']",
+                "['car', 0, 0, 1.813111684379401, 20.428963, 196.46785, 112.815605, 254.398636, 1.323448, 1.665569, 4.294269, -27.4777451762, -9.00688682321, 85.3340764846, 1.50159373888, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_296_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : center",
+                "distance : 106.5 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the center and approximately within 106.5 meters, are cars facing away from me, with lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6261378289672725, 904.754028, 594.363708, 1090.613647, 770.557617, 0.724843, 1.54219, 4.184625, 0.307382710747, 1.48640016401, 28.4577578266, 4.63693877679, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_296_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "distance : 90.4 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 90 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7736625326921354, 143.444489, 191.093307, 228.529175, 251.383071, 1.428235, 1.685807, 4.218559, -24.1548206585, -9.21867091798, 86.5805553077, 1.50159373888, 'black']",
+                "['car', 0, 0, 1.7840667206262308, 142.42392, 210.885818, 247.865021, 294.409545, 1.673513, 1.741927, 4.18744, -19.9779034967, -6.72564057445, 72.5602111804, 1.51539501122, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_46_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : van",
+                "occlusion : no occluded",
+                "distance : 105.8 m"
+            ],
+            "public_description": "Vehicles, which are vans that are not occluded and located within approximately 105.8 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.819973280841542, 328.285309, 232.596313, 424.846955, 306.698699, 1.600694, 1.599783, 4.55567, -16.4908753437, -7.44348628907, 64.2234682937, 1.56862992621, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_46_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : center",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the center of the scene and identified as cars, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.668861422686778, 948.228027, 371.719238, 1057.994506, 494.973602, 1.468754, 1.845199, 4.213324, 1.10709259899, -1.66872376611, 40.679605146, 4.69606963655, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_46_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "place : top left",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are not occluded, located in the top left of the scene, and have a red appearance, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7531727604338325, 512.0, 141.029816, 552.325073, 171.027588, 1.440209, 1.564892, 4.143497, -24.0287221444, -22.0246049795, 128.725270777, 1.56862992621, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

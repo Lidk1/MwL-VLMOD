@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_225_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.593841245481309, 1076.036011, 222.580856, 1149.339722, 280.758545, 1.445702, 1.950563, 4.285392, 5.74961569614, -9.27339548455, 73.5559530917, 4.67184918537, 'white']",
+                "['van', 0, 0, -1.3385499438559654, 130.786575, 586.942444, 493.794082, 977.076111, 1.781548, 1.902235, 5.442536, -5.60643459212, 2.53143361417, 20.515071752, -1.60531981967, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_225_obstacle.json",
+            "public_properties": [
+                "width : 0.8 to 1.2 m",
+                "occlusion : no occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are not occluded and located in the top left of the scene, have a width ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.9503697704201999, 45.406937, 280.530304, 179.076783, 376.882294, 1.536538, 1.046723, 5.157143, -19.5982659272, -4.61887919267, 52.0449736755, 1.59022858621, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_225_obstacle.json",
+            "public_properties": [
+                "height : 3.6 to 4.0 m",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing away from me, have a height ranging approximately between 3.6 to 4.0 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.623009664548128, 983.03241, 94.836365, 1037.891236, 170.236664, 3.791322, 2.31042, 11.348737, 4.15590994017, -22.8986836465, 132.477247783, 4.65437012458, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

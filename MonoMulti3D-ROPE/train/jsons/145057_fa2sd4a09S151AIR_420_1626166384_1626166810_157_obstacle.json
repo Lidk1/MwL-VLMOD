@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_157_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.589572462202919, 667.242249, 244.401779, 723.707398, 298.657623, 1.235437, 1.682142, 4.167206, -8.70810403971, -8.40932740425, 69.3761658902, 1.46470539124, 'black']",
+                "['car', 0, 1, 0.12624518813636917, 1294.901611, 155.59491, 1371.682251, 187.014695, 1.562516, 2.137865, 4.234364, 21.8514108063, -21.880973243, 130.979175121, 0.291553931763, 'white']",
+                "['car', 0, 1, 1.7183689098341615, 676.967529, 216.676239, 736.140625, 265.982025, 1.297385, 1.473255, 4.329431, -9.40387538094, -10.5177844381, 78.0548105223, 1.59846894855, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_157_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear white, and are identified as cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.9251530767148823, 681.759888, 260.530334, 801.85083, 326.037719, 1.379491, 1.758733, 3.321967, -6.52100445375, -6.82222431684, 62.1858627881, 0.820671794651, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_157_obstacle.json",
+            "public_properties": [
+                "length : 3.1 to 3.5 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, are white cars located at the top, with lengths ranging approximately from 3.1 to 3.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.9251530767148823, 681.759888, 260.530334, 801.85083, 326.037719, 1.379491, 1.758733, 3.321967, -6.52100445375, -6.82222431684, 62.1858627881, 0.820671794651, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_211_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.6 to 5.0 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, -1.557423295299623, 752.050232, 156.875702, 790.71051, 199.461578, 1.762408, 1.873531, 4.788777, -10.4121091921, -17.2784367986, 116.214396947, -1.64677868731, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_211_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.677530564628294, 748.052124, 668.445923, 939.434326, 883.531128, 0.612818, 1.699412, 4.373085, -1.31418077937, 2.39645339203, 21.9805491931, 4.61781330247, 'white']",
+                "['van', 0, 0, -1.557423295299623, 752.050232, 156.875702, 790.71051, 199.461578, 1.762408, 1.873531, 4.788777, -10.4121091921, -17.2784367986, 116.214396947, -1.64677868731, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_211_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "distance : 22.1 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, facing away from me, and located within approximately 22 meters, have a height ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 2, 0, 4.19938756796427, 1612.679443, 835.678345, 1919.0, 1079.0, 1.93602, 2.314647, 5.02389, 6.51505450933, 4.63250827891, 15.009417236, 4.60891076994, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_52_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : white",
+                "distance : 38.0 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located within approximately 38.0 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.233226845834718, 287.029663, 366.151611, 495.319, 518.934143, 1.717132, 1.471587, 4.3629, -9.25562579587, -1.18916365858, 36.7953941254, 3.9867964251, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_52_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top left of the scene without any occlusion, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7775978286043586, 454.083008, 192.663895, 522.93158, 250.453354, 1.673596, 1.599688, 4.210991, -16.6586510831, -11.1842523377, 80.8151679597, 1.57431242883, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_52_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "place : top left",
+                "distance : 137.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are approximately within 137.4 meters and are not occluded, have a width ranging from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 2, 0, 1.9147685946536224, 0.0, 215.06752, 175.712021, 407.201263, 3.098239, 2.504549, 8.872514, -20.1407491779, -4.1249826, 50.0278521318, 1.53203083246, 'white']",
+                "['truck', 0, 0, 0.4340628497564154, 51.438503, 118.259514, 156.35049, 168.124008, 2.559151, 2.514068, 4.883165, -48.4201578435, -21.8000700294, 126.723237443, 0.069087545832, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

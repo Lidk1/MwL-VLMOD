@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_189_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.409198771911528, 487.802124, 427.772491, 645.869202, 555.362487, 1.596625, 1.610863, 4.797861, -7.77371505291, -0.574640851174, 42.4777018959, 4.22819477694, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_189_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a length ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6383345819825073, 831.507324, 240.129639, 868.634216, 274.279847, 1.507986, 1.730116, 4.23041, -6.23117586291, -15.0467662159, 119.886028127, 1.58640547989, 'white']",
+                "['car', 0, 1, -1.564621193573755, 1051.799438, 234.272247, 1086.838623, 272.070007, 1.73467, 1.920894, 4.254344, 5.94206804537, -15.4297669327, 122.041488917, -1.51597069511, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_189_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 84.8 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately within 84.8 meters and have a black appearance, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.4603709073278734, 1334.564697, 562.308594, 1528.62854, 696.699097, 0.94012, 1.761886, 4.274518, 6.79400088602, 1.32752032973, 32.0839425072, 4.66904533843, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

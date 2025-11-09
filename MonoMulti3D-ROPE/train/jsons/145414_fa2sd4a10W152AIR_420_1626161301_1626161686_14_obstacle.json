@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_14_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : bottom",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles at the bottom of the scene, which are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6647095753049586, 914.357788, 760.648438, 1156.221924, 997.503296, 0.56913, 1.721483, 4.412753, 0.377383046093, 2.51899739319, 22.2141597817, 4.6816963419, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_14_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : van",
+                "distance : 150.5 m"
+            ],
+            "public_description": "Vehicles, which are vans located approximately within 150 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7944480383197963, 134.306946, 266.000916, 250.475235, 356.855256, 1.645867, 1.642497, 4.603258, -18.8502185382, -5.11965683453, 66.4051488409, 1.51785724447, 'silver-grey']",
+                "['van', 1, 0, 2.5613271625311977, 1786.424194, 340.331635, 1919.0, 455.443787, 1.616461, 1.924681, 3.811559, 16.8004822345, -2.16428975885, 49.5173782592, 2.88842423056, 'black']",
+                "['van', 0, 0, -1.4439079406451705, 551.858582, 610.867554, 785.720765, 952.184754, 1.606718, 1.335638, 4.575009, -2.48125423014, 2.31871847287, 23.2061765236, -1.5504254035, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_14_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "place : bottom",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, facing away from me, and not occluded, have lengths ranging from approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6647095753049586, 914.357788, 760.648438, 1156.221924, 997.503296, 0.56913, 1.721483, 4.412753, 0.377383046093, 2.51899739319, 22.2141597817, 4.6816963419, 'white']",
+                "['van', 0, 0, -1.4439079406451705, 551.858582, 610.867554, 785.720765, 952.184754, 1.606718, 1.335638, 4.575009, -2.48125423014, 2.31871847287, 23.2061765236, -1.5504254035, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

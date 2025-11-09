@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_245_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "distance : 133.4 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are black trucks that are not occluded and located approximately within 133.4 meters, have a height ranging from 2.7 to 3.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.5661365975316908, 954.020325, 109.195122, 1016.708741, 189.883072, 3.002084, 2.731871, 7.838947, -0.17149176179, -15.7663296524, 102.33474821, -1.56781238806, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_245_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.11524573551296535, 184.081482, 249.863022, 353.7547, 321.256134, 1.461572, 1.819064, 4.338767, -20.8507913019, -6.26013123746, 63.3646222577, -0.433145780752, 'white']",
+                "['van', 0, 0, 1.7207910889801994, 575.862976, 177.918396, 630.124023, 233.304245, 1.70708, 1.40645, 4.530183, -15.6552691463, -11.9650266741, 88.7311423294, 1.54615351236, 'black']",
+                "['van', 2, 0, -1.441974837590988, 532.870544, 736.819397, 864.313476, 1079.0, 1.647345, 1.900298, 4.595577, -2.10996199786, 3.75401084466, 17.5095199445, -1.56190028701, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_245_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red in appearance, have a height ranging from approximately 2.8 to 3.2 meters.",
+            "label_3": [
+                "['truck', 0, 0, -0.7219843093338346, 639.866211, 160.584122, 821.250061, 272.553406, 2.904665, 2.686349, 5.314345, -8.39909087568, -8.60840782869, 71.7231881162, -0.838557631716, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

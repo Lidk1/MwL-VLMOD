@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_268_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 70.9 m",
+                "place : left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located approximately 70 meters to the left and are not occluded, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.435782098358403, 191.724518, 558.108521, 415.382691, 737.499634, 1.179978, 1.475161, 4.280562, -8.40514735077, 1.33726856249, 33.5384903717, 4.19022754062, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_268_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "distance : 123.1 m",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 123 meters away, are white and partially occluded, and whose heights range from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.488642657285448, 1358.53894, 787.571228, 1676.667358, 1068.676147, 0.908575, 1.639981, 4.554108, 4.31654381222, 3.17290492781, 23.4380374345, 4.67077013948, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_268_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the top left of the scene, which are facing me and identified as cars, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.809934312381714, 296.584351, 288.394409, 396.794312, 365.590057, 1.436133, 1.435351, 4.29168, -16.2396866244, -5.30626090561, 69.6657311741, 1.58091544358, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

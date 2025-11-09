@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_145_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 113.8 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are approximately within 113.8 meters, appear black and are partially occluded, are located at the top. These vehicles have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7486598367268822, 619.535034, 206.359879, 690.614319, 256.829438, 1.200995, 1.592025, 4.203844, -11.398098812, -8.86246237034, 72.828397362, 1.593412969, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_145_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : side facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and have a black appearance, have a width ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.8184211166053403, 1884.28418, 136.843231, 1919.0, 165.968048, 1.25837, 2.025381, 2.60141, 46.7886360356, -17.6305896601, 111.253340753, 3.21652451487, 'black']",
+                "['bus', 0, 0, 2.7949566901912943, 1686.946289, 116.377174, 1822.44519, 171.428634, 2.365852, 2.075788, 5.711985, 36.7355378498, -16.6259971508, 106.43964215, 3.12728661162, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_145_obstacle.json",
+            "public_properties": [
+                "height : 2.2 to 2.6 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a height ranging from approximately 2.2 to 2.6 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.7949566901912943, 1686.946289, 116.377174, 1822.44519, 171.428634, 2.365852, 2.075788, 5.711985, 36.7355378498, -16.6259971508, 106.43964215, 3.12728661162, 'black']",
+                "['bus', 0, 0, 2.8167952603189734, 1729.789917, 126.767738, 1873.193848, 187.045562, 2.44947, 2.405261, 5.589211, 37.0826197398, -15.1517103986, 101.235454052, 3.16791743858, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

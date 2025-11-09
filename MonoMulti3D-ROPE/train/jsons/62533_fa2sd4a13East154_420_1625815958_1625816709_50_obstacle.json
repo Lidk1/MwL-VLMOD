@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_50_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "distance : 122.5 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars located approximately within 122.5 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 3.5307436198039515, 0.0, 214.691986, 85.331253, 281.066589, 1.574431, 1.785611, 4.275983, -28.3737464591, -6.8908529469, 62.2319959068, 3.10296510141, 'black']",
+                "['car', 0, 1, 1.6093508102689713, 753.911011, 137.014618, 794.207886, 173.805557, 1.388839, 1.733742, 4.12113, -10.2737258217, -16.3186813772, 104.254106146, 1.51112291155, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_50_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "appearance : black",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black cars without any occlusion, have a width ranging approximately from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.2413950906480974, 493.375671, 311.856903, 742.097534, 402.838867, 1.34897, 2.161603, 4.410877, -7.27973878109, -2.62891982116, 43.1154092195, 0.0741295655383, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_50_obstacle.json",
+            "public_properties": [
+                "length : 7.3 to 7.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 7.3 to 7.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.6690341739984482, 783.076599, 64.041313, 819.619263, 107.176719, 3.012042, 2.184531, 7.50421, -15.2053712704, -32.671548842, 176.857176376, 1.58326964932, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.237993,0.000000,988.987324,0,0.000000,2318.340597,533.580284,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01348769,-0.9796463,-0.2002777,6.88772010803"
+        }
+    ]
+]

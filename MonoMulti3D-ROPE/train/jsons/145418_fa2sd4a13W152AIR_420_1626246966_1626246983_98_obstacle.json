@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_98_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are black cars partially occluded and facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.395910218771509, 1672.528931, 159.070557, 1739.688599, 195.321686, 1.104771, 1.341319, 4.280919, 31.2705944852, -15.6708420379, 91.5791843059, 4.72495652512, 'black']",
+                "['car', 0, 1, 4.342322732120627, 1804.129028, 152.98642, 1874.188598, 194.137055, 1.313153, 1.156511, 4.387498, 37.2179919511, -15.8716176532, 92.4802957173, 4.72493284963, 'black']",
+                "['car', 0, 1, 4.3693408953312005, 1736.038818, 159.16214, 1806.436035, 195.440994, 1.109932, 1.34929, 4.299915, 34.1455460919, -15.7291141494, 91.9461707658, 4.7249204972, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_98_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars and not occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7405205119024436, 1678.561768, 236.405441, 1860.046265, 297.940582, 1.352539, 1.850761, 4.255414, 22.4985464942, -7.74741450642, 60.8611251334, 3.09461034453, 'white']",
+                "['car', 0, 0, 4.688588048134154, 878.601685, 300.342133, 972.739258, 397.279511, 1.280691, 1.828393, 4.177863, -0.806647090983, -4.05421526276, 45.110742208, 4.67070846794, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_98_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 49.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 50 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688588048134154, 878.601685, 300.342133, 972.739258, 397.279511, 1.280691, 1.828393, 4.177863, -0.806647090983, -4.05421526276, 45.110742208, 4.67070846794, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

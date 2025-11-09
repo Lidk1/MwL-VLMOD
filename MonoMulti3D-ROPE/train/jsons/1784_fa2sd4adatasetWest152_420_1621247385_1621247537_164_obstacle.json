@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247385_1621247537_164_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "distance : 141.9 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are cars facing me and located at the top within approximately 140 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6352174370627035, 776.322327, 157.56192, 816.483338, 197.95195, 1.734745, 1.740957, 4.210147, -9.91820741127, -18.3897723254, 139.94181549, 1.56446195522, 'black']",
+                "['car', 0, 1, 1.6396545131595168, 757.99823, 197.19873, 809.734131, 243.145523, 1.478486, 1.755682, 4.218252, -8.3113504364, -12.8347455108, 110.325820151, 1.56446195522, 'black']",
+                "['car', 0, 0, 1.6713748542639184, 652.36908, 280.126678, 736.431641, 365.879547, 1.631201, 1.640513, 4.206648, -7.40152410311, -5.24544529037, 68.9655031488, 1.56446195522, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247385_1621247537_164_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are positioned at the top, facing me, not occluded, and identified as vans, have a width ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6688769762876938, 681.453613, 158.514847, 723.893127, 201.727158, 1.8131, 1.632964, 4.501481, -14.3810965543, -17.8672908747, 137.229252044, 1.56446195522, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247385_1621247537_164_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top and have a white appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['van', 0, 0, 1.6688769762876938, 681.453613, 158.514847, 723.893127, 201.727158, 1.8131, 1.632964, 4.501481, -14.3810965543, -17.8672908747, 137.229252044, 1.56446195522, 'white']",
+                "['car', 0, 1, 1.6604255070903386, 708.75061, 135.882767, 744.252868, 165.279724, 1.631661, 1.888808, 4.217487, -17.1776203879, -25.4071780597, 178.451694071, 1.56446195522, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

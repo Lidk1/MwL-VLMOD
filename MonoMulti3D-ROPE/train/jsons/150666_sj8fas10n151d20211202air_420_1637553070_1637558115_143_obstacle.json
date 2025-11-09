@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_143_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "distance : 133.1 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 133 meters, have heights ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['truck', 1, 1, 3.4862822407745235, 0.0, 264.644012, 231.656387, 364.693725, 1.649002, 3.01912, 8.128371, -20.9267861799, -4.25470939489, 60.9905678446, 3.15575406016, 'red']",
+                "['car', 1, 1, -0.6119001441666686, 1664.677979, 475.942627, 1919.0, 657.287109, 1.727459, 1.893828, 3.547779, 10.8869833994, 0.916513721055, 35.1758072426, -0.311748857879, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_143_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a white appearance, are approximately 0.8 to 1.2 meters in height.",
+            "label_3": [
+                "['van', 0, 0, -1.5260761953861024, 427.958801, 716.520203, 653.042053, 1008.757752, 1.038826, 1.555277, 4.174761, -3.36225284704, 2.68178953889, 21.9488795783, -1.67808020379, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_143_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 36.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 36.8 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5260761953861024, 427.958801, 716.520203, 653.042053, 1008.757752, 1.038826, 1.555277, 4.174761, -3.36225284704, 2.68178953889, 21.9488795783, -1.67808020379, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

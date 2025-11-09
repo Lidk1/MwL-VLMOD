@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_115_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : black",
+                "place : bottom left",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance, located at the bottom left of the scene, and partially occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.418300232118924, 198.253357, 850.285767, 510.540253, 1079.0, 0.958771, 1.730944, 4.243293, -4.92615522454, 3.59479640578, 21.92848432, -1.63927809457, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_115_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 100.8 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 100 meters away, are facing away from me, appear white, and are not occluded, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.458223460394625, 492.344971, 1043.999268, 833.987244, 1079.0, 1.154241, 1.588774, 3.753203, -1.86597365428, 4.44177018066, 16.7540849026, -1.56914060475, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_115_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7668486886511086, 565.004211, 207.579193, 629.240295, 264.334473, 1.632164, 1.397793, 4.519082, -14.1733931513, -10.858800114, 99.2269685395, 1.62497028132, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

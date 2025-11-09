@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_186_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are side facing me, partially occluded, white cars, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.5404778478754886, 130.987015, 417.484039, 407.482865, 537.328064, 1.606958, 2.038507, 4.048136, -12.2134451401, -0.961852716318, 38.7436128845, 3.23510084815, 'white']",
+                "['car', 0, 1, 2.0308910364928456, 1728.691895, 205.150146, 1833.726441, 260.609313, 1.564585, 1.948614, 4.194061, 30.3883751757, -11.4439332632, 81.6074695323, 2.38735613313, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_186_obstacle.json",
+            "public_properties": [
+                "height : 3.2 to 3.6 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a height ranging from approximately 3.2 to 3.6 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.62381841075877, 1097.414429, 134.700989, 1164.696289, 217.541657, 3.40771, 2.50922, 11.531773, 8.6367297823, -18.4470930778, 115.449441217, 4.69848894891, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_186_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which have a width of approximately 1.4 to 1.8 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.6961006116282606, 622.861145, 191.037201, 665.725281, 227.190308, 1.441561, 1.624486, 4.234051, -16.7408647211, -17.5216458572, 114.113522959, 1.55043607485, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

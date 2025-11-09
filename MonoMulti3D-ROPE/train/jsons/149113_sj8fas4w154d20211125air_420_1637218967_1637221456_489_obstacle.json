@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_489_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5375796966068342, 942.86145, 120.82476, 975.635742, 151.30075, 1.530602, 1.866823, 4.324059, -2.39537905791, -22.1820721052, 134.388943034, -1.55540203659, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_489_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a height ranging approximately between 1.4 to 1.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.8322575072104623, 1725.850952, 126.384285, 1872.158691, 163.767014, 1.445033, 3.054927, 5.625681, 37.0521825584, -16.197507763, 101.385574975, 3.18263657317, 'black']",
+                "['bus', 0, 0, 2.8451992704971105, 1693.74231, 116.192307, 1840.380372, 155.56746, 1.637319, 2.878241, 6.07748, 37.4185243425, -17.3989962349, 106.649200693, 3.18263657317, 'black']",
+                "['car', 1, 1, 2.7669052360021267, 1884.175415, 134.648514, 1919.0, 170.482071, 1.587274, 1.890489, 4.031322, 47.5298063398, -17.417526761, 111.304677654, 3.17048926606, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_489_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses that are not occluded and are side-facing me, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.8322575072104623, 1725.850952, 126.384285, 1872.158691, 163.767014, 1.445033, 3.054927, 5.625681, 37.0521825584, -16.197507763, 101.385574975, 3.18263657317, 'black']",
+                "['bus', 0, 0, 2.8451992704971105, 1693.74231, 116.192307, 1840.380372, 155.56746, 1.637319, 2.878241, 6.07748, 37.4185243425, -17.3989962349, 106.649200693, 3.18263657317, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_61_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom",
+                "appearance : white",
+                "distance : 51.8 m"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, appear white and are within approximately 50 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.628019092723231, 1014.862427, 756.070251, 1249.559204, 1015.713684, 0.953988, 1.671419, 4.219486, 1.12602342977, 2.9374683089, 24.0674250394, 4.6747712028, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_61_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are identified as vans, have a width ranging approximately from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.511471980478938, 1358.461426, 746.222107, 1626.594116, 1009.445862, 1.091285, 1.503717, 3.897149, 4.24034764688, 2.93827243074, 24.0120770145, 4.6862622024, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_61_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 51.3 m",
+                "place : bottom",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and approximately 51.3 meters away, are partially occluded and facing away from me, with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.5108207610549946, 675.295776, 732.638306, 909.429687, 1009.202149, 1.116946, 1.749559, 4.286368, -1.64686824325, 2.89127356348, 24.1138796667, -1.57901032364, 'silver-grey']",
+                "['car', 0, 1, 4.628019092723231, 1014.862427, 756.070251, 1249.559204, 1015.713684, 0.953988, 1.671419, 4.219486, 1.12602342977, 2.9374683089, 24.0674250394, 4.6747712028, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

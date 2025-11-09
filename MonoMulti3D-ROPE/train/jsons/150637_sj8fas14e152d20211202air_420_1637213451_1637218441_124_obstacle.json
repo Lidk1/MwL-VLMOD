@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_124_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "distance : 72.1 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 72 meters, are side-facing me and partially occluded, have lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.858337074888115, 1618.530151, 165.855759, 1811.509765, 244.574341, 1.821207, 1.979416, 4.706879, 21.1269201386, -8.28298207264, 62.0375271977, 3.18656908865, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_124_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, partially occluded, and side-facing me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8727376946581478, 1501.423828, 161.219849, 1628.31665, 216.726471, 1.481478, 1.756951, 3.627826, 19.6416240033, -10.4269321726, 71.9922653148, 3.1390850239, 'white']",
+                "['car', 0, 1, 2.867326443863809, 1580.205322, 173.506241, 1730.095703, 235.791351, 1.501265, 1.823152, 3.842259, 20.493385154, -8.94334883922, 65.3156240904, 3.1713581724, 'white']",
+                "['car', 0, 1, 0.4062082052150076, 37.673573, 266.241638, 225.216267, 341.659271, 1.453369, 1.763916, 3.778035, -20.3896312893, -4.96876513394, 53.7667242317, 0.0437394698153, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_124_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "appearance : black",
+                "facing_direction : side facing me",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are black in appearance, side facing me, and located at the top right, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.883238862775418, 1535.981445, 170.032974, 1695.909546, 226.053253, 1.397036, 1.81442, 4.41927, 20.2826719187, -9.66675475616, 68.535952337, 3.17096864459, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

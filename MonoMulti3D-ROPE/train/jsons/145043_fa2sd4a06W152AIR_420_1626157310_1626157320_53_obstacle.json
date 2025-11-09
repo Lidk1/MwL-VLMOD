@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145043_fa2sd4a06W152AIR_420_1626157310_1626157320_53_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : van",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are vans and not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.678780920551103, 1133.848755, 312.915802, 1220.57312, 405.936096, 1.52506, 1.896006, 4.505373, 4.99326779822, -3.81499412416, 52.4525075258, 4.77369088894, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145043_fa2sd4a06W152AIR_420_1626157310_1626157320_53_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5649285919220401, 1011.183838, 218.661346, 1061.276123, 268.080932, 1.497244, 1.923094, 4.135139, 2.69401417749, -11.0264473446, 86.0240510251, -1.53362183594, 'black']",
+                "['car', 0, 1, -1.529396042955145, 1025.556641, 182.281616, 1066.047974, 217.940216, 1.461065, 1.918109, 4.2465, 4.03862111841, -16.811352707, 112.796464069, -1.49360683013, 'white']",
+                "['car', 0, 1, 1.6973955593641752, 821.49762, 172.358215, 860.029969, 206.631347, 1.500215, 1.581783, 4.252367, -6.9785053499, -18.2323829999, 118.565392009, 1.63860552362, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145043_fa2sd4a06W152AIR_420_1626157310_1626157320_53_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : white",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are white vans, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.8150757463992544, 629.314026, 196.455933, 692.193237, 255.951279, 1.92666, 1.441008, 4.618649, -12.5346735929, -11.8124410012, 88.4979793234, 1.67437369066, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

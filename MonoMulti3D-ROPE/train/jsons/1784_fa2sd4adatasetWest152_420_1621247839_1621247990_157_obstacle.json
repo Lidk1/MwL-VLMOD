@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_157_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 26.7 m",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 26.7 meters away, are white and facing away from me, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.606707399878395, 1036.368408, 971.268555, 1357.652344, 1079.0, 0.690938, 1.767631, 4.258308, 1.30329255286, 3.97152984825, 19.2896371478, 4.67416926053, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_157_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "facing_direction : facing me",
+                "distance : 69.6 m"
+            ],
+            "public_description": "Vehicles, which are cars facing me and located within approximately 70 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.842053652510243, 33.559177, 453.633575, 231.691394, 590.755981, 1.123023, 1.462653, 5.015119, -12.6569920096, -0.271217072597, 41.0007514559, 1.54263310446, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_157_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a black appearance, are approximately 1.0 to 1.4 meters in height.",
+            "label_3": [
+                "['car', 2, 1, -1.4071761914562118, 206.497925, 845.158264, 515.906433, 1079.0, 1.013966, 1.673136, 4.235874, -4.88912203112, 3.60843000766, 21.9999553597, -1.62585566569, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

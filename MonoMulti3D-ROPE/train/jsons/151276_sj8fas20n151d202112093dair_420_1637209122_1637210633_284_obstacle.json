@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_284_obstacle.json",
+            "public_properties": [
+                "height : 3.0 to 3.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 3.0 to 3.4 meters, are present in the scene.",
+            "label_3": [
+                "['bus', 0, 0, 1.5940198762483266, 872.593079, 57.968491, 911.355164, 109.47387, 3.196151, 2.672211, 9.454318, -5.39227911226, -33.3408131354, 165.250981491, 1.56140060563, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_284_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 168.7 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 168.7 meters away and facing away from me, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.692652786386698, 899.696472, 513.051208, 1046.047851, 665.114746, 0.787139, 1.721603, 4.191432, 0.06895939868, 0.492295679257, 27.9963369039, 4.69511593931, 'white']",
+                "['car', 0, 0, -1.5455332760864116, 962.772156, 128.53418, 998.855164, 172.890076, 1.750979, 1.660513, 4.275316, 0.881867409212, -19.0766544522, 109.288562692, -1.53746428654, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_284_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a height ranging approximately from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.675902192647711, 985.523438, 65.284706, 1026.764649, 103.432846, 2.543824, 3.053702, 8.884459, 3.51776716143, -37.1239758143, 181.875713773, 4.69524138052, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

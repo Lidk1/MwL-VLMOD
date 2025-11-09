@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_240_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : side facing me",
+                "place : top",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are side facing me, located at the top, and have a white appearance, are approximately 1.2 to 1.6 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 3.146169625048368, 872.593445, 263.30896, 1027.24292, 323.911499, 1.416654, 1.90223, 4.402843, -0.581403257298, -6.90066585087, 63.1730487939, 3.13696654155, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_240_obstacle.json",
+            "public_properties": [
+                "width : 1.0 to 1.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles which are facing away from me and have a width of approximately 1.0 to 1.4 meters are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.1547204593956142, 1586.484985, 470.436493, 1793.755981, 601.823364, 1.033347, 1.152257, 4.418663, 10.6540057432, -0.0543721705475, 32.1414979685, -0.834646063812, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_240_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded, identified as cars, facing side towards me, and located at the top, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.268030303770243, 689.301514, 256.269226, 834.839478, 311.899292, 1.348282, 1.716064, 4.147449, -6.20964359528, -7.4738518979, 65.4319832428, 3.17341141675, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

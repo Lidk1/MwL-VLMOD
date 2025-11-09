@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_297_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : red",
+                "distance : 75.8 m"
+            ],
+            "public_description": "Vehicles, which are red in appearance and located within approximately 75 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.644263907591817, 1006.105652, 545.993652, 1164.297485, 699.369873, 1.057183, 1.755664, 4.263012, 1.14240989614, 1.03488498548, 35.8511859343, 4.67611845952, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_297_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : dark-brown",
+                "occlusion : no occluded",
+                "distance : 106.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are dark-brown in appearance and not occluded, are located at a distance of approximately 100 meters, and are identified as cars, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.60329899887091, 1133.06665, 395.816193, 1260.843505, 516.014466, 1.406372, 1.765722, 4.244148, 3.53105475924, -1.35887836937, 48.404796963, 4.67611845952, 'dark-brown']",
+                "['car', 0, 0, -1.5507013462851817, 846.867065, 255.218231, 907.667175, 312.803772, 1.306768, 1.738527, 4.113346, -3.4507826004, -7.77591558885, 83.3518904737, -1.59207788962, 'dark-brown']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_297_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "appearance : silver-grey",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top and have a silver-grey appearance, are cars that measure approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 1.6031604461135385, 706.00177, 256.918396, 766.04602, 317.366913, 1.213141, 1.473408, 4.100605, -6.95557375774, -6.91897848222, 75.1871974308, 1.51091292176, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

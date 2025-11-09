@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_214_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "place : top left",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene, appear white and are partially occluded, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6750996774541358, 336.308716, 298.51709, 428.228668, 381.090851, 1.28283, 1.603102, 4.241921, -13.1251702676, -4.44774563316, 51.6615874721, 1.42630300588, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_214_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.725120627130834, 375.018799, 242.051208, 482.240448, 339.273315, 1.958287, 2.035856, 4.561729, -13.6843770599, -6.05783827807, 58.8444932333, 1.49663025622, 'white']",
+                "['car', 0, 0, 1.2472322066212622, 359.806305, 338.496674, 496.812866, 428.742676, 1.117005, 1.379812, 4.431291, -10.6115862548, -3.05267174321, 45.1692218859, 1.01648698335, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_214_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 60.7 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 60 meters, have lengths ranging from about 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.2472322066212622, 359.806305, 338.496674, 496.812866, 428.742676, 1.117005, 1.379812, 4.431291, -10.6115862548, -3.05267174321, 45.1692218859, 1.01648698335, 'white']",
+                "['car', 0, 1, 1.6750996774541358, 336.308716, 298.51709, 428.228668, 381.090851, 1.28283, 1.603102, 4.241921, -13.1251702676, -4.44774563316, 51.6615874721, 1.42630300588, 'white']",
+                "['car', 0, 0, -1.3171087495891303, 141.7117, 758.609802, 453.110199, 993.920288, 0.453132, 1.581989, 4.363867, -5.56704564464, 2.69035208643, 19.4808943171, -1.59545946527, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

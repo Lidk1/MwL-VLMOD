@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_192_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['truck', 1, 1, 2.729992414309218, 1744.471924, 303.536926, 1919.0, 396.06372, 2.170359, 2.514756, 6.995034, 26.510890417, -4.7055187732, 62.8597396827, 3.12910429918, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_192_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.589622456606619, 940.049561, 271.597839, 984.78003, 311.727386, 1.416174, 1.964987, 4.310617, -0.029540144344, -11.0476659487, 100.479485996, 1.58932846482, 'red']",
+                "['car', 0, 0, 0.2614528651976872, 113.523315, 392.553375, 325.368469, 477.394989, 1.519166, 1.765615, 4.186307, -16.9915095622, -2.01144226756, 49.9751453863, -0.0662849264707, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_192_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side-facing me, have a height ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 1, 0, 2.684525870974668, 1863.151855, 324.738464, 1919.0, 408.552215, 1.871495, 2.001147, 5.037129, 27.5290930355, -4.10858689013, 59.4881874877, 3.11794490172, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

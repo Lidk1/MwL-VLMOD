@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_241_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : bottom right",
+                "distance : 23.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located at the bottom right of the scene, which are approximately within 23.9 meters and not occluded, have heights ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.40208885404471, 1506.794556, 1052.852539, 1919.0, 1079.0, 1.687891, 1.641493, 4.315379, 4.16448014647, 4.88212679685, 15.3349022166, 4.66726226424, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_241_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which have a yellow-orange appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 1.6873711718354778, 532.637268, 204.448914, 587.368164, 245.270081, 1.252244, 1.618984, 4.139969, -16.9345475109, -12.5179172294, 108.259200699, 1.53220268506, 'yellow-orange']",
+                "['car', 0, 1, 1.7701545786007007, 401.043365, 290.123535, 494.23175, 370.958832, 1.484148, 1.397774, 4.293869, -13.4582367666, -5.09618116177, 68.4612069815, 1.57604776645, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_241_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : dark-brown"
+            ],
+            "public_description": "Vehicles, which have a dark-brown appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['car', 0, 0, -0.3302774798216015, 264.095886, 403.21701, 512.693481, 512.735534, 1.312757, 1.823615, 3.759382, -10.4378227268, -1.33740312544, 47.8475352336, -0.545060171796, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

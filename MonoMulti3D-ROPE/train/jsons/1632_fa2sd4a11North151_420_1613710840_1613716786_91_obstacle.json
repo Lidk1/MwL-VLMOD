@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_91_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white cars facing me and not occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8282630661322012, 312.651672, 215.364502, 392.775512, 274.803589, 1.461793, 1.442902, 4.24215, -19.2493714871, -9.23081623029, 71.8092648057, 1.56635795821, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_91_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear black, and are facing away from me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.693763489437071, 933.10376, 128.988998, 962.564575, 157.874862, 1.631127, 1.916138, 4.201519, 0.47925212845, -26.136585895, 148.023505428, 4.69700115397, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_91_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are not occluded, have a width of approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.655914136941345, 972.936584, 97.367157, 1014.494201, 147.93605, 3.214144, 2.543605, 11.837434, 4.04617588296, -30.6852792667, 168.8998094, 4.67986562711, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_239_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "distance : 97.6 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located at the top approximately 97.6 meters away, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.69953985433029, 943.03241, 257.374603, 1009.453369, 326.675384, 1.531412, 1.855237, 4.247139, -0.488517777212, -7.07299165435, 79.6351346297, 4.69340548096, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_239_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.9 to 2.3 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 4.543054399490195, 1281.92749, 153.135727, 1321.705322, 182.896393, 1.801201, 2.092652, 4.273574, 21.9399014328, -26.7034943606, 195.863186702, 4.65460584271, 'white']",
+                "['bus', 0, 0, 4.664511801104895, 1027.711792, 157.89386, 1105.800903, 269.217041, 3.167056, 2.28713, 12.06317, 2.64989462601, -11.2568076391, 101.753714235, 4.69054815603, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_239_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6526288561105191, 656.582153, 291.286652, 740.830993, 375.160157, 1.521565, 1.673511, 4.285267, -7.14290701581, -4.9383705462, 67.5420152108, 1.54726547274, 'white']",
+                "['car', 0, 1, 1.779713481055778, 246.158722, 231.972321, 317.931488, 283.151429, 1.337397, 1.472117, 4.228136, -24.1663274089, -9.69622613396, 94.0562021457, 1.52821851343, 'white']",
+                "['car', 0, 1, 1.658294001191997, 703.966125, 227.71611, 773.854675, 301.30484, 1.849149, 1.771775, 4.277107, -7.87098985047, -8.36743510147, 86.1215094782, 1.56715319357, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_63_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5336389199285991, 938.714661, 184.038269, 984.012085, 225.875946, 1.384713, 1.788038, 4.242787, 0.91406009379, -13.9349658845, 93.8923217676, -1.52390403211, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_63_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5336389199285991, 938.714661, 184.038269, 984.012085, 225.875946, 1.384713, 1.788038, 4.242787, 0.91406009379, -13.9349658845, 93.8923217676, -1.52390403211, 'black']",
+                "['car', 0, 1, 4.1470136197462795, 261.723053, 402.574097, 467.002991, 527.341065, 1.393868, 1.833259, 3.37084, -9.93161149298, -1.01891610167, 37.7297443169, 3.88962220065, 'yellow-orange']",
+                "['car', 0, 0, -1.3902685111644202, 341.224548, 575.17749, 574.741577, 778.688843, 1.062093, 1.795393, 4.201064, -5.3302494518, 1.58995277897, 24.7654972253, -1.60226339832, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_63_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 0.4 to 0.8 meters in height.",
+            "label_3": [
+                "['car', 0, 0, -1.2981706795206935, 132.798798, 780.726624, 455.162842, 1043.884644, 0.611473, 1.536525, 4.261451, -5.42498961087, 2.97516247027, 18.9231439906, -1.57736795542, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

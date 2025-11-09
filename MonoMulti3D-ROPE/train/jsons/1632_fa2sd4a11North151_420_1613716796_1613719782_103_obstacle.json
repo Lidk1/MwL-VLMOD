@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_103_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "objectName : car",
+                "distance : 60.4 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars without occlusion and located within approximately 60 meters, have a length ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.9032056789599623, 0.0, 368.266144, 178.565918, 488.089508, 1.465082, 2.074854, 4.5789, -16.3249895925, -1.67850312206, 39.4644460253, 3.51097644013, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_103_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "place : left",
+                "distance : 42.7 m"
+            ],
+            "public_description": "Vehicles on the left, which are located within approximately 42.7 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.521210621185487, 361.172363, 509.966125, 514.510315, 687.904846, 1.056513, 1.617619, 4.512075, -6.31450163406, 0.806259277894, 27.9116271342, -1.74369733463, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_103_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : van",
+                "occlusion : no occluded",
+                "distance : 42.1 m",
+                "appearance : blue"
+            ],
+            "public_description": "Vehicles, which are vans that are not occluded, are located approximately within 42.1 meters and have a blue appearance, with lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.521210621185487, 361.172363, 509.966125, 514.510315, 687.904846, 1.056513, 1.617619, 4.512075, -6.31450163406, 0.806259277894, 27.9116271342, -1.74369733463, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_422_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and partially occluded, are cars with a length ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6442642498796483, 788.736511, 155.191055, 827.171081, 192.620285, 1.284092, 1.390173, 4.361297, -8.34685793734, -15.2285507344, 100.470830878, 1.56137716662, 'white']",
+                "['car', 0, 1, 1.6925791250291304, 683.572083, 164.802979, 730.463929, 216.386368, 1.679421, 1.357292, 4.353748, -11.8963800895, -13.0722956345, 92.2174130435, 1.56428406673, 'white']",
+                "['car', 0, 1, 1.6594198237977358, 757.462524, 172.227142, 803.929321, 216.573898, 1.374544, 1.498781, 4.231994, -8.69770795342, -12.9129889629, 91.1481858466, 1.56428406673, 'white']",
+                "['car', 0, 1, 1.631423628639639, 805.641479, 127.256157, 842.421936, 163.270233, 1.492407, 1.611051, 4.373769, -8.73911095774, -18.8896506448, 115.362633098, 1.55581464365, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_422_obstacle.json",
+            "public_properties": [
+                "length : 13.3 to 13.7 m",
+                "occlusion : no occluded",
+                "distance : 84.9 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are not occluded and located approximately 84.9 meters away in the top right area, have lengths ranging from 13.3 to 13.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 3.033837080160327, 1325.557373, 129.645111, 1754.284912, 244.08699, 3.040612, 3.230846, 13.467719, 18.02051743, -9.57471612292, 72.8823542872, 3.2762304325, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_422_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a height ranging approximately from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.6819012365029444, 640.383667, 156.93103, 703.698547, 241.495681, 2.508926, 1.586448, 6.009932, -12.0276663449, -11.0347344961, 83.3311252494, 1.53855537864, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

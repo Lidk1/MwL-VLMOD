@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_280_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "occlusion : partially occluded",
+                "distance : 60.3 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 60 meters, have widths ranging from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.7517277436589023, 0.0, 367.847046, 184.634399, 468.633209, 0.953123, 2.123974, 4.990453, -16.4347184055, -1.72084706233, 45.2597946957, 2.40341323023, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_280_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a black appearance, are approximately 1.0 to 1.4 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 4.661314402391247, 880.63623, 174.129501, 924.378356, 208.453903, 1.152452, 1.709665, 4.21931, -5.12954380333, -14.7206337041, 122.874655207, 4.61959247785, 'black']",
+                "['car', 2, 0, -1.2859727278191642, 0.0, 741.299438, 99.103279, 1044.343017, 1.106706, 1.780951, 4.25163, -8.89506888023, 2.97934046056, 22.5614454207, -1.66152080325, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_280_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.757011591445105, 188.863495, 216.720795, 267.565735, 280.437165, 1.44069, 1.473048, 4.251472, -23.5971665028, -8.01587480743, 82.999880599, 1.48001661836, 'black']",
+                "['car', 0, 1, 1.7145038117429472, 315.657471, 206.031235, 392.882782, 271.289276, 1.549467, 1.703403, 4.216328, -20.4157221427, -8.50679086274, 85.4637816792, 1.48001661836, 'black']",
+                "['car', 0, 1, 1.771492848452344, 150.822723, 203.27623, 219.000412, 259.412537, 1.37931, 1.258421, 4.235923, -26.8665408719, -9.25401517655, 89.5488126192, 1.48001661836, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

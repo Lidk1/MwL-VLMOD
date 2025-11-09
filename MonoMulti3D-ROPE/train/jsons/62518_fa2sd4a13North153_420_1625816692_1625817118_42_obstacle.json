@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62518_fa2sd4a13North153_420_1625816692_1625817118_42_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "distance : 39.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 39.3 meters, are identified as cars with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6456738820696675, 748.643616, 639.347717, 934.35199, 842.755371, 0.504049, 1.54372, 4.659146, -1.63713236976, 1.94001834368, 22.0824879118, 4.5716721287, 'blue']",
+                "['car', 0, 0, -1.500562550867545, 404.431335, 662.167847, 624.325378, 871.924683, 0.556695, 1.762265, 4.295118, -4.58577123727, 2.15362053798, 21.4151818334, -1.71151317848, 'white']",
+                "['car', 0, 0, -0.20949281976679834, 1041.081665, 374.127655, 1314.080078, 472.94693, 1.280214, 1.761043, 4.563899, 3.21427250124, -1.53511296933, 39.1109862882, -0.127493732591, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62518_fa2sd4a13North153_420_1625816692_1625817118_42_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which have a height ranging from approximately 1.0 to 1.4 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.7642139880886953, 224.901459, 259.622375, 326.694489, 332.662261, 1.321097, 1.704462, 4.264801, -19.0423264589, -5.74144337193, 58.1341911409, 1.44767009804, 'blue']",
+                "['car', 2, 1, 1.9853815850375225, 0.0, 270.611237, 61.657104, 344.119324, 1.27783, 1.236704, 4.416646, -25.8673023022, -5.36273792938, 56.9785252283, 1.55922003644, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62518_fa2sd4a13North153_420_1625816692_1625817118_42_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : blue",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are blue in appearance, not occluded, and identified as vans, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.5690667641405076, 667.541138, 864.988159, 955.75177, 1079.0, 0.913511, 1.769278, 4.225548, -1.29451373643, 3.74666785689, 15.737261478, -1.65113986308, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.988324,0.000000,995.005115,0,0.000000,2328.819450,551.326708,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.0001076615,-0.9757096,-0.2190681,7.15594100952"
+        }
+    ]
+]

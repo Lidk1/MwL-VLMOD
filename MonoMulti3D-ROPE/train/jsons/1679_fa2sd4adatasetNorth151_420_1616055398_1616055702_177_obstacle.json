@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_177_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3524679374662876, 202.388824, 702.866516, 495.946533, 963.46344, 0.91992, 1.735173, 4.291638, -5.45170720837, 2.69385569194, 20.7820206293, -1.60901540752, 'black']",
+                "['car', 0, 0, -1.4752803382651924, 1370.515259, 333.226257, 1475.252075, 417.573974, 1.123766, 1.828307, 4.256164, 10.731247781, -3.4835388609, 48.5267808502, -1.25764222581, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_177_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.55513111996397, 1278.783325, 200.266846, 1344.14209, 256.885651, 1.631391, 1.703391, 4.287203, 13.7647217805, -11.0483867571, 81.4048934908, 4.72263632654, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_177_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['car', 0, 0, -1.4752803382651924, 1370.515259, 333.226257, 1475.252075, 417.573974, 1.123766, 1.828307, 4.256164, 10.731247781, -3.4835388609, 48.5267808502, -1.25764222581, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_279_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "distance : 51.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 51.7 meters and not occluded, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8186434762204609, 347.803925, 334.681549, 471.819001, 426.020721, 1.165551, 1.422558, 4.112378, -11.2481944643, -3.10977291569, 44.0403992334, 1.56858305926, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_279_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are facing me, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8186434762204609, 347.803925, 334.681549, 471.819001, 426.020721, 1.165551, 1.422558, 4.112378, -11.2481944643, -3.10977291569, 44.0403992334, 1.56858305926, 'black']",
+                "['car', 0, 0, 0.8584295989131845, 822.19751, 286.127045, 965.048706, 357.971833, 1.286562, 1.829973, 3.455712, -1.96849684541, -5.38600484979, 55.5501860529, 0.823008052478, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_279_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : white",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white cars facing sideways towards me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.2538687129041013, 1631.650024, 332.158295, 1854.660278, 429.23404, 1.589981, 1.735031, 3.960396, 16.0430609687, -2.99329015324, 45.4952856349, 0.0851483084298, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

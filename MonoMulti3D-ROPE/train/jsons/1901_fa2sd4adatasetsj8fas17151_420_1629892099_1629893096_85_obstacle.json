@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_85_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 96.4 m"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located within approximately 96.4 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3362308428699883, 85.045219, 745.401184, 444.750633, 1051.397461, 0.963842, 1.669613, 4.248442, -5.605651932, 2.80011674549, 21.2034596663, -1.5946919331, 'white']",
+                "['car', 0, 0, -1.533124334503667, 739.850342, 461.921051, 876.611267, 588.177856, 0.921416, 1.735105, 4.323893, -2.88654384366, -0.031983031198, 38.8216409101, -1.60734175339, 'black']",
+                "['car', 0, 0, 4.624910038848514, 991.998169, 509.60379, 1157.265991, 677.636535, 1.179286, 1.658113, 4.080519, 0.630459268836, 0.931646001842, 34.3229116161, 4.64327644041, 'yellow-orange']",
+                "['car', 0, 0, -1.5505003883196053, 794.323853, 281.971863, 868.687684, 347.008759, 1.041594, 1.705478, 4.255499, -4.50307581924, -5.07374032461, 67.3672494408, -1.61724479423, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_85_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "distance : 67.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately 67.7 meters away, are white and have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3362308428699883, 85.045219, 745.401184, 444.750633, 1051.397461, 0.963842, 1.669613, 4.248442, -5.605651932, 2.80011674549, 21.2034596663, -1.5946919331, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_85_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.5 to 1.9 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 4.626965603471647, 981.418579, 208.75354, 1046.282226, 264.272675, 1.459965, 1.856374, 4.292033, -0.17074399354, -9.75327033441, 95.9313220078, 4.62518574878, 'yellow-orange']",
+                "['car', 0, 0, 4.624910038848514, 991.998169, 509.60379, 1157.265991, 677.636535, 1.179286, 1.658113, 4.080519, 0.630459268836, 0.931646001842, 34.3229116161, 4.64327644041, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

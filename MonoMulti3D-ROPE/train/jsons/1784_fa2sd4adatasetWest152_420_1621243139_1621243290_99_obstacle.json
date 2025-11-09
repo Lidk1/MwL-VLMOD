@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_99_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me, have a height ranging from approximately 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.781904975833702, 411.762787, 309.755859, 480.201996, 367.592682, 0.88599, 0.707663, 4.234788, -12.9970556605, -4.97819083016, 65.8133274721, 1.58693015683, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_99_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 2, 1, -1.3613855894194173, 237.558609, 836.738098, 577.597122, 1079.0, 1.065042, 1.773803, 4.384612, -4.60727203075, 3.63866702236, 22.4797010359, -1.5635386487, 'white']",
+                "['car', 0, 1, 4.515597376817885, 1362.163696, 811.239807, 1664.580078, 1042.543091, 0.60376, 1.699158, 4.253625, 4.30704982383, 3.04493462426, 23.4724753995, 4.69707223536, 'white']",
+                "['car', 0, 0, -1.5540401999969453, 1021.785706, 186.574142, 1068.585938, 223.256942, 1.299888, 1.995923, 4.204231, 2.34827055024, -14.9940975565, 121.969992344, -1.53478972352, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_99_obstacle.json",
+            "public_properties": [
+                "height : 3.0 to 3.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 3.0 to 3.4 meters.",
+            "label_3": [
+                "['bus', 1, 1, 3.4237198928871324, 0.0, 302.052704, 557.505798, 512.401367, 3.136609, 2.794375, 11.854794, -13.7590670566, -1.29951687105, 48.2754735678, 3.1460700629, 'white']",
+                "['bus', 0, 1, 1.787194840360766, 244.447693, 204.901077, 433.760254, 374.541992, 3.161564, 2.268015, 10.712783, -16.2975352571, -5.47954072512, 69.9018866337, 1.55813799723, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_50_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.699291971444992, 447.302979, 222.45163, 519.241761, 280.541718, 1.341021, 1.616039, 4.328693, -15.0408086315, -8.17619675309, 84.5616343669, 1.52326489096, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_50_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.22892855522739003, 1564.984375, 411.786011, 1878.380493, 522.764527, 1.321735, 1.793146, 4.440978, 11.7889830874, -0.712787260246, 43.7968609632, 0.0340133887922, 'white']",
+                "['car', 0, 0, 1.699291971444992, 447.302979, 222.45163, 519.241761, 280.541718, 1.341021, 1.616039, 4.328693, -15.0408086315, -8.17619675309, 84.5616343669, 1.52326489096, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_50_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "distance : 84.8 m",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars facing sideways towards me at a distance of approximately 85 meters, have a height ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.15721298237508377, 364.873077, 372.1987, 663.57611, 521.657288, 1.873357, 1.849166, 4.292685, -7.07039160101, -0.705330108775, 42.7437848969, -0.00671598058894, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

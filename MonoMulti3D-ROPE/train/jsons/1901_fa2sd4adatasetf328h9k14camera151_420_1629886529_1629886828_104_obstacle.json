@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_104_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : bottom left",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the bottom left of the scene, facing away from me and not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.504974326586078, 454.620605, 757.336731, 724.120056, 1010.178406, 0.617237, 1.810994, 4.212951, -2.83411042846, 2.63053738593, 21.9686572923, -1.63327270337, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_104_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and identified as cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.504974326586078, 454.620605, 757.336731, 724.120056, 1010.178406, 0.617237, 1.810994, 4.212951, -2.83411042846, 2.63053738593, 21.9686572923, -1.63327270337, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_104_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "distance : 40.4 m",
+                "objectName : van",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are vans facing away from me and are approximately 40 meters away, have a yellow-orange appearance and a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.501339305413481, 1316.695435, 670.10675, 1618.809449, 968.433044, 1.185694, 1.582036, 4.396574, 4.17084950163, 2.55129351116, 23.5796316, 4.67641198875, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

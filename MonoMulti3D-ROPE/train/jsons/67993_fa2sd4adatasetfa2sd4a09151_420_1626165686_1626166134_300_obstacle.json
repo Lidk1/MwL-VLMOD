@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_300_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.6247134989080478, 731.236938, 173.388123, 775.04895, 225.352082, 1.97, 1.772361, 4.721275, -10.1464720233, -15.4839756639, 102.259701796, 1.52581462266, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_300_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : bottom",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "distance : 87.3 m"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, are not occluded, facing away from me, and are within approximately 87 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5280553902402028, 816.037903, 638.892822, 1000.331055, 835.033447, 0.676351, 1.6789, 4.196749, -0.5446723094, 1.8124376351, 22.20425951, -1.55258055402, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_300_obstacle.json",
+            "public_properties": [
+                "height : 2.5 to 2.9 m",
+                "distance : 21.4 m",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are located approximately 21.4 meters away in the bottom right area, have heights ranging from 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.582179167822371, 1053.633545, 599.358582, 1836.57544, 1079.0, 2.717575, 2.707382, 10.815553, 2.04688807616, 4.0569714724, 14.3193995155, 4.72416242487, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

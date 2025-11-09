@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_38_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and not occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6364307551520425, 842.818542, 285.063568, 894.705383, 334.202118, 1.453122, 1.720011, 4.332925, -3.679703022, -8.58836223544, 85.2039510419, 1.59327057488, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_38_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6364307551520425, 842.818542, 285.063568, 894.705383, 334.202118, 1.453122, 1.720011, 4.332925, -3.679703022, -8.58836223544, 85.2039510419, 1.59327057488, 'black']",
+                "['car', 0, 0, 3.247101618905139, 1529.095093, 314.705353, 1676.715088, 368.582855, 1.406273, 1.836851, 4.433165, 21.0537608264, -6.15159016855, 71.7473315751, 3.53253212461, 'black']",
+                "['car', 0, 0, 4.613323226570968, 1134.92981, 260.329803, 1181.482911, 304.655853, 1.562144, 1.64294, 5.048497, 8.92653552033, -11.3395305953, 100.171852789, 4.70220067785, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_38_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and are partially occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5957678089417788, 875.910034, 257.139313, 915.642334, 291.494721, 1.184842, 1.690438, 4.390695, -3.08823576673, -11.8309509321, 99.8183674106, 1.56483912251, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

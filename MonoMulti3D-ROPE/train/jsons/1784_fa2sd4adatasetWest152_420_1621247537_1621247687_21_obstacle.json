@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247537_1621247687_21_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "facing_direction : facing me",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top of the scene, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5838399012019087, 693.170715, 264.74118, 753.722778, 327.354888, 1.323936, 1.639652, 4.206135, -7.65594425537, -6.9916138422, 78.8799071984, 1.48708473162, 'white']",
+                "['car', 0, 1, 1.6101288176024684, 623.876404, 242.472778, 679.069031, 299.98233, 1.380312, 1.529931, 4.258011, -10.7345772636, -8.50661109073, 87.1455727687, 1.48756638529, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247537_1621247687_21_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have lengths ranging from approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6725015097473426, 422.727112, 273.057892, 519.862854, 367.911286, 1.828252, 1.891608, 4.585957, -13.106031401, -5.28409485799, 69.7637034301, 1.48680273413, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247537_1621247687_21_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top left of the scene with a white appearance, have lengths ranging from approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6725015097473426, 422.727112, 273.057892, 519.862854, 367.911286, 1.828252, 1.891608, 4.585957, -13.106031401, -5.28409485799, 69.7637034301, 1.48680273413, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_196_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are not occluded, have lengths ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.48643342564139186, 238.19252, 262.491638, 449.205627, 350.730713, 1.548549, 1.853481, 4.314472, -15.4571706755, -4.69876260231, 63.74850555, -0.724313615355, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_196_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, -0.342617169946375, 1809.864258, 428.572601, 1919.0, 538.893554, 1.356119, 1.820099, 4.421938, 15.5628821451, -0.507111929091, 45.7918617118, -0.0150029864599, 'black']",
+                "['car', 1, 1, -0.3381378740477242, 1792.973145, 376.560638, 1919.0, 496.202301, 1.66944, 1.828178, 4.38998, 16.242524809, -1.22931766358, 49.2844242242, -0.0197807500022, 'black']",
+                "['car', 0, 1, 1.6968594371574444, 172.441513, 198.09111, 240.284073, 248.01683, 1.260728, 1.635376, 4.310179, -27.3155959691, -10.0050001021, 93.4437261848, 1.41246208017, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_196_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.1425304673546486, 722.194946, 231.690933, 845.015197, 300.80011, 1.45525, 1.779622, 4.525989, -6.65129298624, -7.13562882241, 79.129925118, -1.22638868643, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

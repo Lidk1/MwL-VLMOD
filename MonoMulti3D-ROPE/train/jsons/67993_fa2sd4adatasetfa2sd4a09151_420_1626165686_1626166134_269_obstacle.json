@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_269_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars that are not occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.8016139248398684, 1638.150635, 286.5896, 1825.161988, 352.740265, 1.381182, 1.867513, 4.135443, 19.8658702912, -5.54093789481, 57.0265792518, 3.13682839857, 'white']",
+                "['car', 0, 0, 1.6646088780143216, 619.723694, 212.060165, 675.922424, 255.911254, 1.276691, 1.767498, 4.274633, -12.6143811393, -11.8625142075, 85.5260098901, 1.51817288158, 'white']",
+                "['car', 0, 0, -1.5464182131490911, 799.815125, 686.05127, 1004.570618, 917.049439, 0.754267, 1.733286, 4.19673, -0.58731736596, 2.29691763794, 20.6307492079, -1.57487858447, 'white']",
+                "['car', 0, 0, -1.4514627259328094, 484.487976, 673.708069, 719.847778, 879.757691, 0.58491, 1.706011, 4.255682, -3.41366362039, 2.03033780794, 20.944198256, -1.61303053362, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_269_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "appearance : white",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white cars facing me and partially occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6584363535751556, 635.272705, 202.917496, 688.096924, 242.015641, 1.224995, 1.814827, 4.27176, -12.9456594554, -13.2411230642, 91.6892385609, 1.51817288158, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_269_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.647483103521708, 730.031677, 174.980194, 773.93988, 225.300537, 1.904493, 1.687981, 4.454857, -10.1668636819, -15.4239425597, 101.90202471, 1.54804122018, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

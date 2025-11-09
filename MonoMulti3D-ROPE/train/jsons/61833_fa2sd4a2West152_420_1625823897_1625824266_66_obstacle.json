@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "61833_fa2sd4a2West152_420_1625823897_1625824266_66_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "objectName : car",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are cars located on the left side of the scene, have lengths ranging from approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.6647204577430355, 106.506493, 335.254211, 261.410241, 397.730011, 1.359299, 1.881891, 4.02781, -24.6119310816, -4.10654337816, 67.797772238, 0.316494152526, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "61833_fa2sd4a2West152_420_1625823897_1625824266_66_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "distance : 75.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a black appearance, and are located within approximately 75 meters, range in height from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.2679808028414865, 1495.765259, 209.106308, 1606.355591, 274.196655, 1.367431, 2.088474, 4.015738, 17.1364568386, -7.52996715967, 66.0536288488, 1.52181720442, 'black']",
+                "['car', 0, 0, 0.8224614444360185, 1700.18811, 225.434891, 1880.530273, 298.599518, 1.3362, 1.772704, 4.293166, 20.1667726198, -5.67921396834, 54.7831396242, 1.17518678564, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "61833_fa2sd4a2West152_420_1625823897_1625824266_66_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "appearance : white",
+                "distance : 68.8 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located approximately within 68.8 meters, have a width ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.221665808961371, 1094.398193, 246.155228, 1215.924438, 330.394806, 1.786185, 1.432426, 4.092913, 4.74519156547, -5.36674145772, 59.8336187055, 4.30080661189, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.969252,0.000000,982.541072,0,0.000000,2334.065991,530.992877,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.09104858,-0.9770212,-0.1927169,6.88000822067"
+        }
+    ]
+]

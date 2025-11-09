@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_216_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['truck', 0, 1, 0.3304453004249671, 52.25721, 115.735039, 148.677796, 165.118088, 2.520485, 2.753436, 4.3866, -48.680820638, -22.0014677069, 126.894537592, -0.0358716971992, 'black']",
+                "['car', 0, 1, 4.6447576435201725, 925.577881, 141.806396, 956.251953, 170.328186, 1.375669, 1.553421, 4.342601, 0.00732364571, -22.4707186924, 131.075463981, 4.64481351703, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_216_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "distance : 133.0 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately 133.0 meters away and have a white appearance, range in length from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.1318211316499431, 369.932434, 338.541687, 525.935303, 433.379395, 1.218532, 1.421059, 4.132565, -10.0070076792, -2.88914752444, 44.3208604106, 0.909759163889, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_216_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "objectName : van",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are vans located at the top left of the scene, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.4870965949317176, 324.033478, 281.589844, 405.441223, 390.892151, 1.743376, 1.314585, 4.682707, -13.1248450171, -4.13087771975, 49.8359960476, 1.2295831777, 'black']",
+                "['van', 0, 1, 1.7456497162517017, 446.443176, 225.872192, 526.22229, 298.406128, 1.659212, 1.567658, 4.533091, -13.880655548, -7.9994072092, 67.1177860339, 1.54171436233, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

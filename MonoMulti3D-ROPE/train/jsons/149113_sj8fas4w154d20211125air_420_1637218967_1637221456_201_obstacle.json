@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_201_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are approximately 1.8 to 2.2 meters in width.",
+            "label_3": [
+                "['car', 0, 0, -1.5288182240392265, 926.751648, 158.171844, 971.043152, 197.752487, 1.403157, 1.837142, 4.236122, -2.23851277951, -14.5349711089, 99.6970074207, -1.55126761117, 'white']",
+                "['car', 0, 0, -1.5521067857385022, 965.559631, 229.860809, 1029.531494, 290.083191, 1.281587, 1.864199, 4.386247, 0.00326181619049, -7.22073685227, 66.700733023, -1.55205788348, 'white']",
+                "['car', 0, 0, 4.70721336163905, 1029.803467, 163.467728, 1075.857544, 209.269944, 1.586135, 1.969585, 4.13226, 2.37013948563, -13.5218729009, 95.9207101819, 4.73191769601, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_201_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "distance : 79.4 m",
+                "occlusion : no occluded",
+                "appearance : blue"
+            ],
+            "public_description": "Vehicles, which are facing me, are located approximately within 79.4 meters, are not occluded, and have a blue appearance, with lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8660407054460555, 300.337646, 213.553223, 385.558105, 266.703919, 1.250596, 1.471034, 4.204469, -21.5172810674, -8.46119311477, 71.9507016205, 1.57545029237, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_201_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging approximately from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.766654518329034, 512.053711, 153.365005, 583.415894, 221.893234, 2.242249, 1.851788, 4.714697, -18.1206758871, -12.0082172514, 88.2276393996, 1.56408601793, 'white']",
+                "['van', 0, 1, 1.8055371103064553, 443.779388, 168.713181, 524.589233, 244.601578, 2.198867, 1.717257, 4.663497, -18.5551009309, -10.0481208189, 79.2157685367, 1.57545029237, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_335_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5540519146551606, 814.740906, 207.686554, 868.899109, 259.74057, 1.344715, 1.763712, 4.275868, -3.22759863346, -9.00369780018, 94.297265457, 1.51983735846, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_335_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5540519146551606, 814.740906, 207.686554, 868.899109, 259.74057, 1.344715, 1.763712, 4.275868, -3.22759863346, -9.00369780018, 94.297265457, 1.51983735846, 'white']",
+                "['car', 0, 0, -1.4997235731787215, 798.083069, 616.921631, 993.003723, 824.473816, 1.008856, 1.688042, 4.24384, -0.33725515249, 2.21399771848, 28.3817740754, -1.51160582125, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_335_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "appearance : silver-grey",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are silver-grey vans with no occlusion, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.1095698306911805, 820.832031, 302.16983, 972.381042, 403.911804, 1.490288, 1.285104, 4.574614, -0.865445100636, -2.88241873377, 57.9993795861, 1.09464931114, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

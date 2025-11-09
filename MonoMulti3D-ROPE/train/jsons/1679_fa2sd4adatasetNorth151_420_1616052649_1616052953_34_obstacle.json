@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_34_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "distance : 91.5 m",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 91.5 meters, facing me, and have a black appearance, whose heights range from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.904197482566391, 139.662476, 254.629593, 247.412079, 330.773071, 1.462595, 1.244491, 4.700175, -20.3813895111, -6.37174553224, 59.9082754813, 1.57627082149, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_34_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4697718208561452, 356.095306, 965.791199, 732.850952, 1079.0, 1.14284, 2.154508, 4.334467, -2.65317793364, 4.64381234644, 15.8495381993, -1.63563179342, 'black']",
+                "['truck', 0, 0, 0.3978820788891736, 51.038132, 115.115273, 161.343735, 174.03267, 3.063694, 2.011503, 5.3783, -48.2715554072, -21.4662268453, 126.735693054, 0.0339631301102, 'black']",
+                "['truck', 0, 0, 4.6034111474482895, 1109.678101, 159.798721, 1190.93396, 251.750854, 2.670636, 2.090208, 9.160088, 7.98473814733, -11.8304822647, 84.3155729585, 4.6978301959, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_34_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top left",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are not occluded and are facing me, have lengths ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7732797611101123, 437.524506, 181.388504, 493.502442, 222.882721, 1.375745, 1.4823, 4.22012, -20.3697435203, -14.054213282, 93.9030170402, 1.55966609562, 'silver-grey']",
+                "['car', 0, 0, 1.8224020172152473, 309.54071, 213.683533, 392.165954, 269.629181, 1.441642, 1.67026, 4.302685, -20.2965195822, -9.85689094751, 75.4648696511, 1.55966609562, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

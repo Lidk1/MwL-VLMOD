@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_282_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, are approximately 1.6 to 2.0 meters in height.",
+            "label_3": [
+                "['van', 1, 1, 0.1853608007897258, 0.0, 343.065979, 151.293076, 470.018494, 1.829236, 1.830516, 4.20613, -17.1707798288, -1.9616340751, 41.0477070918, -0.21083209099, 'white']",
+                "['car', 0, 1, 1.784679755308795, 380.525055, 211.766785, 465.967346, 284.003205, 1.779269, 1.670071, 4.601485, -16.6437440281, -8.83303232424, 70.6466367924, 1.55330736646, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_282_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and side facing me, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.3811966073790457, 50.917946, 117.129417, 153.835282, 171.494216, 2.806088, 2.363522, 4.831445, -48.5448411683, -21.6345103699, 126.850361003, 0.0156978460902, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_282_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "place : top left",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are white in appearance and partially occluded, have heights ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7996910832807689, 348.235535, 176.055038, 428.991761, 246.689437, 2.132112, 1.818118, 4.720596, -20.6677371296, -11.5226358768, 82.1800394425, 1.55330736646, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

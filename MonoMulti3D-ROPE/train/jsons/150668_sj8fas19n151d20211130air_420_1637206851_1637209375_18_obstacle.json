@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_18_obstacle.json",
+            "public_properties": [
+                "length : 4.8 to 5.2 m",
+                "distance : 102.1 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are approximately within 102.1 meters, are not occluded, white in appearance, and located on the left side, have lengths ranging from 4.8 to 5.2 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.040638968358620575, 238.505997, 355.282318, 533.836991, 481.336426, 1.6744, 1.947654, 4.955641, -9.69755120762, -1.13353754597, 48.8075184919, -0.236774307492, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_18_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 1, 0, 3.4877434649032875, 0.0, 364.513702, 177.084641, 455.760223, 1.373087, 1.832558, 4.147275, -16.615468848, -1.53563398784, 51.9499467683, 3.1781891947, 'white']",
+                "['car', 0, 0, 1.631860334816443, 763.551819, 198.461609, 823.226074, 245.132141, 1.275627, 1.87595, 4.357919, -5.11878324406, -9.99889849713, 99.7490188214, 1.58058868193, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_18_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.702075829095223, 963.854614, 175.516068, 1020.304809, 246.362061, 2.121978, 2.019348, 4.755337, 2.04169303977, -10.1485475733, 101.533488541, 4.72218168724, 'yellow-orange']",
+                "['van', 0, 0, -0.040638968358620575, 238.505997, 355.282318, 533.836991, 481.336426, 1.6744, 1.947654, 4.955641, -9.69755120762, -1.13353754597, 48.8075184919, -0.236774307492, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

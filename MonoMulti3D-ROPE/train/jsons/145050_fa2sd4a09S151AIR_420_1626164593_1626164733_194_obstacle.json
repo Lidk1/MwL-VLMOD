@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_194_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.3 to 1.7 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, -1.567992162328825, 912.68042, 143.74913, 938.390991, 170.714569, 1.587576, 1.809687, 4.429267, -3.1755677116, -27.1588996236, 156.08011345, -1.58833511042, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_194_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.49730806356199136, 0.0, 331.378784, 111.364326, 405.476684, 1.180638, 1.942998, 4.47579, -21.341848213, -3.60789166377, 47.4603901323, 0.07472273561, 'black']",
+                "['car', 0, 1, 1.6130756488435696, 775.985046, 159.542892, 804.321411, 187.996765, 1.38483, 1.530125, 4.229901, -10.9121988065, -22.0756800566, 132.385322275, 1.53083401293, 'white']",
+                "['car', 0, 0, -1.5139221602359652, 758.344299, 714.18103, 986.100097, 946.912109, 0.574091, 1.785455, 4.292861, -0.772701840702, 2.35568597254, 19.665067922, -1.55319507508, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_194_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "place : top",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and identified as cars without any occlusion, have lengths ranging approximately from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.2351786777445777, 778.864258, 271.262726, 954.599854, 329.570191, 1.250692, 1.971965, 4.695138, -2.83237719451, -6.49134930053, 60.5377496479, 3.18842581343, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

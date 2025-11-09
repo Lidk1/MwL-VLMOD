@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_185_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are facing me, not occluded, and have a red appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 1.7877265338517785, 265.233063, 284.314087, 365.834595, 361.165802, 1.307835, 1.373438, 4.255965, -15.5179844586, -4.88964536052, 64.8132929003, 1.55272440594, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_185_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "appearance : red",
+                "objectName : truck",
+                "distance : 72.9 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are red trucks facing me at a distance of approximately 70 meters, have a height ranging from 2.8 to 3.2 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.866502095409872, 37.566513, 200.29451, 181.687286, 349.554382, 3.0009, 1.376672, 6.83794, -21.6947519312, -5.61223494959, 69.358881866, 1.56335321671, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_185_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance, not occluded, and side-facing me, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.6816458640049516, 1734.622925, 329.233246, 1919.0, 435.993103, 1.626567, 1.893327, 4.711077, 17.1096353561, -2.60742798199, 52.5283638875, 2.99653050441, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

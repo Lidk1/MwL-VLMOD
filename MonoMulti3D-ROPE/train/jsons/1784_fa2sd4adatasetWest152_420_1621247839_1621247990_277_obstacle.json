@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_277_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.1430710700861346, 666.835815, 288.83017, 798.006408, 360.768311, 1.340943, 1.826855, 4.106924, -6.74650194968, -5.5557813487, 71.3911150948, 1.04885029807, 'black']",
+                "['car', 0, 1, 1.667043902986693, 664.341431, 268.663727, 742.54657, 329.615418, 1.240829, 1.747295, 4.217433, -8.01512635357, -6.75961157513, 76.9090266225, 1.56320307754, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_277_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : white",
+                "distance : 65.4 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located approximately within 65 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5620733832629363, 837.031494, 354.553741, 934.720886, 457.455078, 1.430818, 1.860433, 4.204495, -2.10137248143, -2.56643828936, 55.1178721543, -1.60017999291, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_277_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "appearance : silver-grey",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and identified as cars, are not occluded and are facing away from me, with a height ranging approximately between 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5549155965471388, 947.045959, 211.643494, 995.03601, 257.051331, 1.342633, 1.737774, 4.235294, -0.786146814128, -11.6282190567, 104.091949323, -1.56246787963, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

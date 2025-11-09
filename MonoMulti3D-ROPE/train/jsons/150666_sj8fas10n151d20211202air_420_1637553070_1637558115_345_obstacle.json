@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_345_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : side facing me",
+                "distance : 173.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, are located at a distance of approximately 170 meters and are not occluded, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.884403782833762, 1667.032715, 298.622101, 1884.835083, 391.174164, 1.659129, 1.932784, 4.210948, 17.7956609882, -3.6461968798, 61.4579097092, 3.16625391909, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_345_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 1.7 to 2.1 meters, are positioned at a distance of approximately 10 to 15 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.710091385084269, 723.097229, 148.958267, 768.837891, 213.534424, 2.322062, 1.919192, 5.181826, -9.87824456489, -14.1304674249, 119.000581594, 4.62727121276, 'black']",
+                "['car', 0, 0, 2.884403782833762, 1667.032715, 298.622101, 1884.835083, 391.174164, 1.659129, 1.932784, 4.210948, 17.7956609882, -3.6461968798, 61.4579097092, 3.16625391909, 'black']",
+                "['truck', 0, 0, -1.4274612804840343, 772.027771, 106.290222, 819.643494, 160.316742, 2.893034, 2.066441, 6.322182, -11.0866484251, -23.3544279269, 171.304506726, -1.49209010114, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_345_obstacle.json",
+            "public_properties": [
+                "length : 9.4 to 9.8 m",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are identified as trucks, have a length ranging approximately from 9.4 to 9.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.680951317750849, 400.888275, 340.227875, 720.902344, 867.062714, 3.028121, 2.529692, 9.57422, -4.20803333556, 1.49822106663, 27.1505529648, 4.5271858933, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

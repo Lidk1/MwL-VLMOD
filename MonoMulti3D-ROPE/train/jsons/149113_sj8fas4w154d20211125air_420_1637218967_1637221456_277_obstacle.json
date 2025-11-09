@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_277_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "distance : 36.6 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear black, and are located within approximately 36.6 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5082407764027843, 846.582825, 593.787354, 1038.361206, 823.339051, 0.957712, 1.631916, 4.20956, -0.466470293729, 2.00949388334, 21.8833412968, -1.52955377677, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_277_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : side facing me",
+                "distance : 154.5 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at a distance of approximately 150 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7054420105376824, 1889.936035, 134.545425, 1919.0, 162.693084, 1.222766, 1.847802, 3.9252, 47.8240671502, -17.8099376646, 111.429883527, 3.11085229068, 'black']",
+                "['car', 0, 0, 2.760564744224708, 1561.329956, 308.483826, 1772.528686, 386.209931, 1.325457, 1.839184, 4.01479, 14.7989980917, -3.2437414072, 48.6221781842, 3.05602334777, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_277_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars and are side facing me, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.796208385565514, 1023.938782, 317.681, 1250.011353, 400.051422, 1.100694, 2.705251, 4.046877, 2.86986427424, -2.93621487249, 46.0353007279, 2.85846832779, 'white']",
+                "['car', 0, 0, 2.7211409379691354, 555.622131, 337.425201, 813.747253, 438.346374, 1.16184, 2.07795, 4.28308, -5.86379555971, -2.03464089576, 41.0966990405, 2.57941466079, 'white']",
+                "['car', 0, 0, 2.7054420105376824, 1889.936035, 134.545425, 1919.0, 162.693084, 1.222766, 1.847802, 3.9252, 47.8240671502, -17.8099376646, 111.429883527, 3.11085229068, 'black']",
+                "['car', 0, 0, 2.760564744224708, 1561.329956, 308.483826, 1772.528686, 386.209931, 1.325457, 1.839184, 4.01479, 14.7989980917, -3.2437414072, 48.6221781842, 3.05602334777, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

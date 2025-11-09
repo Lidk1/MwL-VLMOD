@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_247_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "distance : 66.3 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately within 66.3 meters, are cars with lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.603693666868722, 958.606384, 714.644043, 1187.060669, 980.61322, 0.791464, 1.614562, 4.598955, 1.11479467048, 2.70967347383, 20.4540166028, 4.65814227788, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_247_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.834375880826633, 0.0, 368.249084, 94.482269, 458.355224, 1.152941, 1.971073, 3.960437, -18.370300412, -2.19697815927, 41.4027371195, 3.41677527035, 'black']",
+                "['car', 0, 0, -0.9378576126092097, 1199.921875, 314.276733, 1380.930786, 392.941467, 1.146312, 1.740789, 4.723626, 8.2790405475, -4.20020137394, 51.5524362972, -0.778622690296, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_247_obstacle.json",
+            "public_properties": [
+                "height : 2.6 to 3.0 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a height ranging from approximately 2.6 to 3.0 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.605158333025425, 1108.564209, 158.704895, 1193.27478, 254.336273, 2.919913, 2.458499, 6.624166, 7.9145455604, -11.4762917956, 83.1620713677, 4.70004268959, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

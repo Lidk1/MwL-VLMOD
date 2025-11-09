@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_108_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located on the top and are identified as cars without any occlusion, have lengths ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.0630796527516829, 959.734558, 228.112579, 1145.745605, 311.866577, 1.658328, 1.914065, 4.353354, 2.32101085316, -6.39006583609, 52.7284285592, -0.0190898432426, 'white']",
+                "['car', 0, 0, 1.6990221591856078, 656.688538, 134.127151, 706.989746, 172.572738, 1.354663, 1.713087, 4.298263, -12.4292606943, -17.9341473452, 99.5239755727, 1.57477832922, 'black']",
+                "['car', 0, 0, -1.5400941873697944, 874.232788, 136.772507, 919.892212, 174.532227, 1.2677, 1.883026, 4.491222, -2.53806335295, -17.3904678186, 96.8899589386, -1.56628351684, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_108_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are identified as cars facing away from me, have a height ranging approximately between 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5400941873697944, 874.232788, 136.772507, 919.892212, 174.532227, 1.2677, 1.883026, 4.491222, -2.53806335295, -17.3904678186, 96.8899589386, -1.56628351684, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_108_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which have a silver-grey appearance, are approximately 4.6 to 5.0 meters in length.",
+            "label_3": [
+                "['van', 0, 1, 1.7165501226315194, 619.691406, 115.239845, 665.942322, 161.299392, 1.814412, 1.516635, 4.760202, -15.2349101144, -19.746582745, 106.739871686, 1.57477832922, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

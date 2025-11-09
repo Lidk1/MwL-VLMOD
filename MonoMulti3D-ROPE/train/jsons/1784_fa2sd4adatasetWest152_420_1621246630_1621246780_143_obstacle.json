@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_143_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and located in the top left of the scene without any occlusion, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7571793630288552, 388.379852, 312.431854, 492.421631, 391.707031, 1.346189, 1.628302, 4.239059, -13.0883557707, -4.44505199444, 65.7238461952, 1.56060926708, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_143_obstacle.json",
+            "public_properties": [
+                "width : 2.7 to 3.1 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 2.7 to 3.1 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.638288544507709, 683.391846, 180.276154, 798.381714, 302.442688, 2.940356, 2.859677, 10.449109, -7.82774477651, -8.72766145396, 87.3598414243, 1.54892372988, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_143_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "place : top left",
+                "facing_direction : facing me",
+                "distance : 153.5 m"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left area and facing me at a distance of approximately 150 meters, have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.853667553765623, 243.295959, 298.451202, 365.703643, 392.494873, 1.689942, 1.647192, 4.204072, -16.272909951, -4.41677613338, 65.5904563895, 1.61047910553, 'black']",
+                "['car', 0, 1, 1.6977175758926872, 495.367188, 260.614319, 568.632264, 320.672089, 1.303298, 1.553829, 4.248504, -13.4370752883, -7.33585805077, 80.7867349003, 1.53289868006, 'black']",
+                "['car', 0, 0, 1.7571793630288552, 388.379852, 312.431854, 492.421631, 391.707031, 1.346189, 1.628302, 4.239059, -13.0883557707, -4.44505199444, 65.7238461952, 1.56060926708, 'white']",
+                "['car', 0, 1, 1.6495310407621238, 599.850769, 248.586121, 665.43042, 314.455048, 1.50317, 1.566421, 4.237688, -10.6477314158, -7.61167966982, 81.9684704765, 1.52035405092, 'red']",
+                "['car', 0, 1, 1.700674819826409, 439.772614, 286.457703, 524.985291, 353.111573, 1.262079, 1.636117, 4.234241, -13.4062663719, -5.84005304051, 72.7946193078, 1.51854993988, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_285_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : black",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top left of the scene, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7239263942109366, 553.378845, 155.40329, 605.850036, 200.391495, 1.788542, 1.835845, 4.267703, -17.5324175113, -16.9155969445, 106.417340071, 1.56064168879, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_285_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 78.2 m",
+                "appearance : white",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 78.2 meters away, appear white, are partially occluded, and are identified as cars, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8387502872550314, 272.573914, 227.217773, 356.531067, 284.587402, 1.371592, 1.49934, 4.282568, -20.442844979, -8.91516299186, 71.6017441868, 1.56064168879, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_285_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.872220906572717, 141.746063, 153.360123, 311.450378, 286.611359, 3.287501, 1.712339, 12.153779, -23.8022324245, -9.53002013933, 73.9039910229, 1.56064168879, 'white']",
+                "['car', 0, 0, 1.7843823633125608, 404.192474, 218.878906, 479.040619, 272.88269, 1.361068, 1.579116, 4.243514, -17.0077664226, -9.6600667427, 74.7428355497, 1.56064168879, 'white']",
+                "['car', 0, 1, 1.8387502872550314, 272.573914, 227.217773, 356.531067, 284.587402, 1.371592, 1.49934, 4.282568, -20.442844979, -8.91516299186, 71.6017441868, 1.56064168879, 'white']",
+                "['car', 0, 0, 1.830138233986144, 283.105499, 254.575562, 385.395324, 319.560303, 1.307827, 1.728108, 4.327657, -17.3975419521, -6.95708960117, 62.9852351387, 1.56064168879, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

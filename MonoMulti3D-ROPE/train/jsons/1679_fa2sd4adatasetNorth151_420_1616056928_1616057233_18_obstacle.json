@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_18_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "distance : 66.0 m",
+                "place : center",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 66.0 meters away in the center of the scene, are not occluded and identified as cars, have a width ranging from about 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.556640763175089, 962.994446, 613.877869, 1161.339966, 822.598755, 0.994019, 1.574393, 4.284512, 1.27467147743, 1.9842291813, 24.7053133252, 4.60819008721, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_18_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the road, which have a width ranging from approximately 1.4 to 1.8 meters, are positioned in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.2984716593422643, 351.94516, 318.353485, 486.371918, 424.022247, 1.451531, 1.570835, 4.247472, -10.8485118402, -3.15394047203, 45.4225852325, 1.06402833903, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_18_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top left, facing me, not occluded, and have a white appearance, are approximately 3.9 to 4.3 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 1.7524660911536816, 471.331085, 154.846375, 517.781738, 188.981461, 1.457253, 1.654095, 4.072637, -23.620650093, -18.9628072807, 115.903781821, 1.55142384811, 'white']",
+                "['car', 0, 0, 1.7697420193627678, 536.852539, 148.262207, 581.550842, 182.434387, 1.520802, 1.562662, 4.250406, -20.8803201483, -19.9369454721, 119.840312815, 1.59723917688, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

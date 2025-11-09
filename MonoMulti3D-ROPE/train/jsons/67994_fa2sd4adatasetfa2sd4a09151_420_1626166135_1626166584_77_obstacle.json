@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_77_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5631367254337343, 696.529358, 207.147934, 746.401123, 257.075653, 1.515651, 1.882711, 4.275239, -9.8117657411, -11.8744620247, 85.9411803154, 1.44946053664, 'yellow-orange']",
+                "['car', 0, 0, 1.6532024264964453, 617.224182, 213.380402, 672.265808, 258.944977, 1.336405, 1.763824, 4.192008, -12.6831303531, -11.7016829537, 85.1761836694, 1.50538389143, 'white']",
+                "['car', 0, 0, 3.044267351389238, 1086.361572, 245.395981, 1249.064697, 316.625061, 1.781748, 1.861691, 4.651409, 5.88079563204, -7.33751742621, 65.3764890448, 3.133978665, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_77_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "appearance : yellow-orange",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and not occluded, have a height ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 1, 0, 2.746109789998603, 1813.140869, 251.6978, 1919.0, 320.270447, 1.710487, 2.326916, 3.216576, 27.9287323437, -7.40928846928, 66.771520547, 3.14226894241, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_77_obstacle.json",
+            "public_properties": [
+                "width : 3.2 to 3.6 m",
+                "distance : 67.0 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 67.0 meters and have a white appearance, have a width ranging from 3.2 to 3.6 meters.",
+            "label_3": [
+                "['truck', 2, 0, 4.590031019646882, 1074.731812, 459.784698, 1802.09375, 1079.0, 3.513612, 3.296121, 12.452906, 2.64505842518, 3.67417178382, 17.7729036481, 4.73777195786, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

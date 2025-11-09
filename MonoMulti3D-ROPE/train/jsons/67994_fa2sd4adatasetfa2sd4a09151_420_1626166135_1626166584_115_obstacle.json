@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_115_obstacle.json",
+            "public_properties": [
+                "length : 12.2 to 12.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have lengths ranging from approximately 12.2 to 12.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.583328513100772, 1055.937866, 412.384521, 1502.557007, 995.974182, 1.752345, 2.105129, 12.364875, 2.21664504417, 1.26253772848, 20.3046822305, 4.69206705603, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_115_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.8 to 1.2 meters, are present in the scene.",
+            "label_3": [
+                "['car', 2, 0, -1.4788466227184567, 697.84613, 801.429871, 981.401733, 1079.0, 0.973928, 1.786795, 4.320327, -0.885137862898, 3.31018893509, 17.1177024905, -1.5305095272, 'white']",
+                "['van', 0, 0, -1.4953903167070022, 801.668701, 565.111023, 961.762207, 790.169312, 1.126074, 1.367276, 4.385514, -0.868399477953, 1.50138851609, 23.3647852546, -1.53254023845, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_115_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 86.9 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars that are not occluded and located within approximately 86.9 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6304600506652218, 695.154175, 210.313538, 745.502869, 258.799286, 1.440874, 1.68616, 4.217198, -9.72304131168, -11.6998861386, 85.1122044815, 1.51671522064, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

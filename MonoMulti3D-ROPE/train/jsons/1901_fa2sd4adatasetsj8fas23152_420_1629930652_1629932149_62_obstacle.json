@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_62_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are identified as cars, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5913160387260439, 746.890198, 171.651489, 797.656922, 226.374603, 1.653413, 1.833163, 4.271194, -8.59788071964, -11.9489306867, 86.7412006432, 1.49251768835, 'white']",
+                "['car', 0, 0, 3.4315076724506977, 1128.465088, 189.831329, 1260.2052, 246.555008, 1.58664, 2.129954, 3.975247, 6.92835548899, -9.50029207273, 74.0355903321, 3.52481733727, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_62_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.9 to 2.3 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 3.1776041157338133, 557.078064, 244.764755, 718.402405, 314.105499, 1.405325, 2.109405, 4.265035, -9.72405002846, -6.15222993232, 60.7420212696, 3.01886335102, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_62_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : side facing me",
+                "distance : 136.0 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are side facing me, are located at a distance of approximately 136 meters and have a silver-grey appearance, with a width ranging from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.2472509669438637, 1306.512695, 257.12912, 1497.272583, 358.848419, 1.72592, 2.292605, 3.705413, 9.1468673958, -4.06693783091, 48.8912099486, -0.0623028582611, 'silver-grey']",
+                "['car', 0, 1, 2.844695206907944, 1408.782104, 205.45372, 1569.018554, 265.834289, 1.351716, 2.128904, 4.201504, 14.8804873795, -7.93106504254, 65.4349842931, 3.0683011373, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

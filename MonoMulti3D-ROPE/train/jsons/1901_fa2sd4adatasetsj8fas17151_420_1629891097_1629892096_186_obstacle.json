@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_186_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing me and partially occluded, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7093378015178866, 191.716766, 175.388367, 273.609802, 237.031769, 1.6999, 2.104152, 4.591075, -27.4410933107, -10.7537755907, 97.0670477541, 1.43382486927, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_186_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 114.3 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and are approximately within 114.3 meters, are not occluded and are facing away from me, with lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5364711999065452, 718.875854, 654.015137, 923.667419, 862.536377, 0.80197, 1.817327, 4.503685, -1.83903808371, 2.14143200179, 27.0329108033, -1.60439614185, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_186_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : center",
+                "distance : 51.9 m"
+            ],
+            "public_description": "Vehicles located at the center, which are within approximately 50 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.638889502453142, 932.118225, 336.022095, 1025.813965, 452.625855, 1.47125, 1.390303, 4.551914, -0.77592266541, -2.19519591829, 51.8302629923, 4.62392016479, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

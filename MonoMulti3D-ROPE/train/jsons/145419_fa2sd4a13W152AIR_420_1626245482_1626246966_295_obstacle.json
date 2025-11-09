@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_295_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.865461233338765, 1505.491699, 205.12793, 1662.773193, 271.51416, 1.673638, 1.810567, 4.247781, 19.2761823302, -9.37434984917, 67.7144553911, 3.14279390204, 'black']",
+                "['car', 0, 1, 2.8081557136331408, 1538.401733, 227.904694, 1709.220947, 286.131104, 1.345072, 1.875474, 4.334079, 19.4110477763, -8.47298021901, 64.0600720881, 3.10237461895, 'black']",
+                "['car', 0, 1, -1.4596505785619425, 979.795288, 112.071083, 1016.453003, 139.731796, 1.401733, 1.859862, 4.251377, 2.31459157387, -26.9370548757, 138.782456233, -1.44297428481, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_295_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are identified as cars, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.0666275624376702, 873.841858, 241.364059, 992.19751, 311.58551, 1.186285, 1.115489, 4.236241, -0.787987352814, -6.85706425612, 55.2682987691, 1.05237103593, 'red']",
+                "['car', 0, 0, 4.648967000359695, 920.743042, 136.192276, 956.932861, 170.242081, 1.334454, 1.561216, 4.255662, -1.20206708976, -20.0908463142, 110.758489551, 4.63811437948, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_295_obstacle.json",
+            "public_properties": [
+                "length : 10.2 to 10.6 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a length of approximately 10.2 to 10.6 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6231801256543514, 846.063721, 87.703705, 894.247864, 152.139313, 2.969485, 2.247549, 10.352145, -5.30438105036, -24.10026936, 126.647424349, 1.58132153511, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

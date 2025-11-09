@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_71_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : van",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are vans that are not occluded, facing me, and have a black appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7076175347629963, 538.254089, 140.146912, 583.491577, 180.643113, 1.861209, 1.827561, 4.409982, -21.0345069994, -20.2780518846, 121.304015802, 1.53592161849, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_71_obstacle.json",
+            "public_properties": [
+                "width : 2.9 to 3.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.3526513367046941, 46.148666, 118.185448, 159.698516, 172.692444, 2.785391, 3.081323, 5.224374, -48.6418256673, -21.6559179917, 127.220938949, -0.0125400011226, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_71_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : blue",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are blue in appearance and not occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7880513142869514, 344.449066, 179.294968, 408.168884, 224.987107, 1.511605, 1.671213, 4.221628, -23.8144791252, -13.7581473675, 92.4433098896, 1.53592161849, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

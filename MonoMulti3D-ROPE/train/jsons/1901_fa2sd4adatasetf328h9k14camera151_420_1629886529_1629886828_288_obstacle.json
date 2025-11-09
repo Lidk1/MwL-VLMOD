@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_288_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "distance : 45.8 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and are not occluded, are located approximately within 45.8 meters, with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.600559855532998, 952.7229, 849.289246, 1265.948608, 1079.0, 0.987375, 1.726329, 4.246711, 0.931804746402, 3.51980155708, 19.7408695311, 4.6477266556, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_288_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the scene, which have a height ranging from approximately 1.1 to 1.5 meters, are positioned in the area.",
+            "label_3": [
+                "['car', 0, 0, 3.0812155001087254, 450.009583, 408.418152, 770.07428, 524.350708, 1.197662, 1.783303, 4.497098, -5.135669282, -0.700469877075, 40.4897706182, 2.95505051909, 'white']",
+                "['car', 1, 1, 0.2882876417189469, 0.0, 370.464722, 114.872429, 464.573761, 1.145705, 1.894724, 4.361735, -16.1808322289, -1.60235670063, 44.9665645162, -0.057127541871, 'red']",
+                "['car', 0, 0, -0.05795072601419182, 55.359089, 368.853027, 374.258839, 494.077301, 1.342478, 1.918743, 4.546827, -11.4491396065, -1.20728380936, 42.609892902, -0.320447461144, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_288_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.458115392916019, 1337.977051, 797.913574, 1750.331543, 1073.983887, 0.55202, 1.990466, 4.552252, 4.32108828767, 2.89361122954, 21.362722431, 4.65769495669, 'black']",
+                "['car', 0, 0, 4.261598832622611, 1864.214478, 681.532898, 1919.0, 933.99762, 1.011412, 2.010829, 4.306737, 10.1808919899, 2.56448833609, 25.6309791184, 4.63969808888, 'black']",
+                "['car', 2, 0, 4.600559855532998, 952.7229, 849.289246, 1265.948608, 1079.0, 0.987375, 1.726329, 4.246711, 0.931804746402, 3.51980155708, 19.7408695311, 4.6477266556, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

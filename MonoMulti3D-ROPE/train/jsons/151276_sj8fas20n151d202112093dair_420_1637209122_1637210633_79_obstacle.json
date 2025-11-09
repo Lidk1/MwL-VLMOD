@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_79_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "place : bottom",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, have a white appearance and are identified as cars, with heights ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5638440608197246, 850.357239, 649.72406, 1043.713257, 870.251221, 0.691921, 1.721335, 4.27008, -0.15665812084, 1.96532316951, 21.6887547853, -1.57106694651, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_79_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5638440608197246, 850.357239, 649.72406, 1043.713257, 870.251221, 0.691921, 1.721335, 4.27008, -0.15665812084, 1.96532316951, 21.6887547853, -1.57106694651, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_79_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing away from me, and located at the bottom, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5638440608197246, 850.357239, 649.72406, 1043.713257, 870.251221, 0.691921, 1.721335, 4.27008, -0.15665812084, 1.96532316951, 21.6887547853, -1.57106694651, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

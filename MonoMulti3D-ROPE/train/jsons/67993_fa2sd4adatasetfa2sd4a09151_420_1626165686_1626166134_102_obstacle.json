@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_102_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.719873003056064, 431.196167, 285.042267, 543.646362, 409.404053, 1.9496, 1.620784, 4.866593, -10.4526153631, -3.71400499015, 47.6193216667, 1.50379617412, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_102_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing me, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.9342157667322877, 14.987502, 480.908203, 231.128859, 656.376892, 1.186228, 1.03659, 4.268362, -10.6210841135, 0.456326026696, 27.6860254767, 1.5679039507, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_102_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.610541467565146, 656.886719, 345.865387, 758.039856, 428.911163, 1.009682, 1.654756, 4.209783, -5.49026516128, -3.15217052613, 45.2676878499, 4.48984654994, 'white']",
+                "['car', 0, 0, -1.4325045169046033, 573.341675, 525.757568, 780.933655, 706.238708, 1.051963, 1.888633, 4.25239, -3.43011066998, 0.925934762796, 26.3502927943, -1.56195016475, 'black']",
+                "['car', 0, 0, -1.5508184751818592, 931.839233, 160.281952, 961.29779, 186.793808, 1.289782, 1.724092, 4.318666, -1.42643196965, -22.4667879727, 134.303115338, -1.56143906528, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246328_1621246478_249_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "place : bottom",
+                "distance : 25.0 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located at the bottom, approximately within 25.0 meters, and facing away from me, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.611897169460629, 1075.275757, 1014.981506, 1428.498902, 1079.0, 0.946659, 1.838392, 4.268485, 1.55614887663, 4.35204206839, 18.0951160725, 4.69768438032, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246328_1621246478_249_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : silver-grey",
+                "place : bottom",
+                "objectName : car",
+                "distance : 25.0 m"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, located at the bottom, and identified as cars within approximately 25.0 meters, have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5118393666937826, 656.84729, 808.050476, 896.796509, 1062.096924, 0.730655, 1.716465, 4.287328, -1.69916856197, 3.108483917, 23.0254993507, -1.58550092686, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246328_1621246478_249_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are facing me and have a silver-grey appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['car', 0, 1, 1.631903554515748, 691.604858, 246.11264, 762.654174, 314.418304, 1.593701, 1.837045, 4.268648, -7.93271450187, -7.70039183933, 82.9253288389, 1.53653282585, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

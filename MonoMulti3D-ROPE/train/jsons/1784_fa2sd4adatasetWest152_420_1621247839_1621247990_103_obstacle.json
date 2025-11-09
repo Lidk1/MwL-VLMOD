@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_103_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5825517336859365, 782.683289, 180.928772, 827.230713, 221.393082, 1.289285, 1.70639, 4.281687, -7.46837583418, -13.6435498903, 110.265495264, 1.51492416954, 'black']",
+                "['car', 2, 0, 1.8803886918066086, 0.0, 530.539978, 145.574081, 758.136353, 1.655962, 2.028227, 4.599756, -11.7740867016, 1.49791684249, 32.9936362867, 1.5376162343, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_103_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "occlusion : no occluded",
+                "place : left"
+            ],
+            "public_description": "Vehicles which are facing me, appear white, are not occluded, and are located on the left, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7638480941469152, 287.884796, 350.393005, 418.974975, 451.270599, 1.385481, 1.699354, 4.288242, -12.6611293483, -2.68046532804, 55.0067363466, 1.53761430236, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_103_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, are cars facing away from me, and have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.690512973340305, 937.253662, 147.384613, 968.585144, 175.232742, 1.40107, 1.78629, 4.281784, -2.38694410016, -23.0850333828, 166.034599385, 4.67613777872, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

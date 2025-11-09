@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_287_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "facing_direction : side facing me",
+                "place : top left",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at the top left of the scene, are trucks that have a width ranging approximately from 2.2 to 2.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.1872107959346331, 255.273041, 254.700775, 627.136475, 465.245605, 2.921573, 2.405427, 5.728328, -8.80195649993, -2.04492730537, 37.4757563542, -0.0434786119493, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_287_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "appearance : silver-grey",
+                "distance : 37.4 m",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a silver-grey appearance, are located approximately 37.4 meters away, and are positioned on the right side, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.421461115412218, 1175.88916, 392.91449, 1431.116455, 505.408539, 1.162296, 1.823028, 3.996247, 5.75014675705, -1.46277943405, 36.9060911722, 2.57602325391, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_287_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688752291061675, 894.776367, 702.68689, 1097.166382, 933.587464, 0.521185, 1.646826, 4.261794, 0.236646143004, 2.24101565834, 19.9746497848, 4.70059906058, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

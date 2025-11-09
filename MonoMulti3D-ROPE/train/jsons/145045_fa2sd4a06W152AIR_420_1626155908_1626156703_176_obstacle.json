@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_176_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles located at the bottom of the scene, which have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3907920281673882, 568.688965, 639.839233, 794.872009, 830.768127, 0.65294, 1.58809, 4.247175, -2.88490160394, 1.96157104867, 22.6453402891, -1.51750441114, 'red']",
+                "['car', 2, 0, -1.4679976148449256, 665.962341, 939.307983, 1008.067016, 1079.0, 0.258915, 1.837945, 4.318783, -0.72665510821, 3.4859240231, 14.6658925028, -1.51750441114, 'white']",
+                "['car', 0, 0, -1.5219518594042096, 878.102356, 686.243835, 1061.242188, 893.91217, 0.588476, 1.572338, 4.263353, 0.094569120914, 2.32011058779, 21.263540756, -1.51750441114, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_176_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "appearance : silver-grey",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, and have a silver-grey appearance, are cars with a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7969986949935788, 630.403992, 195.589813, 687.332459, 253.901611, 1.936524, 1.377766, 4.263368, -12.7689378207, -12.014210896, 89.5606514086, 1.65538003412, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_176_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "appearance : black",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance and side-facing me, have a width ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.190974660385908, 1022.929993, 347.473541, 1257.190674, 426.260986, 1.206442, 1.997434, 4.8818, 3.70600854703, -2.88778935306, 46.5328052853, 3.27044982807, 'black']",
+                "['car', 1, 1, 2.7349979947579683, 1771.165405, 419.378815, 1919.0, 526.233521, 1.360606, 2.058044, 4.832976, 16.7532759814, -0.752828401051, 37.6351012182, 3.153811582, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

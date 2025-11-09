@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_171_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.2639927279102814, 686.521484, 345.617584, 845.150024, 458.07608, 1.501226, 1.789889, 4.531336, -4.46669080759, -2.54925229263, 53.9559541672, 1.18139704539, 'silver-grey']",
+                "['van', 0, 0, 1.6755388810172331, 681.685242, 185.883209, 730.751343, 245.00386, 1.945522, 1.43128, 4.554923, -11.3170940476, -12.6757609681, 109.447524661, 1.57250304863, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_171_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : red",
+                "distance : 81.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are red in appearance and located approximately within 81.8 meters, are cars that have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.607801807306837, 1078.166626, 869.541382, 1358.658081, 1079.0, 1.085315, 1.667282, 4.200924, 1.6099719965, 3.77348625268, 21.0619414058, 4.68409331319, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_171_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 54.2 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 54.2 meters, have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 2, 1, 4.450798069535155, 1403.067261, 800.29541, 1801.241211, 1079.0, 1.630293, 1.705409, 4.699064, 4.44048071431, 3.81867096651, 21.0127634125, 4.65905706931, 'white']",
+                "['car', 0, 1, -1.547969011715219, 707.447693, 753.399109, 919.736572, 976.448303, 0.648471, 1.731692, 4.539233, -1.55250113087, 2.70885858876, 24.9398601079, -1.61013858447, 'white']",
+                "['van', 0, 1, -1.4282128782081884, 317.514923, 723.025879, 587.840271, 990.141235, 1.023975, 1.690993, 4.548542, -4.70241761894, 2.78150769377, 24.7166644389, -1.61621892254, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

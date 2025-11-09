@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_233_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 120.7 m",
+                "appearance : black",
+                "place : top left",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 120 meters away, appear black, are located in the top left of the scene, and are partially occluded, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8675131020649298, 43.334969, 233.917984, 164.232666, 311.242889, 1.556957, 1.888338, 4.21101, -24.4520380761, -6.45186589513, 74.3631106032, 1.54983051748, 'black']",
+                "['car', 0, 1, 1.7458202512142054, 302.234222, 167.520691, 363.178497, 206.842865, 1.256417, 1.713917, 4.337536, -28.458516247, -13.8844979111, 115.270511245, 1.5037758539, 'black']",
+                "['car', 0, 1, 1.7850093280061181, 209.929947, 187.199188, 283.641693, 234.133774, 1.26315, 1.622157, 4.37418, -27.5069525141, -11.0542969837, 99.0337842289, 1.51408527591, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_233_obstacle.json",
+            "public_properties": [
+                "height : 3.1 to 3.5 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing me, and located at the top left of the scene, have a height ranging approximately from 3.1 to 3.5 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.710995688327608, 397.769684, 110.052528, 469.304199, 198.379821, 3.267439, 2.125085, 6.565792, -25.5253252801, -15.0271799734, 121.411746956, 1.5037758539, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_233_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "distance : 120.7 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black and partially occluded, are located approximately 120 meters away, with a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8255083123938771, 109.849678, 206.723816, 193.298996, 266.482361, 1.361481, 1.335543, 4.325527, -26.2006956796, -8.49996796881, 83.996500884, 1.5231464277, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

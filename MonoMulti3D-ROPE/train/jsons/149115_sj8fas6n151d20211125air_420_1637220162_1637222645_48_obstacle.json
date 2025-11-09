@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_48_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "distance : 59.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 60 meters and not occluded, have a width ranging from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.270829400535537, 1574.143311, 845.469482, 1919.0, 1079.0, 1.021796, 2.134399, 4.240536, 6.98287985526, 3.91522377555, 18.4927790492, 4.6318778791, 'white']",
+                "['van', 0, 0, -0.11207436523139289, 1081.047119, 440.018799, 1368.94104, 572.443726, 1.843822, 1.99035, 4.834029, 4.55499028701, -0.0497197316, 38.6013380154, 0.00538331578414, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_48_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and appear white, are cars with lengths ranging from approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.2291930353589025, 467.045715, 338.422913, 644.025024, 408.515961, 1.503111, 2.002602, 4.564673, -11.1494698065, -4.14960664206, 59.8751971935, 3.04508979976, 'white']",
+                "['car', 1, 1, 2.7261292074323245, 1814.329712, 289.692444, 1919.0, 350.512634, 1.78634, 2.137414, 4.785504, 33.0895419491, -7.21430192192, 77.4220813232, 3.13002375887, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_48_obstacle.json",
+            "public_properties": [
+                "width : 2.9 to 3.3 m",
+                "distance : 85.9 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 85.9 meters, have a width ranging from 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 2, 0, 4.694684826493125, 467.604919, 609.529907, 1195.283447, 1079.0, 2.762261, 3.059286, 12.090771, -0.980157069369, 4.27861865957, 15.585521602, 4.63187859056, 'green']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

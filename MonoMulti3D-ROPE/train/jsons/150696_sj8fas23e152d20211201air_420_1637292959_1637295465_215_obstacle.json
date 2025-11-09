@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_215_obstacle.json",
+            "public_properties": [
+                "length : 3.6 to 4.0 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 3.6 to 4.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.8040616408234924, 1133.566162, 188.850128, 1257.510254, 244.796387, 1.516573, 2.053535, 3.830209, 7.1336522002, -9.86369657242, 76.0441874898, 3.89759720765, 'white']",
+                "['car', 1, 0, 2.522255987812699, 1853.776489, 204.139572, 1919.0, 269.933136, 1.352325, 2.014076, 3.759094, 26.1385765574, -7.23214493238, 60.3643366758, 2.93089456882, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_215_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.556642287707917, 976.816895, 126.552002, 1013.362854, 160.439728, 1.426664, 1.872031, 4.249121, 0.28707757244, -19.4537757331, 117.965915466, -1.55420872879, 'white']",
+                "['car', 2, 0, 4.417282800733906, 1398.751709, 834.595886, 1855.465698, 1079.0, 1.134122, 2.00926, 4.340551, 4.49592789666, 3.89443252875, 16.2891227155, 4.68658588319, 'white']",
+                "['car', 2, 0, 4.68389141639277, 975.617371, 796.033447, 1245.427979, 1079.0, 1.127913, 1.869319, 4.437661, 0.913463869494, 3.73070142921, 17.5851576469, 4.73578993306, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_215_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "appearance : white",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are white in appearance, side facing me, not occluded, and identified as vans, have a width ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.809588916994902, 1564.558472, 168.771179, 1750.675904, 260.591186, 2.270382, 2.080193, 4.901765, 20.1877397514, -8.19441326228, 66.3951478978, 3.10476122123, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

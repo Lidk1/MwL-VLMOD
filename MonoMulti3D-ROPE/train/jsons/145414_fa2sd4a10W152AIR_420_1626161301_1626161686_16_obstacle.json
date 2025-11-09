@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_16_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.46071706302573, 1393.319458, 891.983398, 1830.611206, 1079.0, 1.075083, 1.770572, 4.204047, 4.03906909514, 3.64260981241, 18.3065996177, 4.67787258081, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_16_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "distance : 153.7 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 150 meters away and facing away from me, have a height ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.541995168413004, 769.097351, 147.346268, 802.324707, 184.72966, 1.754905, 1.685884, 4.273571, -10.5324840537, -20.1982926143, 151.967473817, -1.61119200289, 'yellow-orange']",
+                "['van', 0, 0, -1.5477204736198322, 840.118286, 148.432022, 877.449219, 192.037094, 1.948612, 1.83769, 4.575308, -6.17655139622, -18.870604581, 144.568108751, -1.59041866916, 'silver-grey']",
+                "['van', 0, 0, -1.4575725241882551, 547.636597, 609.467468, 783.384522, 959.88855, 1.694213, 1.4135, 4.503867, -2.50480164522, 2.38406154691, 23.1798382694, -1.56521434444, 'dark-brown']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_16_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 4.3 to 4.7 meters in length.",
+            "label_3": [
+                "['van', 1, 0, 2.5553989922701525, 1685.488037, 337.96814, 1919.0, 463.589997, 1.755371, 1.752971, 4.556715, 15.1458617485, -2.02728893534, 49.1275215814, 2.85445011722, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

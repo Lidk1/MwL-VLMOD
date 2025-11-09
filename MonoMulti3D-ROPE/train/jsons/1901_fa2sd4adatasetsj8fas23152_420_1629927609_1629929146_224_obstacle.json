@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_224_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "place : top",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top of the scene, are identified as vans with a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.703914361868947, 957.981445, 124.31488, 992.150451, 164.224273, 1.609785, 1.657599, 4.54837, -0.779477896123, -18.2337167133, 111.564540875, 4.69692768665, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_224_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.666355016179013, 742.472595, 113.679909, 784.103149, 153.764511, 1.787887, 1.775361, 4.617333, -12.5100679179, -20.2866949297, 120.923688088, 1.56326750938, 'white']",
+                "['car', 0, 1, 1.6796753438136973, 709.527161, 143.519989, 757.90271, 184.430511, 1.54042, 1.804167, 4.321545, -12.4324447241, -16.4756154113, 106.317908331, 1.56326750938, 'white']",
+                "['car', 0, 1, 1.6691327642853746, 741.504456, 91.54454, 773.681214, 118.644485, 1.56843, 1.776729, 4.248923, -16.3793705793, -28.0996351138, 154.140605324, 1.56326750938, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_224_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "distance : 196.4 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, appear white, and are located within approximately 196.4 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6796753438136973, 709.527161, 143.519989, 757.90271, 184.430511, 1.54042, 1.804167, 4.321545, -12.4324447241, -16.4756154113, 106.317908331, 1.56326750938, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

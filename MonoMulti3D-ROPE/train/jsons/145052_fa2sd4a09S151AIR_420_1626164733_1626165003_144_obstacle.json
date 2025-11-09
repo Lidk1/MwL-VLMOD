@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_144_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : side facing me",
+                "appearance : silver-grey",
+                "objectName : van",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a silver-grey appearance, are vans, and are not occluded, have a width of approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.8133119021990611, 1889.541748, 373.109558, 1919.0, 517.239685, 1.77025, 2.037035, 5.358045, 18.793361234, -1.24782994629, 37.6622474147, -0.350466743803, 'silver-grey']",
+                "['van', 0, 0, 2.805722550324273, 1638.019287, 237.783066, 1859.255615, 326.334686, 2.154534, 2.04087, 5.518366, 22.5013478648, -6.86405013286, 63.2923274698, 3.14730170082, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_144_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me",
+                "distance : 134.2 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are partially occluded and side facing me, are located in the top right at a distance of approximately 130 meters, with widths ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.35451149925572956, 1298.749878, 156.914886, 1376.34375, 185.130249, 1.362536, 2.052228, 4.061217, 22.0254208034, -21.9198015293, 130.521822293, 0.521685497949, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_144_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.6 to 5.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.08324879139065008, 1471.753906, 292.027039, 1701.081909, 397.446228, 1.875033, 1.806204, 4.750706, 13.8457644365, -3.94171054264, 49.3666659198, 0.19019372965, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

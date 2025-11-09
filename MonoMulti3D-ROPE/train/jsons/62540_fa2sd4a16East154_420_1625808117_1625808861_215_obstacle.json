@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_215_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and partially occluded, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.584405627456401, 651.742004, 210.173386, 739.492431, 279.077362, 1.23468, 1.737785, 4.25989, -6.84599862509, -7.88205417868, 57.3906937244, 4.46567903884, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_215_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6831285121466761, 738.928223, 119.900856, 783.152832, 154.260056, 1.339654, 1.70161, 4.23952, -9.58648883356, -20.3109383947, 108.158529597, 1.59472584116, 'white']",
+                "['car', 0, 0, 1.9443642663172134, 42.848106, 360.51947, 233.286918, 512.89917, 1.424342, 1.16949, 4.077467, -12.1394648613, -1.48454874355, 32.7850608298, 1.58974311439, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_215_obstacle.json",
+            "public_properties": [
+                "height : 2.5 to 2.9 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a height ranging from approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.4949105579670818, 697.120789, 221.221451, 925.930909, 500.520767, 2.660666, 2.778032, 10.700223, -2.02623559701, -2.43898506313, 35.5475924862, -1.55184958705, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

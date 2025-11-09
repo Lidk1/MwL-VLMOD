@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_63_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a white appearance, are approximately 2.8 to 3.2 meters in height.",
+            "label_3": [
+                "['bus', 0, 0, 4.619183108363664, 1023.97229, 138.33757, 1083.537598, 204.63974, 2.963846, 2.435336, 10.01638, 4.95531239363, -20.5058509957, 124.73327286, 4.65888949808, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_63_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : partially occluded",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top right of the scene while facing sideways towards me, have lengths ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.998162167630375, 1736.269653, 203.902588, 1834.713867, 259.723511, 1.539574, 1.675396, 4.296175, 29.9066212571, -11.2349860476, 79.8845817672, 2.35638292418, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_63_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "objectName : car",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are partially occluded, white cars located in the top right of the scene, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.282032560424632, 1756.064575, 171.117798, 1826.130859, 212.327576, 1.441952, 1.236164, 4.224134, 36.8107470414, -15.6398959642, 97.7730242605, 4.64211051436, 'white']",
+                "['car', 0, 1, 1.998162167630375, 1736.269653, 203.902588, 1834.713867, 259.723511, 1.539574, 1.675396, 4.296175, 29.9066212571, -11.2349860476, 79.8845817672, 2.35638292418, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

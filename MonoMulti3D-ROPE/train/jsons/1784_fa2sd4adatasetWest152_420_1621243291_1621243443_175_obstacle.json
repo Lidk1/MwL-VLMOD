@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_175_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles which are facing me and have a black appearance, whose heights range from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.759213696412908, 294.405579, 327.373138, 423.800354, 433.841827, 1.597195, 1.770474, 4.390723, -13.1070902721, -3.12664310668, 57.4648064401, 1.53496105098, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_175_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.614850833095968, 1023.389404, 765.578064, 1269.672363, 1035.295044, 0.970072, 1.681676, 4.25503, 1.22512097434, 3.020781098, 23.7075159058, 4.66648138681, 'black']",
+                "['car', 0, 1, 4.495807969081392, 1332.204956, 768.981934, 1635.223389, 1039.811158, 0.90051, 1.584295, 4.446358, 4.05532246366, 2.9944526965, 23.5295539626, 4.66648138681, 'black']",
+                "['car', 2, 1, -1.399692461602486, 192.679489, 834.001221, 534.968857, 1079.0, 1.134259, 1.870312, 4.228622, -4.80566821006, 3.61323669548, 21.7960424013, -1.61670392037, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243291_1621243443_175_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black",
+                "place : left",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance, located on the left side, and facing me, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.759213696412908, 294.405579, 327.373138, 423.800354, 433.841827, 1.597195, 1.770474, 4.390723, -13.1070902721, -3.12664310668, 57.4648064401, 1.53496105098, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

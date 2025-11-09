@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_2_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "place : right",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles on the right, which are facing away from me, are not occluded and have a white appearance, with a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.707902535287185, 1441.542236, 566.152466, 1611.263549, 763.822022, 0.86775, 1.679151, 4.835923, 6.41166814254, 1.32271765108, 25.2766354827, 4.95632280729, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_2_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.707902535287185, 1441.542236, 566.152466, 1611.263549, 763.822022, 0.86775, 1.679151, 4.835923, 6.41166814254, 1.32271765108, 25.2766354827, 4.95632280729, 'white']",
+                "['car', 0, 0, 1.7265208506431773, 629.201355, 206.297379, 683.00531, 251.033448, 1.3734, 1.504013, 4.275644, -12.7391428794, -12.4722514329, 88.6403752267, 1.58378108211, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_2_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 72.2 m",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are approximately within 72.2 meters, are white, partially occluded, and side-facing me, with a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.6808611572313117, 1863.301636, 275.221466, 1919.0, 329.300445, 1.246201, 2.081428, 3.935877, 28.5527480081, -6.81193102557, 63.7008300756, 3.10224380861, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

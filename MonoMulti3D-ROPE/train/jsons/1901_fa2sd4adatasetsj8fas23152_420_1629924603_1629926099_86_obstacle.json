@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_86_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top right",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene, are black cars that have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.695310102365921, 1830.971191, 193.481445, 1919.0, 255.078735, 1.389512, 1.837765, 3.682337, 26.5907131629, -7.94846382453, 63.3833129437, 3.09253195441, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_86_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black cars without any occlusion, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.695310102365921, 1830.971191, 193.481445, 1919.0, 255.078735, 1.389512, 1.837765, 3.682337, 26.5907131629, -7.94846382453, 63.3833129437, 3.09253195441, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_86_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, located in the top right of the scene, and facing sideways towards me, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.695310102365921, 1830.971191, 193.481445, 1919.0, 255.078735, 1.389512, 1.837765, 3.682337, 26.5907131629, -7.94846382453, 63.3833129437, 3.09253195441, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

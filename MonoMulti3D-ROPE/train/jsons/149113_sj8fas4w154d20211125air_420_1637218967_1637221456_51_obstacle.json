@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_51_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "distance : 53.9 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are side-facing me and located within approximately 50 meters, have a width ranging from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.004281781188919698, 612.144958, 328.035034, 865.105102, 436.385376, 1.464329, 2.267654, 4.464283, -4.76400789737, -1.92617561481, 40.3885353462, -0.113130157625, 'yellow-orange']",
+                "['van', 0, 0, 2.820953066884612, 257.020721, 289.35556, 533.17517, 417.425232, 1.764178, 2.187332, 4.708775, -11.885743724, -2.53093908354, 43.3428865034, 2.55330663722, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_51_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 91.2 m",
+                "appearance : white",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white, located in the top left of the scene, and not occluded, are approximately within 91.2 meters. These vehicles have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8789750522747124, 319.628265, 204.360565, 404.550598, 260.786407, 1.40813, 1.483286, 4.217378, -21.4466204669, -8.86680136971, 73.8854668002, 1.59647001657, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_51_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles which are facing away from me have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5154949932251172, 1005.721619, 172.153381, 1049.294922, 210.470337, 1.195414, 1.602422, 4.277022, 1.24087825265, -12.9466663587, 92.0636252513, -1.50201732369, 'white']",
+                "['car', 0, 0, -1.4452943692092055, 539.292114, 586.764832, 762.131225, 779.074891, 0.728484, 1.735481, 4.143334, -3.48387699683, 1.72392309836, 22.6341279194, -1.59801721779, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

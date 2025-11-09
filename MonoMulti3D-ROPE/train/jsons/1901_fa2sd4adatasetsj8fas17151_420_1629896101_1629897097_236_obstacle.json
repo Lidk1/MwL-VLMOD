@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_236_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are black in appearance, not occluded, and identified as vans, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 1, 0, 4.238440792190171, 0.0, 362.425873, 99.131348, 517.705261, 1.621352, 2.061582, 4.275211, -16.2974046004, -0.977340272236, 42.9804845631, 3.87600919865, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_236_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 92.2 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 92.2 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8235863798727772, 106.185143, 206.814438, 196.481522, 269.212586, 1.504316, 1.659629, 4.31601, -27.3238345367, -8.77834181905, 87.5825650662, 1.52117712991, 'black']",
+                "['van', 1, 0, 4.238440792190171, 0.0, 362.425873, 99.131348, 517.705261, 1.621352, 2.061582, 4.275211, -16.2974046004, -0.977340272236, 42.9804845631, 3.87600919865, 'black']",
+                "['car', 2, 0, -1.3520801271682166, 0.0, 634.175842, 181.515945, 878.321899, 1.16994, 1.814366, 4.217203, -9.2940611672, 2.25263665377, 26.4597552505, -1.6898705248, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_236_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : bottom left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the bottom left of the scene, which have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.3520801271682166, 0.0, 634.175842, 181.515945, 878.321899, 1.16994, 1.814366, 4.217203, -9.2940611672, 2.25263665377, 26.4597552505, -1.6898705248, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

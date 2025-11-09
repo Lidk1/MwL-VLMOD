@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_210_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.209642635621453, 359.982941, 335.178345, 496.347046, 430.760285, 1.256663, 1.285194, 4.205045, -10.5741410424, -2.98432233153, 45.0331155395, 0.97901252425, 'white']",
+                "['car', 0, 0, 1.8839519747043618, 213.306213, 243.429932, 306.050354, 306.402619, 1.326805, 1.243765, 4.605211, -20.4178839517, -7.62757075326, 65.7823141621, 1.58299453782, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_210_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 20.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 20.5 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3199063460518015, 139.657394, 754.567566, 457.313888, 1011.699036, 0.643439, 1.643366, 4.331147, -5.5550504585, 2.83323397796, 19.5064548929, -1.5973421244, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056928_1616057233_210_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "distance : 69.3 m"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are partially occluded and within approximately 69.3 meters, have heights ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.8163807773929102, 381.203339, 244.542191, 476.709931, 337.386078, 1.866846, 1.353733, 4.570984, -13.7050058235, -6.10230789053, 58.9232379289, 1.58785310894, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_131_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : white",
+                "place : top",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located at the top, facing me, and partially occluded, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.621248978053795, 660.889099, 285.737457, 742.947998, 345.412018, 1.073902, 1.895865, 4.257409, -7.54605570324, -5.97121996503, 72.0570617523, 1.51690597787, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_131_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, facing away from me, and not occluded, have a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.599014606183603, 1263.610718, 230.891953, 1322.861084, 276.410584, 1.18451, 1.551141, 4.334884, 10.42527224, -10.1033644836, 95.8994615582, 4.70729980783, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_131_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : silver-grey",
+                "distance : 152.0 m"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and located approximately within 152 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.050346538608500774, 67.996635, 424.774597, 365.427421, 526.560791, 1.221337, 1.815963, 4.683547, -12.997416743, -1.03953281588, 46.5912092948, -0.221704143789, 'silver-grey']",
+                "['car', 0, 0, 1.7244109864441095, 397.972717, 294.309784, 499.359863, 367.333801, 1.318731, 1.827132, 4.268564, -13.6229421202, -5.25195428263, 69.4277830616, 1.53065513139, 'silver-grey']",
+                "['car', 0, 0, 4.70209611253658, 953.103516, 283.123199, 1020.339112, 346.891632, 1.221925, 1.744391, 4.266922, -0.172299872858, -6.0764114916, 73.8764932374, 4.69976384752, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

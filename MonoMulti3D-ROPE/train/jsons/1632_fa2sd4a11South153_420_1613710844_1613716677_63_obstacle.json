@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_63_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "objectName : car",
+                "appearance : black",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black cars facing sideways towards me and are not occluded, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.52111717463429, 0.0, 205.258789, 64.433395, 233.922211, 1.05239, 1.829383, 3.386737, -45.0376738852, -15.6607017965, 104.223393055, 3.11322596667, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_63_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are positioned on the left side of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.07198484111318704, 125.474365, 398.620239, 388.642334, 490.756927, 1.132067, 1.824753, 4.743264, -13.8419961952, -2.00483251141, 43.1280015278, -0.238580969383, 'black']",
+                "['car', 0, 0, 0.10945454118833148, 366.89624, 422.190765, 647.306885, 526.14563, 1.214809, 1.939894, 4.61625, -8.03323819225, -1.22045704831, 38.8528675344, -0.0944329648505, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_63_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : center",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the center of the scene, are not occluded, identified as cars, and have a white appearance, with widths ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.9728414318884226, 761.586914, 374.325439, 1007.542664, 467.849304, 1.2295, 1.824303, 4.592021, -1.62227855041, -2.42032157853, 43.5684785219, 2.93562348237, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

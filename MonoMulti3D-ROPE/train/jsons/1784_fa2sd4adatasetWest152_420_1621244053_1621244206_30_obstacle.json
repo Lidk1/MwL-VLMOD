@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_30_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are located on the top and have a silver-grey appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 1.6550132894404552, 643.458069, 283.988892, 726.22992, 365.353424, 1.532906, 1.686835, 4.253817, -7.70244939124, -5.30192131791, 69.5150798624, 1.54466085857, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_30_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located at the top, are cars with a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.689401718051524, 947.055664, 298.81424, 1024.27124, 376.636506, 1.407879, 1.816407, 4.222488, -0.1936819593, -4.97339999737, 68.5768270564, 4.68657741934, 'blue']",
+                "['car', 0, 0, 1.6550132894404552, 643.458069, 283.988892, 726.22992, 365.353424, 1.532906, 1.686835, 4.253817, -7.70244939124, -5.30192131791, 69.5150798624, 1.54466085857, 'silver-grey']",
+                "['car', 0, 0, 4.689321340193208, 935.981445, 190.715805, 982.782531, 239.829056, 1.664803, 1.831064, 4.229927, -1.38045189678, -13.401660542, 114.123020829, 4.67722575628, 'black']",
+                "['car', 0, 0, -1.5593603549205122, 996.503601, 170.970749, 1032.965576, 204.316895, 1.350658, 1.75955, 4.266284, 1.12210048348, -17.7084050881, 136.98935409, -1.55116938712, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_30_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "place : top",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars that are white in appearance, partially occluded, and located on top, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.639207665907004, 736.672058, 221.330002, 797.150146, 272.76709, 1.41388, 1.8121, 4.198552, -7.88859887646, -10.3222397683, 96.906843747, 1.55798282502, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

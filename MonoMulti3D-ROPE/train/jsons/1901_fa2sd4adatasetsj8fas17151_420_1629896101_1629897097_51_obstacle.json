@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_51_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : black",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black cars facing away from me and are not occluded, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.693633940409643, 622.377563, 749.880371, 839.147399, 985.011841, 0.638623, 1.625831, 4.259551, -2.43102705095, 2.63582868546, 23.077602419, 4.58867961322, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_51_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "objectName : van",
+                "distance : 131.2 m"
+            ],
+            "public_description": "Vehicles, which are vans located approximately within 131.2 meters, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7973840065413975, 252.752304, 160.504013, 318.729797, 217.124359, 1.75512, 1.436949, 4.571845, -28.1652706796, -12.5166056813, 106.807590821, 1.53955241043, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_51_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "distance : 131.2 m",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are not occluded and located approximately 131.2 meters to the right, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, -0.10805863616319739, 1733.849243, 394.891602, 1919.0, 484.631073, 1.08761, 1.82848, 4.422147, 15.3598795914, -1.5105457314, 50.407834774, 0.187715603288, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

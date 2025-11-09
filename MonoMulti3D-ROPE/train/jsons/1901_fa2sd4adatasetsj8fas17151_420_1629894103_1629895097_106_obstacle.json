@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_106_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a width ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7064415657872296, 338.233185, 171.206772, 410.086304, 226.143341, 1.659103, 2.08068, 4.130466, -24.2961587988, -11.9610652798, 104.802904464, 1.47863852059, 'black']",
+                "['car', 2, 0, -1.2682787241346516, 0.0, 721.84436, 124.444221, 1016.305298, 1.125275, 2.002947, 4.194323, -8.92699056344, 2.85401041188, 22.9034919708, -1.63993122393, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_106_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7454800169041433, 216.024612, 210.024109, 301.054504, 270.670014, 1.406646, 1.778441, 4.290906, -23.3406323558, -8.52009209801, 85.3840195286, 1.47863852059, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_106_obstacle.json",
+            "public_properties": [
+                "length : 11.2 to 11.6 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 11.2 to 11.6 meters.",
+            "label_3": [
+                "['bus', 2, 0, -1.5481300441814403, 470.051422, 543.742493, 1002.669342, 1079.0, 2.843097, 2.437601, 11.438081, -1.73581573708, 3.70705065164, 18.8552786513, -1.63993122393, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

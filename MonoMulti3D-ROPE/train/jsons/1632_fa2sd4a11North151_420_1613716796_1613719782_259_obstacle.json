@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_259_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and have a white appearance, are approximately 1.6 to 2.0 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 1.7451664539409235, 483.168762, 226.952209, 559.63977, 283.821838, 1.320032, 1.64633, 4.280667, -13.3899279004, -8.75529230833, 70.0983126697, 1.55642369634, 'white']",
+                "['car', 0, 0, 1.810909470427059, 301.398865, 250.706131, 400.659851, 320.520355, 1.42233, 1.696252, 4.260838, -16.7093107535, -6.84918267956, 62.2311248712, 1.54859243999, 'white']",
+                "['car', 0, 0, 1.7547013175274262, 392.855499, 247.398071, 487.555877, 322.415741, 1.516335, 1.761539, 4.158423, -13.8002359862, -6.6242125657, 60.5985361735, 1.53078788545, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_259_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : partially occluded",
+                "place : top left",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located at the top left of the scene, are facing me and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8372096851806234, 222.80925, 239.591721, 314.548218, 301.435151, 1.371562, 1.566323, 4.2587, -20.6389106123, -7.9297158579, 67.3738262776, 1.53995182981, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_259_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top left",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.8212854517162989, 297.087738, 209.481949, 389.351868, 278.686279, 1.802554, 1.860488, 4.550231, -20.1845947302, -9.4231587129, 74.1651546335, 1.55556391087, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

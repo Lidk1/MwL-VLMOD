@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_97_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "distance : 72.6 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars located approximately within 72.6 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.21058467015658322, 413.55661, 388.389343, 621.616089, 480.252014, 1.474867, 1.913255, 4.223711, -10.071507284, -2.02530544544, 49.2987511017, -0.412106974588, 'white']",
+                "['car', 0, 1, 0.2237518477242007, 231.56192, 459.016205, 482.928345, 553.727478, 1.316652, 1.894243, 4.209118, -11.4286379591, -0.370417569165, 41.36669902, -0.0458005282819, 'white']",
+                "['car', 1, 1, 0.05741228106581647, 0.0, 399.103546, 126.64299, 482.198456, 1.335985, 1.918193, 4.343724, -21.7333803359, -2.01477287014, 50.4193857132, -0.349573331785, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_97_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.135302736420687, 909.831848, 320.654907, 1009.718078, 380.644592, 1.37461, 1.540593, 4.246235, -0.078708004933, -5.69251764918, 69.4975470789, -1.13643526519, 'white']",
+                "['car', 0, 0, 2.646370145508158, 1887.583252, 339.125885, 1919.0, 402.884918, 1.366931, 1.820789, 4.200925, 27.6629167418, -4.22813270584, 59.2800632994, 3.08298189035, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_97_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.500799533030296, 1132.897827, 838.79834, 1473.112427, 1079.0, 0.942964, 1.912519, 4.624028, 2.73319087768, 3.85763518627, 18.7180752398, 4.6457936305, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

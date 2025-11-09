@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_142_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top of the scene, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.652662016177629, 963.086487, 178.90332, 1005.725159, 214.850723, 1.344383, 1.726817, 4.23157, -0.38555189325, -16.0911219325, 127.935919354, 4.64964839242, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_142_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.604948243811364, 1016.282227, 1044.108887, 1368.715332, 1079.0, 0.878912, 1.702042, 4.576719, 1.11933841435, 4.4543302353, 17.5138123514, 4.66877318712, 'black']",
+                "['car', 0, 1, 4.633465324290923, 1014.467773, 772.372192, 1258.416992, 1025.890136, 0.766528, 1.734707, 4.580408, 1.14651893529, 2.93755184129, 23.9510445071, 4.68129807749, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_142_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "place : bottom",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are partially occluded, located at the bottom, and facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5311873998498688, 660.749207, 740.018616, 908.700135, 1023.356873, 1.124399, 1.919891, 4.246674, -1.68385448008, 2.94623308571, 23.7772564007, -1.60188722969, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

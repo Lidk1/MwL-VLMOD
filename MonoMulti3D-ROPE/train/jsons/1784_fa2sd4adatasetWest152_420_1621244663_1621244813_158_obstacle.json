@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_158_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "distance : 122.1 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located approximately 122 meters away in the top left area, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7080840918416722, 528.207703, 300.993042, 613.380677, 378.171631, 1.37, 1.465751, 4.19906, -10.2825282525, -4.8689632383, 67.6103404893, 1.5571555117, 'black']",
+                "['car', 0, 1, 1.7508674969214553, 399.449829, 299.385345, 497.969482, 377.342956, 1.384463, 1.581558, 4.386549, -13.3650203523, -4.9342202772, 68.1291324294, 1.5571555117, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_158_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are located at the center of the scene, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.508182917577421, 792.131714, 396.98584, 901.817688, 495.894501, 1.143378, 1.729608, 4.300372, -2.62180664236, -1.74144250499, 50.6656738954, -1.55988400025, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_158_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing away from me, and have a white appearance, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.661245529898405, 1014.143433, 676.327271, 1244.672242, 931.019288, 1.24186, 2.025015, 4.598416, 1.25870075132, 2.6549476476, 27.4163573068, 4.70712388999, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

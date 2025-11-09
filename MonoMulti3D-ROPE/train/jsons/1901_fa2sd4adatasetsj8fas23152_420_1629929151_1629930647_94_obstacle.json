@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_94_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing me",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red cars facing me without any occlusion, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.732931306214967, 464.47879, 250.611725, 568.144836, 347.638855, 1.706331, 1.717556, 4.45635, -11.7541805145, -4.88611809498, 54.6996523816, 1.52126426897, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_94_obstacle.json",
+            "public_properties": [
+                "length : 3.3 to 3.7 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a length of approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['van', 1, 0, 2.6515052287504224, 1881.139404, 184.664719, 1919.0, 255.23526, 1.628448, 1.993393, 3.51942, 28.118697046, -7.98064236528, 63.614179214, 3.06770264348, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_94_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.732931306214967, 464.47879, 250.611725, 568.144836, 347.638855, 1.706331, 1.717556, 4.45635, -11.7541805145, -4.88611809498, 54.6996523816, 1.52126426897, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

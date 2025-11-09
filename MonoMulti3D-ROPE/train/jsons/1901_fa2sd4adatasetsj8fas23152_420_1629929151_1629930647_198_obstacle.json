@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_198_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.614496792896723, 1007.500488, 690.402893, 1225.160644, 938.259766, 0.708812, 1.581218, 4.279663, 1.07654669353, 2.60287368761, 20.2988366057, 4.66748204915, 'black']",
+                "['car', 0, 0, 1.7790128494282151, 469.875366, 277.983215, 572.044861, 358.2341, 1.235146, 1.461028, 4.362546, -11.234838126, -4.47920726607, 52.7227029468, 1.56906016041, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_198_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.9405577537219583, 31.173222, 408.589935, 227.271962, 541.028137, 1.154719, 1.347031, 4.440894, -13.8377562381, -0.511494650516, 35.5190352366, 1.56906016041, 'white']",
+                "['car', 0, 1, 1.6494246991449297, 791.807312, 137.821396, 835.142029, 175.249863, 1.435629, 1.755367, 4.247431, -8.73626865561, -17.2222746801, 108.473875149, 1.56906016041, 'white']",
+                "['car', 0, 1, 1.6597551569207376, 765.033325, 155.84996, 815.823425, 201.073059, 1.530499, 1.798304, 4.300679, -8.80770444848, -14.3457321801, 96.8470371376, 1.56906016041, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_198_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 2.0 to 2.4 meters in height.",
+            "label_3": [
+                "['van', 1, 0, 0.05944498129502651, 1697.605225, 198.633133, 1919.0, 309.243256, 2.228251, 2.33531, 5.760998, 20.6061054033, -5.5887685729, 53.9088722424, 0.424547536703, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

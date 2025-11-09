@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_148_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : right",
+                "distance : 52.0 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located on the right side and are approximately within 52.0 meters, are cars that are not occluded and have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.383703563182224, 1523.678833, 446.916138, 1726.356201, 588.853821, 1.221199, 1.636689, 4.252752, 10.4468660809, -0.181631413162, 33.7797898286, 4.68363743712, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_148_obstacle.json",
+            "public_properties": [
+                "height : 2.6 to 3.0 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 2.6 to 3.0 meters in height.",
+            "label_3": [
+                "['truck', 0, 0, 0.42054787328807886, 47.328964, 115.633308, 153.640793, 169.443771, 2.794339, 1.798522, 5.246851, -48.5168032136, -21.6654692191, 126.469935325, 0.0542386392161, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_148_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : yellow-orange",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance, are cars that are not occluded and are facing away from me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5064527261561935, 638.878418, 615.832947, 836.83844, 828.108277, 1.140898, 1.987419, 4.236331, -2.25550502637, 2.14975807239, 25.5080736303, -1.59464653259, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

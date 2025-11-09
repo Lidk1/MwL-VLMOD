@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_298_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, appear white, and are partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7266597473349792, 509.884674, 141.189133, 550.107361, 172.871094, 1.532736, 1.646878, 4.291539, -24.3119180625, -22.0722008414, 129.568158494, 1.54117842828, 'white']",
+                "['car', 0, 1, 1.900787048377102, 62.938263, 258.45401, 168.534912, 328.511993, 1.421455, 1.435293, 4.228554, -23.4243174204, -6.6485968407, 62.3059932238, 1.54117842828, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_298_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "place : top left"
+            ],
+            "public_description": "Vehicles facing me, which are black and located at the top left of the scene, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.744626449226544, 462.382721, 164.408218, 515.060425, 208.801574, 1.658526, 1.621759, 4.299758, -21.0063090717, -15.8330196466, 101.82296853, 1.54117842828, 'black']",
+                "['car', 0, 1, 1.7990109728341341, 325.241364, 208.470795, 399.710999, 264.698883, 1.508605, 1.563352, 4.217163, -20.3899992334, -10.2507280379, 77.3221156733, 1.54117842828, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_298_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, have a height ranging from approximately 2.1 to 2.5 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.3367329293167612, 49.228153, 120.928062, 151.936039, 165.204452, 2.257847, 2.486884, 4.859779, -48.7364265625, -22.0125137734, 127.023167929, -0.0296270218788, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

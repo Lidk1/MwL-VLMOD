@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_6_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.3 to 1.7 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 1.7151963031783743, 407.812408, 294.100464, 495.687408, 371.289856, 1.411935, 1.518752, 4.251905, -13.5038797833, -5.14239050687, 69.1965254653, 1.52246604884, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_6_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, are cars with a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5345273770717378, 1024.779053, 215.612411, 1078.556153, 262.211517, 1.350484, 1.841265, 4.267323, 2.21844763699, -11.273789678, 102.479875756, -1.51288311588, 'black']",
+                "['car', 2, 1, -1.4250442112089137, 216.809738, 827.707275, 525.366318, 1079.0, 1.011182, 1.783525, 4.26803, -4.91002629189, 3.50835114907, 22.4467527664, -1.64039337057, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_6_obstacle.json",
+            "public_properties": [
+                "length : 4.9 to 5.3 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are identified as vans, have a length ranging from approximately 4.9 to 5.3 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.509125754168286, 1353.654053, 667.523438, 1686.783692, 1017.093323, 1.536966, 1.780352, 5.128792, 4.43175545013, 2.80942503015, 24.1226037681, 4.69081761832, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_247_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : black",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the center of the scene, have a length ranging approximately from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.678623005680106, 941.276245, 496.955597, 1089.470337, 632.182007, 1.063365, 1.934792, 4.236032, 0.268840895408, 0.315355970102, 38.9047040988, 4.68553313705, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_247_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "place : top",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located at the top and facing me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.644146486896852, 672.294983, 263.139679, 754.565552, 332.67215, 1.456594, 1.935272, 4.171436, -7.67754955848, -6.63424919037, 76.3608510032, 1.54394023291, 'silver-grey']",
+                "['car', 0, 0, 1.5266294236243534, 662.636719, 300.456299, 755.847473, 376.022095, 1.303407, 2.062686, 4.327181, -6.98156998659, -4.95228206623, 67.8167104167, 1.42404317988, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_247_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5560123148781309, 879.909912, 173.317184, 916.489319, 208.012527, 1.3876, 1.71735, 4.227908, -4.59962509814, -17.310198072, 135.205210348, -1.59001878464, 'yellow-orange']",
+                "['car', 0, 0, 1.7362942641289905, 408.473389, 291.917633, 497.104248, 371.175781, 1.46791, 1.456013, 4.22527, -13.4742206039, -5.14091424385, 69.1829891411, 1.54394023291, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

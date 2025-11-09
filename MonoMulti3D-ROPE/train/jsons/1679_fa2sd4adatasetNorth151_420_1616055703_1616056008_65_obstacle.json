@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_65_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "distance : 121.9 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located approximately within 120 meters, have a height ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.4794454144096585, 357.430786, 277.518341, 459.202789, 406.931366, 1.886724, 1.529444, 6.020493, -11.6800283124, -3.77179426447, 47.9007938395, 1.24027474374, 'white']",
+                "['car', 0, 1, 1.7270071031543606, 386.216248, 239.171707, 491.836182, 325.057617, 1.781601, 2.129024, 4.252623, -13.7982276614, -6.55855805593, 60.5132852788, 1.50282023009, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_65_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "distance : 32.2 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, located approximately within 32.2 meters, and partially occluded, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.681068327519727, 450.724487, 477.89801, 588.590393, 611.660583, 0.885924, 1.784436, 4.216475, -6.12807512123, 0.063702706285, 31.6050595579, 4.48954942332, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_65_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 25.4 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 25 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.300443575307178, 133.164154, 779.280273, 456.355316, 1045.873291, 0.66297, 1.562818, 4.181778, -5.40323603916, 2.99498420979, 18.8715659511, -1.57929968097, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

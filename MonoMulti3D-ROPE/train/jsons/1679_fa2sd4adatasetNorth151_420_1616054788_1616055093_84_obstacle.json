@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_84_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are positioned on the left side of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4922519000635606, 414.039429, 513.903625, 580.537903, 668.480896, 0.941367, 1.797413, 4.238974, -5.81344045101, 0.685949793611, 29.1640114692, -1.68900901786, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_84_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and not occluded, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8945908388292703, 193.073059, 248.409561, 291.463776, 313.458008, 1.378852, 1.421791, 4.269723, -20.610764252, -7.30377638311, 64.7530836187, 1.5864327393, 'black']",
+                "['car', 0, 0, 1.846500785286091, 321.201843, 210.05603, 393.6651, 261.452636, 1.382679, 1.360549, 4.213474, -20.8897176051, -10.5079298839, 78.5049112435, 1.5864327393, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_84_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : blue",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are blue cars without any occlusion, have a length ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.846500785286091, 321.201843, 210.05603, 393.6651, 261.452636, 1.382679, 1.360549, 4.213474, -20.8897176051, -10.5079298839, 78.5049112435, 1.5864327393, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_248_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have lengths ranging from approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.826763556438224, 417.214813, 174.756271, 478.341247, 223.007461, 1.432429, 1.213613, 4.231255, -21.3392486303, -11.500116425, 84.8887507273, 1.58048743975, 'black']",
+                "['car', 1, 1, 2.7741792770271223, 1879.872681, 137.267014, 1919.0, 167.144761, 1.303375, 1.924372, 4.079916, 47.3285404146, -17.5738715879, 111.281506017, 3.17630792564, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_248_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : van",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are vans located on the left side, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.5139297745631235, 229.144531, 332.875702, 528.799011, 476.392456, 1.511683, 1.992113, 4.43079, -10.2771637901, -1.34916690806, 36.6968471186, 2.24086935637, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_248_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 108.6 m",
+                "appearance : black",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are black vans located approximately within 108.6 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.747541401029563, 1012.920227, 308.257141, 1250.789307, 407.530517, 1.443615, 2.023036, 4.421989, 2.72053396154, -2.70994968834, 45.0160051965, 2.80790280048, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_172_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 54.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 54.8 meters and are side-facing me, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.4182887588858626, 0.0, 262.966614, 93.872772, 338.295502, 1.314835, 1.798449, 4.453762, -22.4226390576, -5.51004390555, 49.6862956577, -0.00563257676967, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_172_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : black",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and partially occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.5702299429573285, 978.432068, 141.801041, 1031.381958, 184.814637, 1.555582, 1.84199, 4.319151, 1.95565199746, -17.7109452489, 100.97878094, 4.58959448198, 'black']",
+                "['car', 0, 1, 2.8488903616469075, 1459.956055, 216.637802, 1625.7594, 270.275909, 1.290808, 1.868744, 4.497349, 17.8226981308, -9.31108940287, 67.0097229168, 3.10884392783, 'black']",
+                "['car', 0, 1, 4.345757885913937, 1716.28833, 158.291061, 1799.415893, 193.950897, 1.081683, 1.838753, 4.202135, 33.4663641537, -15.7359503749, 91.6455054901, 4.6958844314, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_172_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : truck",
+                "place : top",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white trucks facing away from me and located on the top, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['truck', 0, 1, 4.592156611257989, 925.717957, 98.179169, 985.866883, 163.383301, 2.720463, 2.048623, 9.733024, -0.417661381659, -21.6806157502, 116.749626356, 4.58857921566, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

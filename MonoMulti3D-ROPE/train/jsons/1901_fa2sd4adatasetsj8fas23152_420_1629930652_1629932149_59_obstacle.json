@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_59_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me and partially occluded, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.013668268255744395, 771.139465, 291.959961, 989.817199, 378.876251, 1.411237, 1.811187, 4.67907, -2.38988478229, -3.59450100634, 48.3487270811, -0.0357216814195, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_59_obstacle.json",
+            "public_properties": [
+                "height : 1.8 to 2.2 m",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans and are not occluded, have a height ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 3.264002603996265, 330.642273, 222.470047, 528.401489, 319.589386, 2.130606, 2.055993, 5.009747, -15.6042018136, -6.08709714657, 61.3755275999, 3.01503600919, 'white']",
+                "['van', 0, 0, 2.352849865265105, 888.866638, 323.08075, 1156.238037, 479.506043, 1.830886, 2.391554, 4.261034, 0.644155272935, -1.50506648361, 38.8178366958, 2.36944265379, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_59_obstacle.json",
+            "public_properties": [
+                "length : 4.9 to 5.3 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.9 to 5.3 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.948881774577176, 1096.787964, 201.755554, 1290.95459, 291.871307, 1.99222, 1.998398, 5.126508, 5.72769066997, -6.82625680379, 61.6698773854, 3.0414927295, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

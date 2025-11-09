@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_282_obstacle.json",
+            "public_properties": [
+                "width : 3.0 to 3.4 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a width ranging from approximately 3.0 to 3.4 meters.",
+            "label_3": [
+                "['bus', 0, 0, 0.3512840616402294, 1089.209839, 182.905884, 1552.496582, 355.777771, 3.128867, 3.168646, 9.927624, 7.48813181938, -4.44043759645, 50.3066069924, 0.499048996612, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_282_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 4.370405174228407, 1007.034241, 168.104004, 1079.835449, 214.48851, 1.437673, 1.65372, 4.178771, 2.15457403679, -12.7187679745, 89.2492250318, 4.3945415813, 'yellow-orange']",
+                "['car', 0, 0, 1.0363786954603347, 851.531921, 209.173843, 961.14801, 275.383575, 1.53868, 1.269512, 4.423438, -2.60417463655, -7.92628054144, 67.4590526686, 0.9977940717, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637290455_1637292954_282_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "facing_direction : facing away from me",
+                "distance : 51.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located approximately within 51.1 meters, are cars with heights ranging from 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4699700276351297, 654.103394, 755.719666, 894.060425, 1005.575989, 0.474696, 1.617378, 4.334335, -1.76384166902, 2.89435071966, 19.1163791602, -1.56197812091, 'blue']",
+                "['car', 0, 0, 4.669079391266719, 996.391724, 679.848938, 1233.87793, 925.650024, 0.618782, 1.920502, 4.498435, 1.0447480076, 2.42569158818, 20.0238958071, 4.72120718627, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

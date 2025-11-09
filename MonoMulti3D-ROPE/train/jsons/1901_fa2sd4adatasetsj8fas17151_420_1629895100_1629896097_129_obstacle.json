@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_129_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "distance : 52.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 52.4 meters and not occluded, have a width ranging from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.540939600378769, 1048.083618, 594.089844, 1824.919678, 1079.0, 2.950119, 2.497977, 11.338986, 1.88939232066, 4.20343724272, 18.2917071914, 4.64386687202, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_129_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 58.3 m",
+                "appearance : white",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are approximately within 58.3 meters, are white and side-facing me, with heights ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7924264435249766, 193.834991, 376.682526, 484.601959, 503.165741, 1.425498, 1.951403, 4.06499, -10.8469609248, -1.12101106211, 44.4567019068, 2.55311283273, 'white']",
+                "['car', 0, 0, 2.819266639157971, 1129.938477, 360.814514, 1376.917725, 457.252777, 1.419397, 1.954611, 4.166399, 4.38656472931, -1.95987517571, 52.13510176, 2.90320734511, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_129_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : white",
+                "place : center",
+                "distance : 58.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located at the center of the scene, are positioned within approximately 58.3 meters, and their heights range from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.819266639157971, 1129.938477, 360.814514, 1376.917725, 457.252777, 1.419397, 1.954611, 4.166399, 4.38656472931, -1.95987517571, 52.13510176, 2.90320734511, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

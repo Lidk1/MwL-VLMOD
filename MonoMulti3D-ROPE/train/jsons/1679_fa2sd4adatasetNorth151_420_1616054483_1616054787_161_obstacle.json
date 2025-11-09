@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_161_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "place : top",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top, are white cars that are not occluded and have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.65666494178336, 976.168823, 153.400909, 1018.278442, 184.416076, 1.333381, 2.049682, 4.240532, 3.05162045203, -19.6286580701, 118.557953285, 4.68239874297, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_161_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located on the top and partially occluded, are cars that have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6902602100044495, 641.943848, 130.504028, 683.924744, 162.857238, 1.672539, 2.057908, 4.203678, -17.1943540211, -23.6611815984, 135.574148462, 1.56410751717, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_161_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top left",
+                "distance : 78.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are approximately within 78.3 meters, are not occluded and have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8273636220128657, 297.263702, 216.982269, 372.720916, 271.142425, 1.372634, 1.398472, 4.240349, -20.6878546358, -9.7315542475, 74.8798400694, 1.55780714474, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

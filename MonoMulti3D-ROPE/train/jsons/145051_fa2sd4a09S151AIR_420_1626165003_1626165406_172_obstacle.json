@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_172_obstacle.json",
+            "public_properties": [
+                "length : 10.3 to 10.7 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, and have a white appearance, are approximately 10.3 to 10.7 meters in length.",
+            "label_3": [
+                "['truck', 2, 0, -1.4795779868480619, 154.857529, 648.430786, 1070.894028, 1079.0, 2.043989, 2.757317, 10.469539, -1.08178332933, 3.68873100903, 12.1014513662, -1.56873386527, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_172_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.03972942986985847, 798.84668, 338.701782, 1026.997315, 434.659363, 1.511476, 1.935976, 4.498188, -1.120060289, -2.80608120076, 44.1415865779, 0.0143606091319, 'yellow-orange']",
+                "['car', 0, 1, 0.3544256458700892, 1297.125366, 155.706573, 1378.586304, 188.558425, 1.612039, 2.101253, 4.283723, 22.0767868016, -21.7737893404, 130.757795062, 0.521685497949, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_172_obstacle.json",
+            "public_properties": [
+                "length : 3.6 to 4.0 m",
+                "distance : 65.1 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are approximately 65 meters away and facing sideways towards me, have lengths ranging from 3.6 to 4.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.7887685235497557, 1678.421753, 260.455414, 1846.46875, 333.431, 1.666537, 2.054065, 3.811174, 22.056429471, -6.41328567024, 60.8644789196, 3.13643466703, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_298_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white cars that are not occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3888703680465722, 468.21463, 634.63678, 714.731262, 853.822937, 0.812661, 1.640645, 4.340455, -3.66074141129, 1.90733155786, 21.8325313015, -1.55499870618, 'white']",
+                "['car', 0, 0, 4.491274741718319, 1000.094666, 204.383331, 1058.569703, 244.838562, 1.328705, 1.627267, 4.419942, 2.5692185269, -13.6515162671, 95.3201221847, 4.51822179722, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_298_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : white",
+                "distance : 97.9 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located within approximately 100 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.804399333519219, 1623.410156, 264.547241, 1801.357666, 338.331054, 1.681028, 1.921599, 4.140884, 20.4855075531, -6.22763916855, 60.3538465131, 3.13162089412, 'white']",
+                "['van', 0, 1, 2.77000174637682, 1723.550415, 255.206696, 1869.922363, 327.566468, 1.754086, 1.882733, 3.39026, 23.9719020838, -6.81757175456, 63.3753916466, 3.13162089412, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_298_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 4.6 to 5.0 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 4.513093843937306, 1476.103638, 745.776001, 1803.154785, 1036.129883, 0.659362, 1.732226, 4.800043, 5.62657904983, 2.76639524405, 18.9610848632, 4.80156037012, 'black']",
+                "['van', 0, 0, 1.6752935228099826, 687.555542, 205.258911, 744.16571, 257.86026, 1.552472, 1.694136, 4.710493, -9.877415735, -11.7415902449, 85.0004122911, 1.55960805104, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

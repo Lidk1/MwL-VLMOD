@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_63_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and facing away from me, have a height ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5192983895118977, 611.081604, 818.131042, 846.694641, 1071.694946, 0.663787, 1.670778, 4.279489, -2.05836863185, 3.0979169098, 22.5874592919, -1.61017620568, 'black']",
+                "['car', 0, 1, 4.493913951973754, 1356.223999, 810.515869, 1672.398071, 1051.562866, 0.554754, 1.644711, 4.58942, 4.28030026563, 3.02950352891, 23.3560472753, 4.67516571964, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_63_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and identified as cars, have a length of approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.493913951973754, 1356.223999, 810.515869, 1672.398071, 1051.562866, 0.554754, 1.644711, 4.58942, 4.28030026563, 3.02950352891, 23.3560472753, 4.67516571964, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_63_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black cars, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5192983895118977, 611.081604, 818.131042, 846.694641, 1071.694946, 0.663787, 1.670778, 4.279489, -2.05836863185, 3.0979169098, 22.5874592919, -1.61017620568, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

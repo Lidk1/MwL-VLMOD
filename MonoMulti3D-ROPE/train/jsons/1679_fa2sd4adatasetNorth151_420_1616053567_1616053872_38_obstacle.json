@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_38_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a black appearance, and are identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.557658613896354, 1169.558594, 466.599182, 1344.229859, 617.772705, 1.180179, 1.865674, 4.579764, 4.62969931316, 0.151873048523, 32.7283130601, 4.69818476806, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_38_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "appearance : black",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are black cars facing away from me, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.557658613896354, 1169.558594, 466.599182, 1344.229859, 617.772705, 1.180179, 1.865674, 4.579764, 4.62969931316, 0.151873048523, 32.7283130601, 4.69818476806, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_38_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are located at the top and have a silver-grey appearance, are approximately 1.7 to 2.1 meters in width.",
+            "label_3": [
+                "['car', 0, 0, -1.5512916493613316, 932.248108, 143.92543, 963.527405, 173.926773, 1.41267, 1.73776, 4.291974, 0.442040199698, -21.6337430419, 127.327300212, -1.54781997893, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

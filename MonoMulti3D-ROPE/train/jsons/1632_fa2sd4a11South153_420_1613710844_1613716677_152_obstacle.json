@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_152_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.1208618886386863, 1787.454102, 202.222595, 1894.821534, 264.628143, 1.681297, 1.761173, 4.220415, 30.6941337901, -10.6496266084, 76.7995392248, -0.740643822129, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_152_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "distance : 106.2 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, white in appearance, and located within approximately 100 meters, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.317050091775576, 1754.297607, 169.601303, 1821.525024, 211.802368, 1.482067, 1.223773, 4.247364, 36.6726829753, -15.6646340449, 97.785070971, 4.67585018145, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_152_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "occlusion : no occluded",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the bottom of the scene, have lengths ranging from approximately 4.6 to 5.0 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5571375013405615, 716.196777, 631.347046, 926.673706, 948.600281, 1.362325, 1.717236, 4.767426, -1.30782257996, 2.36243206404, 20.8969504819, -1.61964035733, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

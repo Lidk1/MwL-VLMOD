@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_164_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded",
+                "place : top right",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me, partially occluded, located at the top right, and have a black appearance, are approximately 1.1 to 1.5 meters in height.",
+            "label_3": [
+                "['car', 0, 1, 2.8355269894930593, 1474.338989, 274.086792, 1660.645141, 333.955383, 1.344536, 1.880628, 4.574097, 16.5987262363, -6.37088536876, 60.7392084408, 3.1022921312, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_164_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.236469093058258, 705.153625, 265.832031, 865.343017, 321.929962, 1.143652, 1.919079, 4.002297, -4.79845513082, -6.29715428413, 57.0741729552, 3.15259232839, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_164_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : partially occluded",
+                "place : top right",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top right of the scene with a black appearance, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.7737303362134558, 1611.351685, 278.039429, 1819.237183, 350.917877, 1.557077, 1.891195, 4.658732, 19.4037929231, -5.57182131077, 56.9551584397, 3.1020831238, 'black']",
+                "['car', 0, 1, 2.8355269894930593, 1474.338989, 274.086792, 1660.645141, 333.955383, 1.344536, 1.880628, 4.574097, 16.5987262363, -6.37088536876, 60.7392084408, 3.1022921312, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_217_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "distance : 61.5 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 60 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.1516930386273827, 370.999115, 336.704437, 527.006958, 433.632019, 1.236393, 1.396135, 4.366783, -10.0188162099, -2.9083015172, 44.4503256751, 0.930004051857, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_217_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 68.9 m",
+                "facing_direction : facing me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing me at a distance of approximately 68.9 meters, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.5862859783547487, 324.554932, 279.814911, 403.776245, 391.678101, 1.823752, 1.562442, 4.361859, -13.0378976826, -4.09170791804, 49.758794506, 1.3300249085, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_217_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : partially occluded",
+                "distance : 68.9 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 68.9 meters, are vans with lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.5862859783547487, 324.554932, 279.814911, 403.776245, 391.678101, 1.823752, 1.562442, 4.361859, -13.0378976826, -4.09170791804, 49.758794506, 1.3300249085, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_292_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and are in the category of cars, are facing me and have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8312111767290709, 195.365936, 210.124588, 282.237304, 268.205963, 1.335416, 1.484496, 4.36639, -24.0050052838, -8.61196405917, 85.5839927096, 1.55775301646, 'black']",
+                "['car', 0, 1, 1.8242162064991911, 214.577545, 180.306564, 286.995941, 224.552993, 1.208642, 1.47563, 4.281331, -27.6598027351, -11.484547651, 100.093751458, 1.5546056059, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_292_obstacle.json",
+            "public_properties": [
+                "height : 1.8 to 2.2 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a height ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.516923354953246, 529.806763, 905.616333, 843.640992, 1079.0, 1.908698, 1.52736, 4.064576, -1.80339529695, 4.32391642123, 16.0560675996, -1.62877319708, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_292_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : black",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance and side facing me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.947090881995789, 938.992432, 334.239166, 1184.345215, 424.439697, 1.419205, 2.080112, 4.498408, 0.82317330763, -2.64063953972, 54.8815395552, 2.9620888502, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

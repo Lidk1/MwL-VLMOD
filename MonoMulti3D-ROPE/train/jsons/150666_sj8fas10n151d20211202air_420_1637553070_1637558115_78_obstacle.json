@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_78_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5016474463439302, 397.96756, 726.3172, 632.689453, 959.805664, 0.72702, 1.6335, 4.130136, -3.75002403269, 2.51486021273, 23.0743247861, -1.66275819316, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_78_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5016474463439302, 397.96756, 726.3172, 632.689453, 959.805664, 0.72702, 1.6335, 4.130136, -3.75002403269, 2.51486021273, 23.0743247861, -1.66275819316, 'black']",
+                "['car', 0, 0, 1.7241016743932187, 439.220306, 217.178452, 514.337646, 283.531861, 1.545872, 1.581628, 4.257992, -14.9744589623, -7.95528876593, 83.0971996047, 1.54581101476, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_78_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5016474463439302, 397.96756, 726.3172, 632.689453, 959.805664, 0.72702, 1.6335, 4.130136, -3.75002403269, 2.51486021273, 23.0743247861, -1.66275819316, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

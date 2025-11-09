@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_126_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 50.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 50.8 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7229126282967426, 719.451599, 356.762787, 975.148865, 451.07077, 1.238676, 1.775667, 4.291176, -3.11487702786, -2.06655051109, 50.6412979574, 2.66148138814, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_126_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "distance : 62.1 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and are not occluded, are located at a distance of approximately 60 meters, with widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.706423675999571, 688.805542, 717.138672, 911.514771, 935.888733, 0.66612, 1.766623, 4.273993, -1.92023125419, 2.4455995129, 24.2622906567, 4.62744362765, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_126_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 88.6 m",
+                "appearance : black",
+                "place : right",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 88.6 meters, appear black, are located on the right side, and are partially occluded, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.7941876510149464, 1661.647339, 340.955933, 1874.422241, 421.543946, 1.366601, 1.886522, 3.948105, 16.1553715307, -2.93209245366, 59.9406332869, 3.05745472178, 'black']",
+                "['car', 0, 1, 2.9167384855664404, 1290.128296, 347.421906, 1536.099487, 425.028199, 1.230755, 1.762662, 4.668886, 8.06370919861, -2.72136496525, 56.9260214412, 3.05745472178, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

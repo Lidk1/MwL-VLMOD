@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_124_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing me and not occluded, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.581188506961201, 728.148499, 154.14949, 763.042298, 194.55751, 1.767458, 1.715828, 4.248003, -12.7105538855, -18.8722958757, 142.352303104, 1.49213525276, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_124_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 34.0 m",
+                "place : bottom",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and are approximately 34.0 meters away, are partially occluded and facing away from me, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.615092543954215, 1036.656128, 826.722961, 1292.626343, 1079.0, 1.124821, 1.644825, 4.270962, 1.29884682201, 3.60792946151, 22.4968863748, 4.67276303854, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621242987_1621243138_124_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "distance : 144.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 144.2 meters and not occluded, have a height ranging from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.721628462851175, 493.623749, 255.686707, 570.452332, 313.992951, 1.286469, 1.591366, 4.292168, -13.6420201463, -7.63017657087, 82.0283978243, 1.55682828804, 'black']",
+                "['car', 0, 0, 0.5607406820932802, 1025.331543, 398.017853, 1274.750732, 500.40445, 1.204924, 1.863424, 4.031271, 2.76863873824, -1.58484958932, 48.9516375964, 0.617239143535, 'white']",
+                "['car', 0, 0, 1.3875364113448663, 781.513855, 351.627472, 943.977051, 445.283112, 1.209179, 2.499262, 4.365887, -2.65227285021, -2.84295103419, 55.4672268767, 1.33975586903, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

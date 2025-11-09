@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62655_fa2sd4a24South151_420_1625806651_1625806739_66_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, are cars with a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.632272495814216, 834.077332, 185.532639, 892.301453, 237.870728, 1.308485, 1.756287, 4.226404, -3.05500212261, -11.8751344811, 77.9112670559, 1.5930812727, 'white']",
+                "['car', 0, 0, 4.563240499353315, 1118.470581, 113.188263, 1159.9729, 144.119125, 1.363645, 1.739688, 4.399882, 10.851921932, -24.0482821567, 126.043046181, 4.64912565471, 'white']",
+                "['car', 0, 0, 4.658345951203408, 1022.244995, 116.226036, 1060.586914, 146.183655, 1.322407, 1.976325, 4.226615, 5.28990019072, -24.2243812073, 127.549225772, 4.69979559806, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62655_fa2sd4a24South151_420_1625806651_1625806739_66_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are white cars partially occluded and located at the top, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.634428032469743, 862.247742, 161.643829, 907.165284, 202.685028, 1.241633, 1.579787, 4.208688, -2.73440690167, -15.3917209678, 92.3606612964, 1.604830925, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62655_fa2sd4a24South151_420_1625806651_1625806739_66_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "distance : 90.8 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and located within approximately 90 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6267642921108942, 1555.453979, 152.190918, 1645.633056, 188.507935, 1.022086, 1.728773, 2.702615, 24.3381940126, -14.124907675, 82.0650015404, 2.91507331145, 'black']",
+                "['car', 0, 1, 2.897024943645709, 1488.372803, 144.009674, 1591.536255, 185.971039, 1.25618, 1.727634, 3.487077, 22.6863973393, -14.6158096273, 84.4083805857, 3.15958952174, 'white']",
+                "['car', 0, 1, 2.9362474053517365, 1419.467285, 137.969604, 1522.707519, 179.543014, 1.289132, 1.687463, 3.696109, 20.6676333923, -15.3116200557, 87.0706080385, 3.16930069891, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.508360,0.000000,950.671768,0,0.000000,2334.705283,586.699241,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04102848,-0.9711864,-0.2347634,6.99348258972"
+        }
+    ]
+]

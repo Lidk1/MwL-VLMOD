@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246025_1621246175_38_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top",
+                "occlusion : partially occluded",
+                "distance : 131.7 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located on the top, partially occluded, approximately 131.7 meters away, and facing me, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6871626378083966, 665.646912, 267.728302, 740.971924, 338.04422, 1.458293, 1.549629, 4.258606, -7.91209124616, -6.45973601839, 75.9045314916, 1.58330032073, 'white']",
+                "['car', 0, 1, 1.6644694145328123, 699.672852, 256.260681, 761.959778, 310.432312, 1.190017, 1.447977, 4.235471, -7.80349971901, -7.78093644225, 82.6409870698, 1.57032206299, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246025_1621246175_38_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top",
+                "objectName : car",
+                "distance : 79.2 m"
+            ],
+            "public_description": "Vehicles, which are located on the top and identified as cars, are positioned within approximately 80 meters, and their heights range from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6871626378083966, 665.646912, 267.728302, 740.971924, 338.04422, 1.458293, 1.549629, 4.258606, -7.91209124616, -6.45973601839, 75.9045314916, 1.58330032073, 'white']",
+                "['car', 0, 0, 4.669223979423599, 1088.931274, 308.777374, 1178.958984, 392.963775, 1.43292, 1.914801, 4.231355, 3.27925123458, -4.35174866679, 64.7160322811, 4.71985206715, 'silver-grey']",
+                "['car', 0, 1, 4.68828391178666, 1053.70874, 268.086914, 1128.620117, 338.392151, 1.479765, 1.969754, 4.206061, 2.71084892986, -6.51029431423, 76.6564164836, 4.72363280822, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246025_1621246175_38_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7003801088942294, 626.385681, 222.678757, 690.39801, 291.364441, 1.773163, 1.442144, 4.597634, -10.7929004458, -9.00149980325, 89.5120380877, 1.58038453312, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

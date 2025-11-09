@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_296_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.531592572855915, 649.000061, 767.433044, 870.454346, 1000.214172, 0.551447, 1.627979, 4.381832, -2.04264355964, 2.7002354808, 22.8551580101, -1.62072916356, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_296_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black cars partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8263831752183264, 227.47345, 184.415161, 290.990662, 223.280411, 1.038647, 1.177374, 4.210641, -27.4121024849, -11.5423106135, 100.278708279, 1.55954308829, 'black']",
+                "['car', 0, 1, 1.8481370943486832, 156.951996, 202.041611, 230.657547, 242.6866, 0.953225, 1.195306, 4.316586, -27.3068490495, -10.0126095636, 91.9787252714, 1.55954308829, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_296_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing me and not occluded, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8324030948949568, 197.75563, 211.509506, 283.435607, 272.52893, 1.426047, 1.476226, 4.235078, -23.9544952656, -8.48599332936, 85.600789812, 1.55954308829, 'black']",
+                "['car', 0, 0, 1.7905145146377266, 324.877289, 216.222168, 404.4599, 270.047516, 1.188956, 1.444436, 4.254695, -19.7728382924, -8.40791509014, 84.0795297578, 1.55954308829, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

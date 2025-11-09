@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_64_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.8128621717990634, 400.954407, 294.160309, 498.514618, 375.829041, 1.484407, 1.324343, 4.294144, -13.321815248, -4.95660201035, 68.0383521954, 1.6195096481, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_64_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "place : top",
+                "distance : 157.1 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, are facing away from me and located at the top, approximately within 157.1 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.699109034726916, 942.194702, 220.156494, 992.833496, 266.870697, 1.299699, 1.760371, 4.181876, -0.912190945524, -10.7656083124, 99.2530311332, 4.6899187334, 'white']",
+                "['car', 0, 1, 4.667194916643432, 1032.721191, 205.858215, 1078.511474, 251.543823, 1.421354, 1.602274, 4.201803, 2.45533599317, -12.2640994037, 108.032615415, 4.6899187334, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_64_obstacle.json",
+            "public_properties": [
+                "length : 9.1 to 9.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 9.1 to 9.5 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.4887118539081228, 654.961731, 229.32933, 792.093811, 412.127685, 2.975136, 2.232702, 9.289457, -6.09277153697, -4.10268250291, 61.7579714006, 1.39037443786, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

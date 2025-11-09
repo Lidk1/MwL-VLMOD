@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_50_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6400594607055383, 692.750366, 248.066971, 763.569031, 317.701264, 1.588729, 1.752369, 4.202172, -7.71804009057, -7.43311512999, 81.0007621637, 1.54506270937, 'black']",
+                "['car', 0, 0, 4.6860331330806915, 930.246948, 129.895477, 958.689575, 155.610244, 1.552013, 1.881901, 4.239024, -3.38054457791, -28.2580423263, 194.023512267, 4.66861152, 'white']",
+                "['car', 0, 0, 1.621363308445217, 621.43689, 237.676697, 688.598572, 296.364716, 1.438087, 1.880006, 4.262364, -10.7297986793, -8.70283636517, 88.0679994083, 1.50012544579, 'black']",
+                "['car', 0, 1, 1.6077696639606347, 642.983765, 300.396332, 726.340332, 382.23938, 1.388699, 1.762186, 4.23427, -7.20296322752, -4.6088963488, 64.9879774613, 1.4973848796, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_50_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5442101125166285, 709.786499, 753.137085, 920.287781, 979.948303, 0.749887, 1.727701, 4.315197, -1.53632154907, 2.78044191101, 24.993531461, -1.60560163599, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_50_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : bottom",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars located at the bottom of the scene and are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5442101125166285, 709.786499, 753.137085, 920.287781, 979.948303, 0.749887, 1.727701, 4.315197, -1.53632154907, 2.78044191101, 24.993531461, -1.60560163599, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

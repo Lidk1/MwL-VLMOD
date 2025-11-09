@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_110_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.7569996305242577, 515.771301, 137.046677, 639.787842, 252.289078, 2.964422, 2.185946, 10.744625, -14.4958693892, -9.74554626237, 76.3815193651, 1.56944769394, 'white']",
+                "['truck', 0, 1, 1.8091586813472371, 409.767426, 174.443741, 511.730134, 261.677673, 2.222303, 1.808401, 6.264952, -17.9978382851, -8.91317537452, 73.6377748182, 1.56944769394, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_110_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "place : bottom right",
+                "objectName : bus",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are buses located at the bottom right of the scene, are not occluded and have a white appearance, with a width ranging approximately from 2.4 to 2.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.352241083767268, 1280.888428, 856.460144, 1919.0, 1079.0, 2.534456, 2.582372, 9.400993, 3.14851819039, 5.30358086426, 8.98413948996, 4.68931936537, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_110_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "distance : 76.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 76.8 meters, have a height ranging from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.8091586813472371, 409.767426, 174.443741, 511.730134, 261.677673, 2.222303, 1.808401, 6.264952, -17.9978382851, -8.91317537452, 73.6377748182, 1.56944769394, 'red']",
+                "['bus', 0, 1, 4.574024428289093, 1154.352539, 402.14856, 1604.670654, 1019.030701, 2.184764, 2.235484, 11.781622, 3.00470231018, 1.91583909318, 20.989270905, 4.71621258795, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

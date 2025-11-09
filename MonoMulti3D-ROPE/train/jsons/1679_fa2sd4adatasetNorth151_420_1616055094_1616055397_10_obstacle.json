@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_10_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are facing away from me, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.65262308234662, 937.961853, 160.275665, 975.475464, 192.995437, 1.31654, 1.676408, 4.237996, 0.811100475182, -18.1628039945, 112.108896193, 4.65985789021, 'white']",
+                "['car', 0, 0, 4.552259661952355, 1047.459595, 205.747375, 1114.104981, 263.731109, 1.583316, 1.717949, 4.256526, 4.98661058297, -10.4191886773, 78.3262594005, 4.61583846355, 'black']",
+                "['car', 0, 0, 4.700697272345838, 880.684143, 138.336029, 912.056091, 169.261612, 1.502232, 1.8045, 4.218953, -2.6373874281, -22.3067651905, 129.793792358, 4.68038024114, 'yellow-orange']",
+                "['car', 0, 0, 4.623172991464225, 998.191956, 173.660522, 1044.388794, 208.791717, 1.261482, 1.791654, 4.203546, 3.75293231634, -15.8983265474, 102.255935033, 4.65985789021, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_10_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6779281529041246, 637.046143, 138.305481, 677.734009, 165.655457, 1.343272, 1.982525, 4.144953, -17.1369112584, -22.9579729932, 132.433561023, 1.54924315972, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_10_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are identified as cars, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.700697272345838, 880.684143, 138.336029, 912.056091, 169.261612, 1.502232, 1.8045, 4.218953, -2.6373874281, -22.3067651905, 129.793792358, 4.68038024114, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

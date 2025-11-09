@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_66_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "distance : 25.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white cars without occlusion and located within approximately 25 meters, have a height ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4960704734764285, 679.602966, 775.847656, 968.629883, 1079.0, 1.026436, 1.866955, 4.242762, -0.95076856037, 3.3371036885, 17.1451767574, -1.55146773092, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_66_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : top left",
+                "distance : 55.0 m"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left area and within approximately 55.0 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.4464240805740557, 0.0, 289.519196, 149.08847, 366.5672, 1.35741, 1.832173, 4.164554, -21.2815663532, -4.15354604722, 50.5272775005, 0.0477852550929, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_66_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded",
+                "distance : 66.6 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately 66.6 meters away and are side-facing me, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.116934243144874, 1066.196045, 183.379608, 1227.02417, 249.001373, 1.592676, 1.837486, 4.73035, 5.405412764, -8.64434447001, 65.8082062855, 3.19888914871, 'black']",
+                "['car', 1, 0, 0.4464240805740557, 0.0, 289.519196, 149.08847, 366.5672, 1.35741, 1.832173, 4.164554, -21.2815663532, -4.15354604722, 50.5272775005, 0.0477852550929, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

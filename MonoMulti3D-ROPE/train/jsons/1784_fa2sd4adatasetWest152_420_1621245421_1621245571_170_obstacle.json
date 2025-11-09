@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_170_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 116.0 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 116.0 meters away, facing me, and not occluded, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6374901379119489, 642.367493, 309.712036, 724.236084, 383.718201, 1.232761, 1.638866, 4.301936, -7.36390350747, -4.65300605671, 66.1166949168, 1.52656991388, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_170_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : partially occluded",
+                "place : top",
+                "distance : 116.1 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located at the top of the scene, are approximately within 116.1 meters, with widths ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.711876792186107, 834.988037, 270.962372, 908.002869, 340.146362, 1.429427, 1.947646, 4.234543, -3.34101073673, -6.44905264331, 76.3807393734, 4.66816312304, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_170_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 61.0 m",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are located approximately 61.0 meters away in the center of the scene, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.642482087638785, 986.809082, 568.606812, 1149.840088, 720.780945, 0.92807, 1.707375, 4.165457, 0.872269503836, 1.19990761124, 33.9580442638, 4.66816312304, 'white']",
+                "['car', 0, 0, 4.596841010658643, 1121.534058, 415.566864, 1265.236206, 541.361694, 1.326115, 1.855731, 4.291306, 3.24007406049, -0.922527326613, 45.3516892811, 4.66816312304, 'dark-brown']",
+                "['car', 0, 0, 4.711205728338566, 828.644836, 327.88913, 917.96997, 420.947693, 1.443347, 1.862705, 4.244618, -2.59346991, -3.51197735042, 60.2163387468, 4.66816312304, 'black']",
+                "['car', 0, 0, 4.66738171992823, 944.056091, 390.598602, 1049.137817, 486.876098, 1.108726, 1.737303, 4.224811, 0.03964475547, -1.89555139545, 50.7353332782, 4.66816312304, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

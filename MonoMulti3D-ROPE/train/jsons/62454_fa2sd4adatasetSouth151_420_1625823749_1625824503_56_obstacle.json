@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_56_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded",
+                "distance : 112.8 m"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and partially occluded, are located approximately within 112.8 meters, with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.7030584868864675, 412.396179, 406.057678, 523.376648, 515.812073, 1.0046, 1.621805, 4.314335, -8.00802974685, -0.978673584643, 43.4981381917, 4.52099657695, 'white']",
+                "['car', 0, 1, -1.5137451274283533, 505.826477, 466.718475, 657.593628, 605.836425, 1.007269, 1.715127, 4.286206, -5.09333314906, 0.18440463712, 36.1921057032, -1.65355745484, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_56_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 37.3 m",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars located approximately within 37.3 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5066712532928856, 501.68396, 579.350159, 671.991943, 762.350769, 0.975947, 1.543191, 4.262603, -4.13804662143, 1.56767341847, 29.9289969609, -1.64406231897, 'white']",
+                "['car', 0, 1, -1.5137451274283533, 505.826477, 466.718475, 657.593628, 605.836425, 1.007269, 1.715127, 4.286206, -5.09333314906, 0.18440463712, 36.1921057032, -1.65355745484, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_56_obstacle.json",
+            "public_properties": [
+                "length : 5.2 to 5.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 5.2 to 5.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.7787315812130455, 175.207092, 361.736145, 335.963592, 514.460388, 1.518638, 1.30686, 5.378293, -11.1497661056, -1.07043151524, 43.1130444522, 1.52565938982, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

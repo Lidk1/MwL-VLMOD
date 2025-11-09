@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_241_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 115.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 115 meters and not occluded, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.9046149791604494, 393.489624, 221.073547, 486.27298, 283.333923, 1.346533, 1.343022, 4.526227, -16.1907645803, -8.67953694291, 67.5818325061, 1.66947403066, 'white']",
+                "['car', 0, 0, 0.29740175380332157, 121.325851, 177.479446, 237.759658, 220.77008, 1.39307, 2.095464, 3.769648, -30.8248476915, -13.1053355483, 85.7454243007, -0.0477045910347, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_241_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are identified as vans, have a width ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 2, 0, 2.082511737564036, 0.0, 375.97348, 111.16011, 589.859985, 1.928888, 2.12111, 5.544047, -15.1421789431, -0.429527982361, 32.7767786958, 1.64974096046, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_241_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "objectName : van",
+                "distance : 115.0 m"
+            ],
+            "public_description": "Vehicles, which are facing me, appear black, and are identified as vans, are located approximately within 115.0 meters, with a width ranging from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 2, 0, 2.082511737564036, 0.0, 375.97348, 111.16011, 589.859985, 1.928888, 2.12111, 5.544047, -15.1421789431, -0.429527982361, 32.7767786958, 1.64974096046, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

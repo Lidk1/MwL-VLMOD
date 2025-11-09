@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_87_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located at the top of the scene, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.605809075008368, 946.016174, 222.831085, 1024.534546, 290.000183, 1.190986, 1.628816, 4.182722, 0.76603077917, -7.59088893127, 57.250384641, 4.61918863697, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_87_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.768060702879713, 1629.889893, 184.689499, 1811.55896, 251.176972, 1.627172, 1.881425, 4.557682, 22.4946990149, -9.41398304772, 64.2454051528, 3.10485764357, 'white']",
+                "['car', 0, 1, 1.6489478735490002, 715.949219, 127.658119, 770.672486, 180.454513, 1.811242, 1.956154, 4.333734, -9.00269261991, -16.5028024049, 93.2285415786, 1.55268052083, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_87_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear white, and are facing me, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5938939926174465, 604.270874, 157.949463, 665.080994, 204.215881, 1.281117, 2.11198, 4.204057, -11.9644694403, -13.6786795077, 81.7553350788, 1.44858070004, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

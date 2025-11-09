@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_55_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, and identified as vans, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5439481427975696, 919.701721, 196.40657, 969.594848, 250.908844, 1.617234, 1.7165, 4.583917, -1.16255078384, -11.309157995, 101.727864921, -1.55537569196, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_55_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5167179099280974, 852.686279, 158.490082, 887.319885, 193.972641, 1.535431, 1.557019, 4.186248, -5.5064864574, -18.482053613, 142.370898833, -1.55537569196, 'yellow-orange']",
+                "['van', 0, 0, -1.5439481427975696, 919.701721, 196.40657, 969.594848, 250.908844, 1.617234, 1.7165, 4.583917, -1.16255078384, -11.309157995, 101.727864921, -1.55537569196, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_55_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5167179099280974, 852.686279, 158.490082, 887.319885, 193.972641, 1.535431, 1.557019, 4.186248, -5.5064864574, -18.482053613, 142.370898833, -1.55537569196, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

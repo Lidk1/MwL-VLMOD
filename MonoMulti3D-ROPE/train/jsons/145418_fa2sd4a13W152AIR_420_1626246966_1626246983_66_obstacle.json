@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_66_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a height ranging approximately from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.779735878581666, 1540.142212, 227.849503, 1715.819214, 283.521668, 1.279909, 1.949002, 4.451106, 19.5543968801, -8.54997199529, 64.1171495969, 3.07575446162, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_66_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 99.2 m",
+                "objectName : car",
+                "appearance : black",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black cars partially occluded and located within approximately 99.2 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.779735878581666, 1540.142212, 227.849503, 1715.819214, 283.521668, 1.279909, 1.949002, 4.451106, 19.5543968801, -8.54997199529, 64.1171495969, 3.07575446162, 'black']",
+                "['car', 0, 1, 2.2085137182445727, 582.293274, 142.716171, 687.485779, 203.399185, 1.990868, 1.989664, 4.480403, -13.3818284821, -14.9976353966, 89.3435524248, 2.05983947072, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145418_fa2sd4a13W152AIR_420_1626246966_1626246983_66_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.202284691369417, 1469.665894, 521.126892, 1744.113038, 703.461609, 0.989595, 1.596536, 4.698565, 8.01355190042, 0.671179684844, 26.8840859841, -0.912592222684, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

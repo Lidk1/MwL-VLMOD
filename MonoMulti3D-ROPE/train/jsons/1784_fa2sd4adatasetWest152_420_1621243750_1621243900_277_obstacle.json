@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243750_1621243900_277_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "distance : 128.0 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing away from me, are located at a distance of approximately 128 meters, and their heights range from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5472081846856012, 867.377869, 214.986755, 915.730042, 260.177398, 1.311377, 1.690525, 4.201706, -3.73712231368, -11.3818536376, 102.84319795, -1.58353026325, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243750_1621243900_277_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are located at the bottom left of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.4029814405682521, 187.994492, 835.73938, 519.850876, 1079.0, 0.842358, 1.843225, 4.221681, -4.94412766658, 3.36426253458, 22.0053327968, -1.62398996175, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243750_1621243900_277_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "place : top",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars located at the top and facing away from me without any occlusion, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.681343661925705, 875.553467, 149.401993, 909.465882, 181.635819, 1.542985, 1.784578, 4.268066, -5.69311464458, -21.4905836955, 156.982640744, 4.64509366195, 'white']",
+                "['car', 0, 0, -1.5472081846856012, 867.377869, 214.986755, 915.730042, 260.177398, 1.311377, 1.690525, 4.201706, -3.73712231368, -11.3818536376, 102.84319795, -1.58353026325, 'white']",
+                "['car', 0, 0, 4.711223829955327, 940.631165, 182.355225, 980.378113, 217.560288, 1.299673, 1.793323, 4.238651, -1.46943861541, -15.8573286456, 127.011862512, 4.69965504393, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

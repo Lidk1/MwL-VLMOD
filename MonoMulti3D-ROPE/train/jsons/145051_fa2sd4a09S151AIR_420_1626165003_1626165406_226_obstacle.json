@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_226_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have heights ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.301880566841071, 1540.600586, 466.483063, 1737.459595, 626.809021, 1.225104, 1.46493, 4.391858, 9.47110952295, 0.182102043352, 30.7472945532, -1.00307257262, 'black']",
+                "['car', 2, 0, 4.407017560429103, 1534.837769, 918.453491, 1919.0, 1079.0, 1.14212, 2.134102, 4.420927, 5.56234920205, 4.20332800148, 15.4507600867, 4.75257747092, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_226_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 65.0 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 65 meters, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.78333214522264, 1678.904785, 261.396851, 1847.327637, 336.930939, 1.73628, 1.995991, 3.824722, 22.0393847193, -6.30904225024, 60.7718123716, 3.13123878669, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_226_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "place : top right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and are not occluded, have a width ranging from approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.1561949027897559, 1214.098877, 273.346985, 1482.657959, 424.08313, 2.640407, 2.16949, 5.141034, 7.81107765006, -3.12577226324, 45.7316211573, 0.0129751615494, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

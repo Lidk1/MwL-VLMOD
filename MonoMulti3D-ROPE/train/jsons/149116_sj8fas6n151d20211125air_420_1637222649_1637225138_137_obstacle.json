@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_137_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the road, which have a length of approximately 4.0 to 4.4 meters, are positioned in the scene.",
+            "label_3": [
+                "['car', 0, 1, 0.3145803860069575, 108.720459, 443.646942, 344.890411, 529.077515, 1.301538, 1.809825, 4.078253, -14.816617704, -0.81759003022, 44.0313921606, -0.0100185623566, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_137_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.1363771251672408, 1040.729004, 338.634796, 1149.379395, 401.026153, 1.259858, 1.554478, 4.229737, 3.89282583548, -4.70497398901, 63.823394283, -1.07545888007, 'white']",
+                "['car', 0, 0, -1.0685045858908038, 934.944214, 327.842133, 1039.234375, 386.070069, 1.278422, 1.3853, 4.262796, 0.776407257588, -5.42474530156, 68.0795456012, -1.05710066723, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_137_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 41.4 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and are not occluded, are located within approximately 41.4 meters, with widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.51587613814789, 1170.60144, 815.219788, 1463.96643, 1079.0, 1.22525, 1.649333, 4.213266, 2.88824766094, 3.8501302044, 18.7208794651, 4.66894875184, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_246_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "place : center",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the center and facing away from me, have a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6382367552192285, 1005.597778, 620.30188, 1188.00769, 805.920654, 0.959091, 1.676419, 4.347182, 1.076753023, 1.8334111911, 30.4147900621, 4.67362425977, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_246_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me",
+                "distance : 44.9 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing away from me, and located at a distance of approximately 44.9 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.5178748773609518, 600.820496, 845.279724, 848.973389, 1079.0, 1.249077, 1.713947, 4.233841, -2.03939222201, 3.85027206534, 22.1808196178, -1.60956104741, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_246_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are partially occluded, identified as cars, and facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.519454507628842, 1315.482666, 651.585327, 1546.229858, 855.143127, 1.023299, 1.58715, 4.271338, 4.53544364314, 2.20586179808, 29.1850588894, 4.67362425977, 'white']",
+                "['car', 0, 1, -1.4411127029548332, 1049.322144, 174.989014, 1099.944947, 210.815842, 1.387637, 1.876473, 4.379736, 3.9552896841, -16.8115285454, 132.213880268, -1.41120577964, 'black']",
+                "['car', 2, 1, -1.5178748773609518, 600.820496, 845.279724, 848.973389, 1079.0, 1.249077, 1.713947, 4.233841, -2.03939222201, 3.85027206534, 22.1808196178, -1.60956104741, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

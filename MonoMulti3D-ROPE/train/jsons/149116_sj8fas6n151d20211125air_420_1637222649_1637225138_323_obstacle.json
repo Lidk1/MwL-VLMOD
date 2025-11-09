@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_323_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, are not occluded and have a black appearance, with a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.672048842701365, 1115.786255, 230.593567, 1145.316162, 261.826202, 1.540391, 1.618063, 4.418091, 10.1597930527, -17.3430631349, 132.675016504, 4.74847622147, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_323_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "facing_direction : facing away from me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing away from me, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.35004256043988, 583.368591, 402.535797, 727.632934, 499.666839, 1.375642, 1.575108, 4.588346, -6.80744122483, -1.66526437429, 47.8651618814, 4.20876877575, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_323_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a black appearance, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.35004256043988, 583.368591, 402.535797, 727.632934, 499.666839, 1.375642, 1.575108, 4.588346, -6.80744122483, -1.66526437429, 47.8651618814, 4.20876877575, 'black']",
+                "['car', 0, 0, 4.434109161678295, 1357.860352, 387.203644, 1476.077393, 480.714447, 1.388461, 1.392634, 4.640431, 10.2621197939, -2.10759984952, 49.631295842, 4.63800301343, 'black']",
+                "['car', 2, 0, 4.2814378902860035, 1653.071533, 624.123108, 1918.827881, 781.3479, 0.806624, 1.439273, 4.391621, 10.3666772441, 2.00349179409, 27.8310241763, 4.63800301343, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

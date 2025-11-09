@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_4_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "distance : 75.0 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are facing me, and are located at a distance of approximately 75 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7595655845655884, 157.405609, 261.644104, 277.004608, 345.476685, 1.275633, 1.719238, 4.335883, -16.3787028085, -4.69988249432, 61.2938654484, 1.49845038075, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_4_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars and not occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7595655845655884, 157.405609, 261.644104, 277.004608, 345.476685, 1.275633, 1.719238, 4.335883, -16.3787028085, -4.69988249432, 61.2938654484, 1.49845038075, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_4_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, are located at the bottom left of the scene and are not occluded, with a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3889137499783846, 49.483696, 699.197205, 358.060448, 964.773255, 0.760821, 1.592234, 4.534946, -6.05598245455, 2.371607055, 22.7002510702, -1.64962233749, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_94_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.372387218024295, 1396.166016, 559.603027, 1712.528809, 865.654846, 1.884581, 1.604441, 5.545172, 6.46469181713, 2.34196540226, 24.6880113489, 4.62849251021, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_94_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.635122335369539, 825.099182, 244.13269, 862.43164, 276.837524, 1.386682, 1.70528, 4.372656, -6.44423576237, -14.6197996179, 117.441335479, 1.58030535225, 'white']",
+                "['car', 1, 1, 2.64698213642654, 1863.140015, 332.952026, 1919.0, 383.581787, 1.193694, 1.868547, 3.627671, 29.5696713666, -5.24486126298, 66.1687073053, 3.06724095336, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_94_obstacle.json",
+            "public_properties": [
+                "length : 9.0 to 9.4 m",
+                "distance : 86.1 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 86.1 meters away and facing away from me, have lengths ranging from 9.0 to 9.4 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.3341457365424612, 350.485107, 221.994354, 484.037658, 318.262878, 2.851166, 2.713337, 9.160612, -20.6403437092, -9.13077912172, 83.0517887084, -1.57773452569, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

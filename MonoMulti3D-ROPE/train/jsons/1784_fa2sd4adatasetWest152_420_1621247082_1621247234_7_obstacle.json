@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_7_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : bottom",
+                "distance : 22.9 m"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and are approximately within 22.9 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.663047108459298, 1023.865906, 826.681335, 1288.858032, 1079.0, 1.056682, 1.865317, 4.19925, 1.19582239074, 3.47564666814, 21.946344583, 4.71748173322, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_7_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.663047108459298, 1023.865906, 826.681335, 1288.858032, 1079.0, 1.056682, 1.865317, 4.19925, 1.19582239074, 3.47564666814, 21.946344583, 4.71748173322, 'silver-grey']",
+                "['car', 0, 0, 0.8683370700846631, 898.688599, 372.892761, 1103.944947, 470.951568, 1.258073, 1.887175, 3.860069, 0.139806468898, -2.23071551471, 52.9142277654, 0.870979197722, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_7_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "place : left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, located on the left side, and have a white appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 1.7502176467429316, 297.191406, 444.961151, 453.651642, 568.322266, 1.152219, 1.591642, 4.193099, -9.46024166208, -0.502408398258, 42.6718787509, 1.53204894612, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

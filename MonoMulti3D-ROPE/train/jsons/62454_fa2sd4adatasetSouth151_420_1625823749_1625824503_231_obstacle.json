@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_231_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left area of the scene, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6744790822794704, 446.832367, 220.599625, 518.485535, 281.054291, 1.415281, 1.714224, 4.241672, -15.047783072, -8.15147848787, 84.4968605716, 1.49823983122, 'black']",
+                "['van', 0, 0, -1.5163962089960896, 536.603027, 207.623856, 608.709411, 280.478333, 1.729377, 1.897983, 4.667512, -12.1675185491, -8.10915880502, 83.696466924, -1.66076158184, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_231_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars with no occlusion, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.3815895205687736, 0.0, 422.117737, 102.378983, 529.827942, 1.169704, 1.927977, 4.473484, -15.67646379, -0.593879210557, 41.4639977826, 0.0201264734435, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_231_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 60.3 m",
+                "place : bottom",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and approximately within 60 meters, are cars that have a length ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.636412979737744, 750.042664, 725.635071, 996.432618, 991.559509, 0.860632, 1.682599, 4.352289, -0.932660198333, 2.65171068082, 22.7505007729, 4.59544077183, 'black']",
+                "['car', 2, 0, 4.607887470660971, 787.262939, 1004.136841, 1137.886718, 1079.0, 0.949703, 1.672137, 4.33584, -0.212918330798, 4.21733201576, 17.0063099447, 4.59536816415, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

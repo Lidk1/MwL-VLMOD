@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_109_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 68.6 m",
+                "occlusion : partially occluded",
+                "appearance : blue"
+            ],
+            "public_description": "Vehicles, which are approximately 68.6 meters away, partially occluded, and have a blue appearance, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.342296664445149, 292.57901, 197.17308, 458.233459, 272.288238, 1.847245, 1.900725, 4.286936, -17.9493951205, -7.33102623574, 63.9549173848, 3.06867883129, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_109_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "distance : 85.7 m",
+                "objectName : van",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are vans facing sideways towards me and located within approximately 85 meters, have a length ranging from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['van', 0, 1, 3.441562360021122, 48.392963, 191.938293, 220.421192, 264.225769, 1.823543, 2.173279, 4.292918, -25.9325513357, -7.83537036725, 66.2924293918, 3.06867883129, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_109_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 66.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are approximately within 66.8 meters and facing sideways towards me, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.0899723709625704, 863.717102, 202.751831, 1022.949097, 271.208527, 1.611333, 1.936168, 4.440845, -1.32730808559, -7.1784305049, 62.3244182557, 3.06867883129, 'black']",
+                "['car', 0, 0, -0.38978184628497714, 1621.906006, 259.842499, 1840.550049, 335.922425, 1.376528, 1.867809, 4.269915, 16.9659756407, -4.40658381321, 49.9572434924, -0.0623930373028, 'black']",
+                "['car', 0, 0, -0.2482216656042675, 989.278015, 318.379608, 1239.618652, 430.662689, 1.524502, 1.894383, 4.201171, 2.25357984441, -2.00425613918, 39.8206591536, -0.191688735518, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.237993,0.000000,988.987324,0,0.000000,2318.340597,533.580284,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01348769,-0.9796463,-0.2002777,6.88772010803"
+        }
+    ]
+]

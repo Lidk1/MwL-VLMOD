@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_421_obstacle.json",
+            "public_properties": [
+                "length : 10.4 to 10.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have lengths ranging from approximately 10.4 to 10.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.6965264906486202, 637.452759, 131.219391, 743.117249, 233.727722, 3.06702, 2.750147, 10.64538, -11.9538311718, -12.2196440006, 88.5936474274, 1.56240772625, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_421_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4911116823720818, 608.441406, 804.470093, 915.116028, 1079.0, 1.240988, 1.923465, 4.305191, -1.59254849929, 3.83281409442, 17.0158062418, -1.58443213851, 'blue']",
+                "['car', 2, 0, 4.627705237073508, 1011.433472, 903.50415, 1318.126831, 1079.0, 0.656303, 1.831021, 4.240307, 1.13316891049, 3.90019301845, 15.9225127296, 4.69875316867, 'black']",
+                "['car', 2, 0, -1.2943954736435286, 96.139702, 807.408813, 515.217522, 1079.0, 1.097352, 1.98124, 4.249609, -5.22230950235, 3.76675875956, 17.4979459289, -1.58443213851, 'white']",
+                "['car', 0, 0, 4.469909411414433, 1377.658936, 773.630798, 1706.532959, 1073.656494, 0.665149, 1.575039, 4.251594, 4.30611271211, 3.08883777421, 17.7251584813, 4.70823042403, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_421_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing me and have a white appearance, are approximately 2.9 to 3.3 meters in height.",
+            "label_3": [
+                "['bus', 0, 0, 1.6965264906486202, 637.452759, 131.219391, 743.117249, 233.727722, 3.06702, 2.750147, 10.64538, -11.9538311718, -12.2196440006, 88.5936474274, 1.56240772625, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

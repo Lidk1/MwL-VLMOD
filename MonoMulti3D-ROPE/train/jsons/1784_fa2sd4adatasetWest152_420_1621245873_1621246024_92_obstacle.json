@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_92_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are partially occluded, white cars facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.489639716556502, 1367.668945, 818.675598, 1670.579834, 1072.495605, 0.690308, 1.519662, 4.259714, 4.22173799624, 3.14048624375, 22.7763918943, 4.67291555688, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_92_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "place : top",
+                "distance : 104.6 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, located at the top, and within approximately 100 meters, have a height ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4974189603315209, 827.732483, 274.572357, 897.600098, 332.689545, 1.154037, 1.618691, 4.24839, -3.56866531402, -6.65005583666, 76.5541349455, -1.54400146945, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_92_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "distance : 50.3 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, located approximately within 50 meters, and facing away from me, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.5046674020873725, 570.726624, 963.386292, 885.799866, 1079.0, 1.090337, 1.802424, 4.224003, -1.6615017333, 4.21747499324, 18.7643197051, -1.59298287613, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

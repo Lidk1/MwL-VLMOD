@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_112_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and partially occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.730458995278013, 631.307617, 112.710548, 681.399719, 164.650222, 2.565304, 2.08953, 4.940294, -18.1803803344, -21.2522090266, 157.676374788, 1.61566405219, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_112_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : side facing me",
+                "distance : 67.3 m",
+                "place : top right",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and located approximately 67.3 meters away in the top right area, appear black and have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.0174454687038, 1237.357544, 318.537994, 1457.8125, 401.55249, 1.371316, 1.862206, 4.37115, 7.83171005225, -3.25597847212, 58.2679363837, 3.15105330783, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_112_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.6 to 2.0 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.3626387451795907, 1531.898926, 169.53775, 1598.270752, 218.473648, 1.788009, 1.975427, 4.302978, 26.3967080758, -14.4129866489, 123.347526012, 1.57346150811, 'black']",
+                "['car', 0, 0, -0.07895308295684125, 1124.51123, 137.152451, 1205.256225, 178.151749, 1.78924, 1.833747, 3.888603, 9.59115882205, -18.0770597973, 139.104350496, -0.01011265381, 'black']",
+                "['car', 0, 0, 3.3764850657908076, 143.876144, 262.179138, 349.429138, 347.898651, 1.664688, 1.8237, 4.32455, -17.0891861111, -4.77013920247, 64.9033200476, 3.11902640872, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

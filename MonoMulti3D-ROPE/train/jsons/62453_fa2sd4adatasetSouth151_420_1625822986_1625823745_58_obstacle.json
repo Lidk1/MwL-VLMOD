@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_58_obstacle.json",
+            "public_properties": [
+                "length : 3.7 to 4.1 m",
+                "facing_direction : side facing me",
+                "distance : 65.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me and located within approximately 65.8 meters without any occlusion, have a length ranging from 3.7 to 4.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.5221921104423504, 854.978455, 342.554291, 1082.470337, 437.21814, 1.249825, 1.870755, 3.858426, -0.101383168283, -2.35036983724, 51.4328356798, 2.52022093705, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_58_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "distance : 113.8 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me without any occlusion and located approximately within 113.8 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.4975244723323473, 0.0, 284.24823, 116.554832, 375.078888, 1.545189, 1.93535, 4.670739, -20.848040773, -3.78711742094, 58.4493487692, 3.15490612584, 'black']",
+                "['car', 0, 0, 3.2684255691808803, 528.819702, 267.360077, 731.4198, 350.506592, 1.595563, 1.974133, 4.517125, -8.09111736333, -4.73650171325, 65.0942962852, 3.14476143298, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_58_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "distance : 86.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 86.3 meters, have a width ranging from 2.4 to 2.8 meters.",
+            "label_3": [
+                "['bus', 2, 0, -1.4701417973950546, 0.0, 802.758972, 728.62793, 1079.0, 2.741657, 2.587537, 8.284699, -2.4067899834, 4.74659971825, 12.1342770318, -1.66594683834, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_99_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 2.2 to 2.6 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.478944663341597, 1226.857788, 1018.686462, 1683.85791, 1079.0, 0.773931, 2.272887, 4.349994, 3.38766650178, 4.73295062775, 16.0489706765, 4.68697398517, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_99_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : red",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are red in appearance and not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688796828974341, 752.352844, 535.781372, 883.434814, 655.484253, 0.903976, 1.908348, 4.214346, -2.33094533866, 0.879052218367, 34.2355043995, 4.62081613033, 'red']",
+                "['truck', 0, 0, 4.4353802372695155, 597.783813, 393.211182, 772.417297, 550.528504, 2.025448, 1.755085, 6.040406, -5.54208339387, -0.770690013603, 42.843945977, 4.30673945678, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149114_sj8fas6n151d20211125air_420_1637225143_1637225996_99_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "distance : 86.3 m",
+                "place : right"
+            ],
+            "public_description": "Vehicles which are side facing me, located approximately within 86.3 meters to the right, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.508377919278292, 1863.693115, 338.170593, 1919.0, 384.392395, 1.023207, 1.874069, 3.856524, 29.8004530932, -5.27278777121, 66.4784685808, 2.92979412357, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

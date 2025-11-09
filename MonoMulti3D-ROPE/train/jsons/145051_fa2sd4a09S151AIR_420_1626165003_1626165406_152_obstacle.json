@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_152_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and located at the bottom, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5325383201019662, 816.264465, 642.103516, 991.402588, 883.843018, 0.975024, 1.549684, 4.368435, -0.574351461222, 2.13913943904, 21.6845588318, -1.55901878537, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_152_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6845885515179635, 936.329773, 179.997879, 974.220215, 208.272156, 1.116639, 1.861216, 4.291328, -0.78640755852, -18.0751223828, 114.150248512, 4.67769942839, 'black']",
+                "['car', 0, 0, -1.5325383201019662, 816.264465, 642.103516, 991.402588, 883.843018, 0.975024, 1.549684, 4.368435, -0.574351461222, 2.13913943904, 21.6845588318, -1.55901878537, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_152_obstacle.json",
+            "public_properties": [
+                "width : 2.6 to 3.0 m",
+                "appearance : white",
+                "distance : 115.6 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located at a distance of approximately 115 meters, have a width ranging from 2.6 to 3.0 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.5046690771517879, 188.375763, 652.772522, 1128.057037, 1079.0, 2.433487, 2.815628, 10.231445, -1.05770229023, 4.05905716185, 12.0579907188, -1.59216308521, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

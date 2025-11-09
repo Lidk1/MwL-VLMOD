@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62017_fa2sd4adatasetNorth151_420_1625823905_1625824279_158_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a black appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 4.644333548974236, 958.557007, 2.316188, 993.697388, 33.756084, 1.530118, 1.796115, 4.273194, 0.328704427832, -29.0332711113, 164.842329232, 4.64632759986, 'black']",
+                "['car', 0, 1, -1.564107117509448, 779.985229, 91.68483, 832.443664, 138.044571, 1.093911, 1.668879, 4.229471, -5.42346651669, -13.02532633, 91.6819668946, -1.62319347621, 'black']",
+                "['car', 0, 1, 4.559040337852917, 1251.205566, 82.481094, 1330.760864, 138.742874, 1.420003, 2.019082, 4.280551, 10.7385993714, -13.1873175975, 92.9612058377, 4.67404758397, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62017_fa2sd4adatasetNorth151_420_1625823905_1625824279_158_obstacle.json",
+            "public_properties": [
+                "width : 1.0 to 1.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7715413346171691, 139.93425, 122.28157, 220.570969, 185.065078, 1.288195, 1.32041, 4.28758, -22.6179129046, -10.0675034441, 79.3632343419, 1.49390927326, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62017_fa2sd4adatasetNorth151_420_1625823905_1625824279_158_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side-facing me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.0845921024952044, 802.392456, 302.507721, 1114.061523, 414.312225, 1.199761, 1.885702, 4.589057, -0.213608331349, -2.185346871, 42.2979874549, -0.0896421421855, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_270_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "place : center",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, side facing me, located in the center, and identified as cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.0836352018039435, 802.899292, 361.03833, 1057.577393, 454.418732, 1.373278, 2.000257, 4.876117, -0.247973636846, -2.29499427229, 43.0727343177, 3.07787817474, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_270_obstacle.json",
+            "public_properties": [
+                "height : 2.6 to 3.0 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left area of the scene, have a height ranging from approximately 2.6 to 3.0 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.3578027979749897, 46.953709, 116.648689, 158.148625, 170.790725, 2.786077, 2.481473, 5.285419, -48.5600188995, -21.6924033399, 126.928576758, -0.00759456322341, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_270_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "place : top left",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, located at the top left, facing me, and have a white appearance, are approximately 1.2 to 1.6 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 1.8914272934795333, 44.340382, 256.819946, 156.358113, 329.935974, 1.455993, 1.554024, 4.302198, -23.4051772287, -6.49809377872, 61.1339423443, 1.52579157898, 'white']",
+                "['car', 0, 0, 1.843669221534714, 168.66394, 262.533508, 268.51123, 330.727386, 1.320355, 1.479603, 4.219191, -19.9907085728, -6.43435040134, 60.7554534312, 1.52579157898, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

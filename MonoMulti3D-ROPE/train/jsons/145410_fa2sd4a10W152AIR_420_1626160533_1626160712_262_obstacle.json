@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_262_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "place : top left",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are not occluded, identified as cars, and have a red appearance, with widths ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7872924208472605, 264.779053, 284.217102, 365.712555, 360.366302, 1.289696, 1.378041, 4.268853, -15.5063246417, -4.9018927224, 64.7359733405, 1.55219018142, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_262_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.5 to 0.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.513333619062416, 545.925049, 732.461243, 783.54303, 971.051697, 0.686138, 1.673362, 4.316884, -2.47682046204, 2.41987959966, 22.7370040384, -1.62183923239, 'black']",
+                "['car', 0, 0, 4.597321588575431, 959.876709, 769.902588, 1222.613892, 1036.974487, 0.675446, 1.525298, 4.428915, 0.788177457679, 2.65571732727, 21.4478339736, 4.6340536402, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_262_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 55.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 55.0 meters and not occluded, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.664161426055845, 1593.227539, 519.497864, 1816.839966, 781.289063, 1.337278, 1.903899, 6.119328, 7.5500312968, 1.30055858787, 29.1149426169, 4.91789064645, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

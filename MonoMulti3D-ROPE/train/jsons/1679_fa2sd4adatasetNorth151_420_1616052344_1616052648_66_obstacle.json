@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_66_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : facing away from me",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are facing away from me and identified as trucks, have a width ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.695273942831793, 971.794739, 100.770638, 999.262451, 129.618042, 2.024727, 2.195631, 8.052617, 3.79893758519, -35.1099700583, 185.973320596, 4.71569842793, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_66_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.53322095522496, 1218.013672, 172.368576, 1259.012085, 207.050217, 1.229062, 1.118445, 4.286664, 13.7828907847, -15.8241064085, 101.287522342, 4.66846714433, 'white']",
+                "['car', 0, 0, 4.675956436977378, 889.204651, 200.196045, 942.605164, 251.949692, 1.488561, 1.856394, 4.216437, -0.95159513525, -11.3595241592, 82.4520790459, 4.66441575906, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_66_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are white in appearance and partially occluded, are vans that measure approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['van', 0, 1, 4.562938744113028, 1277.596924, 197.178741, 1336.612671, 255.086441, 1.671068, 1.493777, 4.203013, 13.4971113671, -11.0187332835, 80.7581861036, 4.72853814692, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

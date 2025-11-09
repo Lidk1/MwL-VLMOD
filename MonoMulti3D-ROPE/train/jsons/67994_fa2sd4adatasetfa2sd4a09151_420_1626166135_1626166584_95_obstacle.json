@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_95_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6722765387904557, 617.984985, 212.427948, 671.4281, 257.678619, 1.319733, 1.619419, 4.248838, -12.67375535, -11.7396295396, 85.0972778538, 1.52443070643, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_95_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top",
+                "occlusion : no occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded, appear white, and are identified as cars, have lengths ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6722765387904557, 617.984985, 212.427948, 671.4281, 257.678619, 1.319733, 1.619419, 4.248838, -12.67375535, -11.7396295396, 85.0972778538, 1.52443070643, 'white']",
+                "['car', 0, 0, 3.249948803411759, 671.721008, 262.715576, 835.861938, 323.584534, 1.417974, 1.842501, 4.527284, -6.2079255834, -6.89168448083, 62.9994969205, 3.15172660841, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_95_obstacle.json",
+            "public_properties": [
+                "length : 12.4 to 12.8 m",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are trucks, have a length of approximately 12.4 to 12.8 meters.",
+            "label_3": [
+                "['truck', 2, 0, 4.5793505588009475, 1063.508179, 433.348724, 1720.751099, 1079.0, 3.557287, 3.108194, 12.572473, 2.6149172795, 3.38380521201, 19.0139328978, 4.7160196075, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

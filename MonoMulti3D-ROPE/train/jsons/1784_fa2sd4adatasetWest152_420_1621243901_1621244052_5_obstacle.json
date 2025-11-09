@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_5_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.714624266447369, 491.130676, 251.401657, 575.860107, 320.635925, 1.559613, 1.805178, 4.241479, -13.3426943095, -7.31378541419, 80.5361345687, 1.55044217725, 'black']",
+                "['car', 0, 0, 4.6770110414304575, 968.824707, 517.303284, 1116.453125, 656.15625, 1.018265, 1.85385, 4.277413, 0.629102648202, 0.583969719312, 37.6983057715, 4.69369731544, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_5_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles which are facing me and located at the top left of the scene, which have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.714624266447369, 491.130676, 251.401657, 575.860107, 320.635925, 1.559613, 1.805178, 4.241479, -13.3426943095, -7.31378541419, 80.5361345687, 1.55044217725, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_5_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.714624266447369, 491.130676, 251.401657, 575.860107, 320.635925, 1.559613, 1.805178, 4.241479, -13.3426943095, -7.31378541419, 80.5361345687, 1.55044217725, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

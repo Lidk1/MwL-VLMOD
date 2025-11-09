@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_100_obstacle.json",
+            "public_properties": [
+                "height : 3.0 to 3.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 3.0 to 3.4 meters.",
+            "label_3": [
+                "['bus', 0, 1, 4.6680003637799405, 977.701599, 103.65831, 1018.648926, 156.944931, 3.232094, 2.471155, 8.817523, 0.374492270196, -28.1012931647, 192.92764156, 4.66994146355, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_100_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and identified as cars, have a height ranging approximately from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5550571298291418, 664.629028, 289.446777, 750.495849, 362.438598, 1.35204, 2.090171, 4.142106, -7.305006203, -5.45221187259, 70.5865398078, 1.45193416627, 'silver-grey']",
+                "['car', 0, 1, 1.704043781483333, 394.909821, 294.696594, 497.386719, 377.81665, 1.485395, 1.845111, 4.225118, -13.2126292025, -4.84545962003, 67.0561632833, 1.50949767145, 'black']",
+                "['car', 0, 1, 1.8569342077187438, 270.445557, 303.653534, 379.314087, 382.437836, 1.404132, 1.423234, 4.14245, -16.2462146019, -4.75670692024, 67.4237498381, 1.62048468335, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_100_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are cars located on the top, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.5550571298291418, 664.629028, 289.446777, 750.495849, 362.438598, 1.35204, 2.090171, 4.142106, -7.305006203, -5.45221187259, 70.5865398078, 1.45193416627, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_165_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 1.8 to 2.2 meters, are positioned at a distance of approximately 10 to 15 meters from the reference point.",
+            "label_3": [
+                "['car', 0, 0, 3.1733613715247624, 209.862808, 389.668304, 501.833389, 497.919464, 1.318621, 1.877456, 4.537525, -10.144144051, -1.35022902697, 45.2813746773, 2.95297547635, 'white']",
+                "['car', 0, 0, 2.94516720694813, 683.946838, 389.150604, 977.86438, 494.451416, 1.247751, 2.041847, 4.575951, -2.45198860673, -1.45363033145, 46.0530701816, 2.89197475792, 'white']",
+                "['truck', 1, 0, 2.6622466459300935, 1765.289795, 307.475311, 1919.0, 457.162262, 2.222365, 2.054559, 6.967453, 18.1132365731, -2.17023660455, 50.0926085309, 3.00921350875, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_165_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 69.1 m"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and are located within approximately 69 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.1733613715247624, 209.862808, 389.668304, 501.833389, 497.919464, 1.318621, 1.877456, 4.537525, -10.144144051, -1.35022902697, 45.2813746773, 2.95297547635, 'white']",
+                "['car', 0, 0, 2.94516720694813, 683.946838, 389.150604, 977.86438, 494.451416, 1.247751, 2.041847, 4.575951, -2.45198860673, -1.45363033145, 46.0530701816, 2.89197475792, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_165_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are trucks, have a height ranging approximately between 2.0 to 2.4 meters.",
+            "label_3": [
+                "['truck', 1, 0, 2.6622466459300935, 1765.289795, 307.475311, 1919.0, 457.162262, 2.222365, 2.054559, 6.967453, 18.1132365731, -2.17023660455, 50.0926085309, 3.00921350875, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

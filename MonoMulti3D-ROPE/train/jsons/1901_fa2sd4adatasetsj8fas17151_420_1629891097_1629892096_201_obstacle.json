@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_201_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "facing_direction : facing away from me",
+                "distance : 22.8 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located approximately within 22.8 meters, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5309532572451432, 631.71228, 764.147644, 870.0224, 1017.567139, 0.701472, 1.73352, 4.293378, -2.0778973036, 2.78346921532, 22.5097607777, -1.62300333196, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_201_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 1.4 to 1.8 meters, are positioned at a distance of approximately 10 to 15 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4014189122340228, 138.358704, 759.429932, 446.722474, 1035.85083, 0.866782, 1.662083, 4.219832, -5.67229591678, 2.86821296712, 22.1843897664, -1.65174435924, 'yellow-orange']",
+                "['car', 0, 0, -1.5309532572451432, 631.71228, 764.147644, 870.0224, 1017.567139, 0.701472, 1.73352, 4.293378, -2.0778973036, 2.78346921532, 22.5097607777, -1.62300333196, 'black']",
+                "['car', 2, 0, -1.2791253640002596, 0.0, 735.792786, 96.064156, 1016.722229, 0.987384, 1.572915, 4.228303, -8.90539315323, 2.83002959996, 22.7829790322, -1.65174435924, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629891097_1629892096_201_obstacle.json",
+            "public_properties": [
+                "length : 10.1 to 10.5 m",
+                "objectName : bus",
+                "facing_direction : facing me",
+                "appearance : black",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are buses facing me, are black and located at the top left of the scene, with lengths ranging approximately from 10.1 to 10.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.693988430558402, 338.515717, 117.915863, 449.960175, 222.003769, 3.258155, 2.988738, 10.301132, -24.4680947471, -12.8380684508, 109.360799988, 1.47387612843, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_180_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "distance : 103.2 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are partially occluded, located approximately within 103.2 meters, and have a red appearance, are observed with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7525401278933435, 712.581848, 194.413635, 757.014709, 237.63298, 1.485223, 1.208899, 4.193303, -10.3737698543, -14.0797429236, 96.3318917612, 1.64526572456, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_180_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : bottom",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, are not occluded, identified as cars, and have a black appearance, with lengths ranging approximately from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5166514538558027, 738.211304, 739.846252, 967.187622, 987.927429, 0.577461, 1.715379, 4.23235, -0.900636813894, 2.52279462338, 18.7762702229, -1.5645814753, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_180_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, appear black, and are identified as cars, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7801731422655156, 686.849854, 204.998306, 743.788758, 258.341369, 1.605471, 1.337365, 4.241293, -9.8725501659, -11.6724021226, 84.7501983467, 1.66420581837, 'black']",
+                "['car', 0, 0, 1.8180836584282696, 597.450317, 205.140854, 664.46466, 263.055237, 1.741042, 1.541237, 4.182771, -12.9793931892, -11.3611243089, 83.6818829507, 1.66420581837, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

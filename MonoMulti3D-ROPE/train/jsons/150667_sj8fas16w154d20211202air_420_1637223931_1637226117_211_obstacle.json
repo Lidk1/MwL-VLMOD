@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_211_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing me, have a height of approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.883029114866359, 0.0, 640.038757, 265.561951, 987.538696, 1.12586, 1.62106, 4.663718, -7.0753293493, 2.12083503223, 17.939201255, 1.50735439854, 'white']",
+                "['car', 0, 0, 1.9855671960294738, 0.0, 528.721741, 52.73885, 751.190308, 1.073658, 2.423248, 4.458369, -11.7636363647, 0.95121876599, 23.5091070867, 1.52161055215, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_211_obstacle.json",
+            "public_properties": [
+                "length : 3.3 to 3.7 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.8034236679445836, 127.029419, 204.784027, 274.218689, 261.225342, 1.247021, 1.900393, 3.518381, -21.831149698, -9.03613657926, 63.2130464005, 3.47088997082, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_211_obstacle.json",
+            "public_properties": [
+                "length : 5.1 to 5.5 m",
+                "facing_direction : side facing me",
+                "distance : 88.7 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at a distance of approximately 88 meters, have lengths ranging from 5.1 to 5.5 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.7186184006612346, 1621.484619, 149.204926, 1813.743652, 228.577393, 2.196546, 2.229248, 5.305676, 24.8033766503, -11.1248255891, 71.1855488493, 3.05389632583, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

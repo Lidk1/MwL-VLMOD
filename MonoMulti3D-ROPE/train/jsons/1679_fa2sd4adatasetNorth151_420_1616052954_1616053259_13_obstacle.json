@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_13_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 88.6 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located approximately 88.6 meters away in the top left area, have widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8193106993197945, 227.272049, 265.223419, 348.203735, 356.249176, 1.651294, 1.798111, 4.489758, -16.4610778337, -5.32942925629, 55.4601288998, 1.53078378671, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_13_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a width of approximately 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.795370605097177, 258.163605, 136.046951, 420.248657, 272.048736, 3.58192, 2.646431, 11.838296, -20.5867304634, -10.2079784968, 75.9829003808, 1.53078378671, 'white']",
+                "['van', 2, 1, 1.9856177506645394, 0.0, 183.312042, 77.369865, 284.014587, 2.32583, 2.738804, 7.576001, -29.8614933657, -8.70060828395, 68.3470209606, 1.57370267322, 'black']",
+                "['bus', 0, 0, 1.761180242430064, 415.344208, 147.940567, 546.916992, 257.401855, 3.032924, 2.567444, 11.357764, -16.914495316, -11.3689440213, 81.5668619546, 1.5567085839, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_13_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the scene, which have a height ranging from approximately 1.5 to 1.9 meters, are positioned at a distance of around 10 to 15 meters from the observer.",
+            "label_3": [
+                "['car', 2, 1, 2.0112378482990803, 0.0, 312.397003, 77.539108, 430.42102, 1.69091, 1.215296, 4.838849, -19.9784206357, -3.12770269929, 46.4612344194, 1.60513815815, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

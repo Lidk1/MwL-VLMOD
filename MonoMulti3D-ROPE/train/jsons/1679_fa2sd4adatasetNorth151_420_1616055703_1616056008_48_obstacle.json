@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_48_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded",
+                "appearance : yellow-orange",
+                "distance : 184.3 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a yellow-orange appearance, and are located within approximately 184.3 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5663031099602658, 847.59259, 185.739334, 895.414428, 235.038071, 1.554625, 1.869123, 4.16337, -2.77232332069, -12.7601365716, 88.2000970191, -1.59772496722, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_48_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7844735979156328, 467.447449, 229.797577, 543.31012, 286.401245, 1.322145, 1.488804, 4.217534, -13.9424898502, -8.69725369389, 70.288464994, 1.58865450004, 'black']",
+                "['car', 0, 1, 4.661522127641453, 447.606262, 476.527496, 588.350403, 617.223327, 1.008507, 1.743067, 4.030954, -6.1270761305, 0.152739879569, 31.5032178816, 4.46942974737, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_48_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are located at the bottom left of the scene, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.296627213001802, 141.5504, 778.423096, 460.824753, 1046.57605, 0.647849, 1.499612, 4.294021, -5.37195344939, 2.99633704188, 18.957585497, -1.57275536374, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

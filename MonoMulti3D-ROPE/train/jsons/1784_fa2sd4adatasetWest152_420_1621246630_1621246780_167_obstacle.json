@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_167_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 43.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 43 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.5352279454184745, 699.926086, 850.353699, 930.712219, 1079.0, 0.333816, 1.63934, 4.648434, -1.31610621413, 3.04279823081, 21.9830524248, -1.59502569854, 'white']",
+                "['car', 2, 1, 4.626350397475224, 1046.11377, 840.066101, 1306.973877, 1079.0, 0.617134, 1.699605, 4.457632, 1.37844016808, 3.23157019807, 22.2731257553, 4.68815960864, 'white']",
+                "['car', 0, 1, 2.5448365775263477, 1162.094727, 470.373962, 1451.994141, 606.963562, 1.337725, 1.837414, 3.819603, 4.60069715929, 0.0937503054525, 40.4545831283, 2.65807505713, 'yellow-orange']",
+                "['car', 0, 1, 2.614167485264184, 668.847412, 480.002228, 995.38446, 644.215149, 1.483868, 1.834332, 4.071205, -2.15999900652, 0.492604585255, 37.8294585243, 2.55713108256, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_167_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "distance : 91.2 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, located at the top, and within approximately 91.2 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6923008827938635, 659.626526, 259.874359, 740.469605, 329.658325, 1.435505, 1.652864, 4.449197, -7.98092912778, -6.66824231677, 75.7393792332, 1.58731473866, 'white']",
+                "['car', 0, 1, 1.6933278733323975, 622.679077, 241.255035, 687.386474, 292.887786, 1.235079, 1.513946, 4.406727, -10.8136240839, -8.87133917739, 88.7279772261, 1.57205206592, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_167_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "objectName : van",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as white vans, have a width ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.6448397279450386, 561.256775, 265.319702, 633.9823, 348.061523, 1.663076, 1.528723, 4.444405, -10.368694016, -5.97565373847, 72.8083209797, 1.50338007924, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

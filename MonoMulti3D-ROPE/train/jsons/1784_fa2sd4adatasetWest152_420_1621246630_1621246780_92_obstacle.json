@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_92_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing away from me, and have a white appearance, are approximately 1.2 to 1.6 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 4.705903201836022, 943.151611, 203.335144, 990.241638, 247.455887, 1.385484, 1.823583, 4.227632, -1.0301165764, -12.5590980664, 109.30697891, 4.69647941122, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_92_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "appearance : white",
+                "facing_direction : facing me",
+                "distance : 136.3 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, facing me, and located within approximately 136 meters, have a width ranging from 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.642812467699224, 685.635864, 175.799301, 798.952026, 301.077545, 2.968979, 2.672666, 12.03676, -7.83169641325, -8.90121614434, 88.0536146007, 1.55410353275, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_92_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "appearance : white",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are white cars located at the top, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.705903201836022, 943.151611, 203.335144, 990.241638, 247.455887, 1.385484, 1.823583, 4.227632, -1.0301165764, -12.5590980664, 109.30697891, 4.69647941122, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

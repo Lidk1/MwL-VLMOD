@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_398_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, are white cars that are not occluded and have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.880176907074079, 388.702911, 278.665131, 520.70581, 331.35315, 1.390864, 1.990714, 4.209541, -18.896760366, -6.9291307419, 78.7543030533, 3.64468322172, 'white']",
+                "['car', 0, 0, 3.931364915265443, 836.319763, 252.526154, 963.212219, 312.214417, 1.515359, 1.97262, 3.596125, -2.5952770102, -6.72938103283, 70.2715633912, 3.8944495845, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_398_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.4 to 0.8 meters, are visible in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.4688364640909546, 1298.938721, 660.095337, 1549.541748, 912.550415, 0.695282, 1.667615, 4.420673, 4.01619581697, 2.32788176782, 19.2865899922, -1.26353269829, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_398_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me",
+                "place : bottom right",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located at the bottom right of the scene, are white cars that have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.6559021701208145, 1706.798218, 836.443665, 1919.0, 1079.0, 1.312658, 1.915878, 4.42541, 5.95112611452, 3.94230635826, 14.7935834416, 5.03837038653, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.969252,0.000000,982.541072,0,0.000000,2334.065991,530.992877,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.09104858,-0.9770212,-0.1927169,6.88000822067"
+        }
+    ]
+]

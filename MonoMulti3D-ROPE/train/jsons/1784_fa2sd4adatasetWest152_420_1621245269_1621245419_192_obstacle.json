@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_192_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles which are facing me and have a white appearance, whose heights range from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.647377825073079, 673.772095, 261.876526, 754.927674, 328.31427, 1.372386, 1.887401, 4.267513, -7.65586957836, -6.75270360094, 76.3902895582, 1.54749090506, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_192_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are identified as cars, have lengths ranging approximately from 4.6 to 5.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6493095272580838, 661.451721, 300.514069, 755.430908, 376.604401, 1.309811, 1.919536, 4.628239, -6.94734202955, -4.95710699098, 67.9959602677, 1.5474899899, 'black']",
+                "['car', 2, 1, -1.5304626408372406, 655.019836, 917.645081, 947.858642, 1079.0, 0.789382, 1.917208, 4.760816, -1.30783396916, 3.89818526412, 20.5987276391, -1.59386854096, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_192_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "appearance : black",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top of the scene, are cars that have a length ranging from approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6493095272580838, 661.451721, 300.514069, 755.430908, 376.604401, 1.309811, 1.919536, 4.628239, -6.94734202955, -4.95710699098, 67.9959602677, 1.5474899899, 'black']",
+                "['car', 0, 0, 4.621206661132185, 1134.766113, 144.37619, 1177.184082, 176.048828, 1.646716, 2.189464, 4.542912, 10.0343860399, -23.5437018873, 169.64143511, 4.68028838139, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

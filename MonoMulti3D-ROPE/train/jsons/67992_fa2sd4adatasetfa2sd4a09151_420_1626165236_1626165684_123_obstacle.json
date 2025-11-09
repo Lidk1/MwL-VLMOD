@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_123_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.4 to 1.8 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.4041636584843127, 530.961426, 562.025024, 755.738831, 765.643249, 1.024708, 1.734785, 4.246561, -3.47967108767, 1.35171552438, 24.0146900639, -1.54805979277, 'white']",
+                "['car', 0, 0, 1.7144955584784836, 679.169128, 216.265411, 736.502075, 264.529876, 1.369105, 1.5621, 4.216373, -9.92533437076, -11.1856270566, 82.758462636, 1.59513430583, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_123_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 63.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located within approximately 63 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4041636584843127, 530.961426, 562.025024, 755.738831, 765.643249, 1.024708, 1.734785, 4.246561, -3.47967108767, 1.35171552438, 24.0146900639, -1.54805979277, 'white']",
+                "['car', 1, 0, -0.4654873476343824, 1856.234741, 352.035034, 1919.0, 428.626617, 1.211393, 1.809832, 4.823252, 21.1042055944, -2.94831222807, 45.0050282225, -0.0270032656359, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_123_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, are cars with a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7006152385243432, 701.934875, 197.285614, 753.51184, 243.760422, 1.5355, 1.634473, 4.250285, -10.2921042998, -13.3375518482, 92.8299752672, 1.59019571613, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

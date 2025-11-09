@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_145_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.276666047588178, 1445.907471, 147.543625, 1565.977784, 195.519013, 1.543775, 1.830342, 4.32166, 21.9222513238, -14.7766819741, 86.7819464347, 3.52410252657, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_145_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 72.9 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 72.9 meters and have a white appearance, are those with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6027370668559395, 500.083893, 185.675034, 569.470032, 241.929001, 1.253722, 1.950216, 4.235484, -13.170592681, -10.4333207547, 68.6195624535, 1.4131068418, 'white']",
+                "['car', 0, 0, 2.798525993828126, 1665.565063, 164.773376, 1831.842041, 239.966018, 1.999903, 1.937922, 4.303545, 24.5991314506, -10.2459833916, 67.8102472357, 3.14652649435, 'white']",
+                "['car', 0, 0, 4.694491445707607, 861.132629, 396.718262, 999.999755, 541.001465, 1.129473, 1.865561, 4.291294, -0.38410853996, -1.11866108373, 31.5965557879, 4.68233538596, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_145_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : yellow-orange",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance, facing me, not occluded, and identified as cars, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5160474349497364, 704.216248, 148.358826, 755.581971, 196.317902, 1.4132, 1.722427, 4.228409, -8.74398260764, -14.4358003305, 84.6417775615, 1.4131068418, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_245_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 130.0 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately 130 meters away and have a black appearance, are characterized by a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.5174304946416348, 561.134277, 921.46283, 842.386352, 1079.0, 0.930582, 1.780329, 4.242161, -2.01064663063, 3.94845020597, 20.2375358506, -1.61645786288, 'black']",
+                "['car', 0, 1, 1.6144990756419657, 721.500916, 206.394485, 777.394654, 268.319152, 1.799178, 1.767076, 4.207047, -8.61549669708, -10.6102108393, 98.2274880838, 1.52701332865, 'black']",
+                "['car', 0, 0, -1.5616067323003315, 750.776428, 637.002441, 925.609375, 822.875793, 0.954476, 1.763098, 4.195986, -1.6572056295, 1.99696935973, 30.1824829595, -1.61645786288, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_245_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : yellow-orange",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars facing away from me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.62678218695041, 1011.565735, 658.047546, 1209.022583, 866.19757, 1.012361, 1.661787, 4.224983, 1.13717087056, 2.24053026946, 28.4530892891, 4.6667274443, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_245_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white cars, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.492197115054129, 1361.974487, 715.404907, 1619.859619, 950.781982, 0.980585, 1.465615, 4.248056, 4.59348539518, 2.69705153778, 26.051345673, 4.6667274443, 'white']",
+                "['car', 0, 0, 4.5714648373666344, 1183.508423, 474.992188, 1337.536133, 601.778809, 1.077806, 1.682616, 4.207904, 3.91231861243, -0.05186817799, 40.9444676634, 4.6667274443, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

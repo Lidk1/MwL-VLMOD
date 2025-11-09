@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_85_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are black in appearance, not occluded, and located in the center of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.706056875431145, 528.437439, 449.049042, 840.28479, 607.501343, 1.443262, 1.869558, 4.017212, -4.07130854541, 0.234854881173, 31.3593842693, 2.5769515684, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_85_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, side facing me, and white in appearance, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7834017331770347, 942.880127, 404.014862, 1218.599609, 535.384705, 1.555343, 1.891275, 4.149201, 1.83406802853, -0.665706062655, 36.1028955094, 2.83415923285, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_85_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing away from me",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located in the center, have a height of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5130439176901809, 867.448303, 579.280212, 1061.26355, 849.046753, 1.268622, 1.719332, 5.075522, 0.058424465628, 2.01062940124, 22.8616376184, -1.51048835542, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

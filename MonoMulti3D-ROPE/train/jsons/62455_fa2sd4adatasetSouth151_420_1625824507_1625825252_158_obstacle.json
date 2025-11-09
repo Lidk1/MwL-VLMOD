@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_158_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are cars located on the left side of the scene, have heights ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.047992513414659, 337.938568, 423.54599, 574.89331, 581.506653, 1.367591, 1.389516, 4.326887, -7.11062204965, -0.103081517326, 38.3167452782, 1.86450503326, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_158_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "distance : 62.2 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 62 meters, have heights ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.8712995826889323, 1743.579346, 329.619995, 1919.0, 412.922241, 1.315045, 1.721295, 4.452396, 18.0954420048, -2.91705397613, 55.9946166029, 3.1838699506, 'black']",
+                "['car', 0, 0, 2.3162859096731285, 707.378235, 355.338623, 925.786011, 460.469635, 1.277946, 1.870636, 3.695976, -2.7853232993, -1.90753832498, 49.1026862641, 2.25962217387, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_158_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : side facing me",
+                "distance : 62.2 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and located within approximately 60 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.8712995826889323, 1743.579346, 329.619995, 1919.0, 412.922241, 1.315045, 1.721295, 4.452396, 18.0954420048, -2.91705397613, 55.9946166029, 3.1838699506, 'black']",
+                "['car', 0, 1, 2.8292639482871476, 1131.83374, 332.540436, 1371.223144, 414.648987, 1.286638, 1.762122, 4.324818, 5.43516731039, -2.7909240295, 54.3866750051, 2.92886888008, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

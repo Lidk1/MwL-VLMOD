@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_107_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles facing away from me, which have a height of approximately 1.0 to 1.4 meters, are present in the scene.",
+            "label_3": [
+                "['car', 2, 0, 4.5191632810177556, 1292.998047, 838.588928, 1700.31189, 1079.0, 1.20284, 1.959262, 4.356958, 3.49802451571, 3.52060558194, 19.4741308881, 4.6968921561, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_107_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing away from me, are cars that are not occluded and located at the top, with lengths approximately between 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5582346725030423, 1000.549866, 199.09256, 1056.459473, 246.737869, 1.427138, 2.0422, 4.233298, 1.96393614073, -11.6164470281, 103.315918439, -1.53922792437, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_107_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "appearance : yellow-orange",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and side facing me, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.7793301234603236, 1616.375244, 310.957367, 1896.429565, 433.170075, 1.943597, 2.120714, 4.66453, 14.9920142488, -2.68693528666, 53.2121807134, 3.05395184968, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

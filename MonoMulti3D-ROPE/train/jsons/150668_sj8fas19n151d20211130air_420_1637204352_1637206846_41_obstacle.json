@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_41_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : left",
+                "appearance : white",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located on the left side of the scene, appear white in color, are identified as cars, and are not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.32676326504568753, 0.0, 373.884583, 220.706131, 487.817902, 1.61025, 1.87894, 4.279017, -14.8440048822, -0.91821966022, 48.0664447731, 0.0272321162102, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_41_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.0 to 4.4 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 3.4636328858683054, 1418.473389, 308.654907, 1638.025635, 408.36322, 1.543916, 1.9036, 4.02128, 12.3232635528, -2.71573486484, 57.6081006881, 3.67437219626, 'black']",
+                "['car', 1, 0, 0.32676326504568753, 0.0, 373.884583, 220.706131, 487.817902, 1.61025, 1.87894, 4.279017, -14.8440048822, -0.91821966022, 48.0664447731, 0.0272321162102, 'white']",
+                "['car', 0, 0, 3.259511356650069, 689.576416, 348.303253, 933.441162, 457.825897, 1.609783, 2.076116, 4.247484, -2.24149334304, -1.50228717041, 50.9108832767, 3.21551198867, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_41_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are not occluded, identified as cars, facing sideways towards me, and located on the left, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.32676326504568753, 0.0, 373.884583, 220.706131, 487.817902, 1.61025, 1.87894, 4.279017, -14.8440048822, -0.91821966022, 48.0664447731, 0.0272321162102, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

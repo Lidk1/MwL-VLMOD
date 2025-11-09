@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_33_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, are cars with a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.5165007778572368, 662.127258, 897.047241, 950.951233, 1079.0, 1.01701, 1.870105, 4.29524, -1.26083508464, 3.87591662251, 20.5293630225, -1.57783991407, 'white']",
+                "['car', 0, 1, 4.62611732109171, 999.5224, 763.907104, 1235.411621, 991.187377, 0.735578, 1.749782, 4.303943, 1.03928593198, 2.86679213608, 24.9834311042, 4.66769235786, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_33_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, which have a width of approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.710915186159423, 538.676636, 280.601746, 624.509827, 349.914917, 1.336318, 1.625138, 4.213422, -10.7512004805, -5.8927716251, 72.528710598, 1.56375309907, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_33_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are cars located in the center of the scene, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.617444006627545, 1162.265259, 475.373718, 1318.29895, 602.161377, 1.052732, 1.876473, 4.399113, 3.6059526136, -0.05996261644, 40.9169940821, 4.70534539311, 'silver-grey']",
+                "['car', 0, 0, 4.696861014477097, 965.274231, 404.547516, 1070.11145, 500.513367, 1.044132, 1.789194, 4.232271, 0.41856782665, -1.62621336927, 49.3327562858, 4.70534539311, 'white']",
+                "['car', 0, 0, -1.5294859959595082, 792.115112, 466.857605, 918.419372, 590.467468, 1.079653, 1.710633, 4.234601, -2.01324690906, -0.197386419258, 41.6031975154, -1.57783991407, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

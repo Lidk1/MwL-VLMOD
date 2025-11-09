@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_216_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "distance : 70.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and located approximately within 70 meters, are cars with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7962519231442815, 79.846725, 241.623611, 189.442733, 316.529937, 1.277477, 1.564867, 4.31264, -19.9528211078, -5.75904870292, 67.1460886869, 1.50740691603, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_216_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, are facing me and located in the top left of the scene, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6541552491775307, 385.099304, 138.868317, 438.063782, 185.351883, 1.579704, 1.80044, 4.249645, -23.2101788226, -15.002231504, 117.269225946, 1.45875840576, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas14151_420_1629885634_1629885932_216_obstacle.json",
+            "public_properties": [
+                "length : 11.3 to 11.7 m",
+                "occlusion : partially occluded",
+                "place : top left",
+                "objectName : bus",
+                "distance : 70.3 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top left of the scene, are buses that are approximately within 70 meters. These buses have lengths ranging from about 11.3 to 11.7 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.7520408414019362, 157.775864, 166.946426, 358.206635, 330.348144, 2.63684, 2.471102, 11.499032, -16.5162128127, -5.79199281463, 66.1617788699, 1.50740691603, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

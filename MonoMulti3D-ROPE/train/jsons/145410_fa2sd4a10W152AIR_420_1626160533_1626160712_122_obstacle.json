@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_122_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "distance : 66.9 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are cars facing sideways towards me and located within approximately 66.9 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.729944459016372, 1734.629639, 329.556641, 1919.0, 436.796387, 1.677459, 1.710323, 4.528971, 16.9665135949, -2.56316105705, 52.4482166602, 3.04281069931, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_122_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5443352216690711, 837.552734, 141.915161, 866.367614, 170.207641, 1.506118, 1.687653, 4.289039, -7.84520434294, -23.8677671493, 173.292877345, -1.58957569244, 'black']",
+                "['car', 0, 0, -1.5425570978464094, 809.709106, 238.081467, 882.426513, 309.536225, 1.616332, 1.966982, 4.237798, -3.7490724479, -7.32799686327, 79.6771856189, -1.58957569244, 'white']",
+                "['car', 0, 0, 4.706292114778529, 919.254272, 180.220871, 964.878601, 219.96817, 1.404479, 1.951484, 4.233245, -1.52325533404, -14.5615131954, 120.100426487, 4.69360961474, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_122_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "distance : 121.0 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me at a distance of approximately 120 meters, have a width ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3363233783269137, 169.570602, 650.483826, 459.603073, 935.372193, 1.30661, 1.450178, 4.427351, -5.7506993548, 2.38380509151, 24.4975810227, -1.56689423902, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_43_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars with a black appearance and are not occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.22169528463801633, 160.722855, 338.403564, 460.736771, 465.339569, 1.721539, 1.884757, 4.6255, -12.0307076883, -1.68225972716, 47.4711040598, -0.0265110932712, 'black']",
+                "['car', 0, 0, 1.7977571892631024, 302.437744, 203.201004, 394.186188, 274.564911, 1.681017, 1.753596, 4.328331, -20.2782020882, -8.29715787047, 84.1660227742, 1.56133212154, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_43_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.895458957623705, 1438.793823, 337.54483, 1664.994995, 433.876007, 1.548308, 1.922834, 4.087528, 10.7868397981, -2.54410299469, 56.359223303, 3.08456637651, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_43_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and identified as cars, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5652649576802615, 675.537231, 753.112732, 898.84613, 986.041443, 0.65487, 1.677358, 4.174859, -1.9062783502, 2.66267070415, 23.0441454816, -1.64779992729, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

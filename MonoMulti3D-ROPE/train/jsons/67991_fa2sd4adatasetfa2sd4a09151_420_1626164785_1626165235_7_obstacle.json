@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_7_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side-facing me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7114033163873, 1678.885986, 283.735565, 1881.515503, 350.499115, 1.427674, 1.832657, 4.495179, 21.0940114925, -5.56597878438, 56.9105369722, 3.06635671344, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_7_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7114033163873, 1678.885986, 283.735565, 1881.515503, 350.499115, 1.427674, 1.832657, 4.495179, 21.0940114925, -5.56597878438, 56.9105369722, 3.06635671344, 'white']",
+                "['car', 0, 0, 1.4893979560702728, 695.053406, 208.569, 745.957825, 256.573395, 1.428871, 1.624658, 4.136185, -9.74235634305, -11.7546870053, 84.9414539771, 1.37520200197, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_7_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "distance : 20.4 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately 20 meters away, facing away from me, and have a white appearance, are about 4.5 to 4.9 meters in length.",
+            "label_3": [
+                "['van', 0, 0, 4.650145335367163, 1091.629395, 657.451416, 1319.884156, 940.942749, 0.996692, 1.746396, 4.695789, 2.04209426678, 2.30771142727, 20.1535603128, 4.75112740384, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

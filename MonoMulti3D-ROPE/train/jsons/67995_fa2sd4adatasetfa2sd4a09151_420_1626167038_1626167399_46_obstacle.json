@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_46_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.22081674152054, 646.339294, 345.034943, 840.923095, 444.381287, 1.219229, 1.412802, 4.531019, -4.43393150333, -2.77452962167, 43.4500672199, 2.11912216856, 'white']",
+                "['van', 2, 0, -1.273890097372294, 0.0, 941.778259, 544.965393, 1079.0, 1.116016, 2.039549, 4.567475, -3.97675982869, 3.9642895379, 12.9266598314, -1.57234139982, 'black']",
+                "['car', 0, 0, 2.554454985684163, 1019.056335, 295.053864, 1201.318725, 371.194458, 1.36062, 1.712477, 4.19395, 3.44557785835, -4.87594227883, 53.5305579266, 2.61873287443, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_46_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 86.4 m",
+                "occlusion : no occluded",
+                "place : bottom",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene, are approximately within 86.4 meters, not occluded, and have a black appearance, with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.5012307050034945, 612.770203, 1010.87384, 956.024903, 1079.0, 0.989497, 1.608036, 4.348388, -0.901801288566, 4.19414879689, 12.660271746, -1.57234139982, 'black']",
+                "['car', 0, 0, -1.5181969002592441, 742.002136, 737.651489, 966.912048, 985.727905, 0.572144, 1.686994, 4.265854, -0.887495390341, 2.50371999543, 18.792623468, -1.56538756997, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_46_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 19.3 m",
+                "place : bottom",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 19.3 meters away at the bottom of the scene, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5181969002592441, 742.002136, 737.651489, 966.912048, 985.727905, 0.572144, 1.686994, 4.265854, -0.887495390341, 2.50371999543, 18.792623468, -1.56538756997, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

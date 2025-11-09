@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_122_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 2.7 to 3.1 meters, are present in the scene.",
+            "label_3": [
+                "['bus', 0, 0, 0.9882359164622699, 656.63385, 263.2034, 1159.160278, 505.612122, 2.946254, 2.779986, 12.829034, -1.97129387684, -2.21978070981, 52.0297124363, 0.950366181282, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_122_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "distance : 99.7 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 100 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 1, 1.9129617908578516, 0.0, 394.725983, 163.853958, 530.832154, 1.621609, 1.589309, 4.220181, -15.6505950341, -1.09653739634, 47.2361877079, 1.59301858151, 'silver-grey']",
+                "['car', 0, 1, 1.7352441615885976, 522.2005, 240.122803, 598.11206, 300.489991, 1.493037, 1.679526, 4.246805, -13.7312559485, -8.56201879504, 87.9415031883, 1.58035402687, 'silver-grey']",
+                "['car', 0, 1, 1.7645172825047453, 422.054932, 283.246704, 516.363221, 360.880005, 1.499596, 1.559951, 4.21494, -13.4330340624, -5.52228281704, 71.1456762348, 1.57790386701, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_122_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7052325726564743, 540.353455, 180.530685, 602.671021, 239.669632, 2.019879, 1.867195, 4.621085, -17.1931725769, -13.2926178201, 113.026737318, 1.55427385499, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

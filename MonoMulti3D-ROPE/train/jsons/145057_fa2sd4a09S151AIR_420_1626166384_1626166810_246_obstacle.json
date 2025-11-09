@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_246_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "appearance : white",
+                "facing_direction : side facing me",
+                "place : top",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, side facing me, located at the top, and not occluded, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.8231381058758598, 759.026672, 290.258453, 915.945495, 378.010559, 1.518654, 2.114627, 3.20405, -3.1678019282, -4.61909970777, 51.9774222393, 0.762267666988, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_246_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 70.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 70 meters away, are not occluded and are facing away from me, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.675425083935935, 897.327026, 233.704391, 961.436645, 305.216522, 1.666518, 1.837374, 4.85665, -1.31983536544, -8.19094644001, 68.8101491519, 4.65624661158, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_246_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "objectName : car",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing me, are cars that are not occluded and located at the top, with a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6489830869288844, 663.685669, 155.819183, 702.47052, 197.706085, 1.976162, 1.823105, 4.237173, -16.2487473856, -20.1084770387, 123.58618699, 1.51825585462, 'black']",
+                "['car', 0, 0, 1.6039460945158406, 665.093323, 242.992935, 722.599854, 298.36438, 1.272332, 1.664598, 4.261103, -8.8152675965, -8.47440287605, 69.8236133904, 1.47836000746, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

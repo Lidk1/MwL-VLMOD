@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_202_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 2.2 to 2.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6791400572028974, 624.498108, 120.729042, 659.848877, 148.199463, 1.929725, 2.397819, 4.229136, -24.6129999879, -32.5813554014, 180.442616022, 1.54357323139, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_202_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.18248535675401611, 680.591492, 240.84938, 838.581421, 300.219421, 1.477305, 1.826355, 4.49325, -5.46310121596, -7.74273939189, 66.4364613725, 0.100439485188, 'white']",
+                "['car', 0, 0, 4.674682110461137, 938.618164, 154.345001, 974.28186, 184.339126, 1.280198, 1.773611, 4.235629, 0.84349801331, -19.6002623244, 118.365701586, 4.6818081928, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_202_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me and are not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.18248535675401611, 680.591492, 240.84938, 838.581421, 300.219421, 1.477305, 1.826355, 4.49325, -5.46310121596, -7.74273939189, 66.4364613725, 0.100439485188, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

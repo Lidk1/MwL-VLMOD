@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_287_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : white",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, facing me, and not occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8000184694099695, 9.838979, 275.44458, 129.833066, 360.501984, 1.240288, 1.465117, 4.297045, -19.132377553, -4.29082476145, 59.7309569006, 1.49003503263, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_287_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles which are side facing me, which have a height of approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9164977309689895, 800.670898, 408.786011, 1144.934692, 532.429627, 1.277563, 1.872363, 4.772019, 0.148899657241, -0.624325774852, 41.0513439952, 2.92012487176, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_287_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, and have a yellow-orange appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 1.858036667120195, 87.528275, 172.102249, 158.069291, 232.578903, 1.605415, 1.052914, 4.26948, -28.3328797657, -10.5644825535, 93.8656494156, 1.56488804529, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

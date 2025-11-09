@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_281_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "distance : 66.9 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 66.9 meters, and have a black appearance, range in length from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.3041150077036506, 66.469887, 331.240692, 348.798256, 461.935821, 1.730297, 1.988019, 4.389802, -13.7397982189, -2.13744403767, 49.3682659189, -0.575558070852, 'black']",
+                "['car', 0, 0, -1.5101653365954335, 543.355347, 732.107483, 784.234619, 969.950867, 0.704574, 1.688506, 4.221431, -2.47983225523, 2.42105413498, 22.6906417616, -1.61902207896, 'black']",
+                "['car', 0, 0, 4.675758870589849, 960.214417, 772.820862, 1223.013306, 1034.927612, 0.696521, 1.822774, 4.286345, 0.79958922685, 2.65996915462, 21.3023007521, 4.71327660348, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_281_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "place : right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles on the right side of the scene, which are not occluded, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.2747551778847994, 1638.817749, 434.801788, 1887.635742, 632.704345, 1.512375, 1.385831, 5.996639, 10.3933022507, 0.182975798365, 36.1462432756, -0.994773227321, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_281_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : red",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are red trucks, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['truck', 2, 0, 1.8782810473928093, 0.0, 208.579498, 151.468338, 368.627838, 3.097507, 1.790053, 6.12832, -21.5857306063, -4.91133015765, 65.9940968463, 1.56216379031, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

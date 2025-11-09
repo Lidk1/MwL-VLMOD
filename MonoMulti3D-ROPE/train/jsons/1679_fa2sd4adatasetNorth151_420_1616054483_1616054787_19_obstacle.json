@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_19_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 128.5 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and located within approximately 128.5 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.438882265638804, 1313.274048, 227.734283, 1384.848145, 281.655731, 1.30515, 1.201988, 4.425579, 13.7739207409, -9.30191049151, 73.9576065614, 4.62301346387, 'white']",
+                "['car', 2, 1, 4.1760472939082875, 1726.291748, 623.74823, 1919.0, 837.84137, 1.024983, 2.076756, 4.280604, 10.9480266971, 2.14127510884, 24.8975042828, 4.59032279473, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_19_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.560910957546941, 1048.39624, 198.113281, 1106.379028, 253.319748, 1.59627, 1.535554, 4.325318, 5.11704741694, -11.29629938, 82.2908395374, 4.62301346387, 'black']",
+                "['car', 0, 0, 4.486996247044519, 1185.230835, 241.666428, 1277.671265, 331.665131, 1.881205, 1.545527, 4.610052, 8.10649569698, -6.50521445739, 61.4223457258, 4.61821744209, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_19_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.560910957546941, 1048.39624, 198.113281, 1106.379028, 253.319748, 1.59627, 1.535554, 4.325318, 5.11704741694, -11.29629938, 82.2908395374, 4.62301346387, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

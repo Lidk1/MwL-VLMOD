@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_143_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5469125141619402, 833.352356, 184.973633, 880.629578, 242.02211, 1.798965, 1.688169, 4.347688, -4.55939868001, -12.0117126716, 105.333545395, -1.59017085443, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_143_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.692104564938213, 812.628967, 148.800217, 843.893249, 176.402756, 1.333839, 1.717822, 4.172289, -8.64122408363, -21.7032065704, 159.959541304, 4.63813571256, 'black']",
+                "['car', 0, 0, -1.5509960158699048, 757.642822, 172.835449, 796.733703, 211.55101, 1.418123, 1.647793, 4.191626, -8.9372626716, -15.3188889043, 123.498184794, -1.62323764319, 'yellow-orange']",
+                "['car', 0, 0, -1.5536907504670652, 907.898071, 150.458267, 941.348449, 177.377929, 1.309206, 1.880443, 4.121134, -3.03312354681, -21.7745332529, 160.902180404, -1.572539248, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_143_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top",
+                "distance : 124.8 m",
+                "appearance : yellow-orange",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top and are approximately within 124.8 meters, have a yellow-orange appearance and are identified as cars, with widths ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5509960158699048, 757.642822, 172.835449, 796.733703, 211.55101, 1.418123, 1.647793, 4.191626, -8.9372626716, -15.3188889043, 123.498184794, -1.62323764319, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

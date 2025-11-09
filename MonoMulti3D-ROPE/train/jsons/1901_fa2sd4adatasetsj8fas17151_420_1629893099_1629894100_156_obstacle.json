@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_156_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top left of the scene, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7711874764134943, 288.588501, 196.666092, 362.890564, 247.808884, 1.310993, 1.620363, 4.197082, -23.4096073237, -10.0600472962, 93.9142717967, 1.52690003223, 'black']",
+                "['car', 0, 0, 1.8160302836196485, 141.942657, 227.268341, 240.906509, 287.547821, 1.23475, 1.671735, 4.285272, -23.3682830843, -7.4176399437, 78.5578730506, 1.52690003223, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_156_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8027871767266785, 209.132797, 165.994385, 273.056701, 206.201432, 1.274871, 1.562134, 4.250397, -31.7548957784, -13.6875867643, 113.447288275, 1.52986303349, 'black']",
+                "['car', 0, 1, 1.8088458139543042, 255.776077, 173.624878, 327.343567, 218.492279, 1.352861, 1.727089, 4.214748, -28.2082864938, -12.5747944779, 107.806312279, 1.55292621438, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_156_obstacle.json",
+            "public_properties": [
+                "length : 10.7 to 11.1 m",
+                "distance : 112.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 112 meters, have lengths ranging from about 10.7 to 11.1 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.3910831876157825, 1419.777588, 571.909973, 1919.0, 1079.0, 2.929436, 2.639354, 10.882334, 5.27760635881, 3.97555958158, 19.7852840408, 4.65175780322, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

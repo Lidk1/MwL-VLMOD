@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_4_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : white",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located in the center of the scene, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.10711727426898983, 1079.57666, 345.722626, 1309.296875, 433.78183, 1.41508, 1.769117, 4.472528, 4.53556600686, -2.83278944068, 44.6569825485, -0.0058998108468, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_4_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "distance : 38.3 m"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, are side-facing me and located within approximately 38.3 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 1, 0, -0.9980875938800293, 1721.080444, 406.81897, 1919.0, 555.051514, 1.639995, 1.863722, 3.763177, 14.2273173376, -0.651795947512, 35.5517214661, -0.617420491126, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_4_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles at the bottom of the scene, which have a height ranging from approximately 1.2 to 1.6 meters, are positioned in the lower area.",
+            "label_3": [
+                "['truck', 2, 0, -1.4856690974455888, 518.549866, 786.213013, 995.937866, 1079.0, 1.530787, 2.300488, 6.407418, -1.00422647816, 3.74469905538, 13.9691916372, -1.55743430105, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

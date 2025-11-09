@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_189_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, are cars that have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.621808207812022, 1175.415039, 188.599335, 1230.972534, 230.604889, 1.497497, 2.045425, 4.122021, 9.19633849691, -14.5431718966, 120.736970957, 4.69782979026, 'black']",
+                "['car', 0, 0, 1.4976865511415027, 662.138855, 300.130096, 754.893188, 375.137695, 1.306947, 1.942323, 4.125596, -6.98568665353, -4.95417169202, 67.7060380382, 1.39487363467, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_189_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.708937510732712, 956.180969, 403.823029, 1070.394653, 504.86792, 1.135168, 1.938177, 4.127356, 0.364133199206, -1.53830560622, 49.036238104, 4.71636317225, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_189_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars located at the top, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6743490297377501, 673.552673, 262.379913, 756.796508, 333.663635, 1.510402, 1.84596, 4.118551, -7.62347094966, -6.59872090735, 76.3044557025, 1.57477087822, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_197_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top",
+                "occlusion : no occluded",
+                "distance : 99.7 m"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are within approximately 100 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.68339681722077, 937.832947, 228.962082, 997.929077, 285.746979, 1.354209, 1.84097, 4.214991, 0.865085503306, -8.87219551642, 71.5519445746, 4.69548654253, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_197_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8651524561170536, 192.001373, 178.798141, 256.883606, 224.877746, 1.557492, 1.400517, 4.218129, -30.6997723521, -13.9714427723, 93.8731044402, 1.54908124824, 'yellow-orange']",
+                "['car', 0, 1, 1.1848660434056335, 360.848511, 318.13269, 513.847534, 432.180969, 1.55955, 1.378931, 4.488599, -10.2392339369, -2.94284548086, 44.4100685779, 0.958264818624, 'white']",
+                "['car', 2, 1, 1.915798479421025, 0.0, 226.17424, 82.82869, 280.459747, 1.295827, 1.499003, 4.196368, -29.7749217926, -9.09164684965, 72.0500974407, 1.52391953327, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054788_1616055093_197_obstacle.json",
+            "public_properties": [
+                "length : 9.8 to 10.2 m",
+                "appearance : white",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located at the top, have a length of approximately 9.8 to 10.2 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.665121993364265, 950.927429, 92.97776, 991.50177, 137.84291, 3.00783, 2.776255, 10.024875, 2.40495365231, -32.4694826372, 174.927719973, 4.67886939798, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

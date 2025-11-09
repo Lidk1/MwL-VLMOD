@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_116_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : right",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars located on the right side and facing away from me without any occlusion, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5475195194555253, 1505.910034, 578.438232, 1683.258789, 750.997924, 0.893921, 1.820766, 4.266877, 6.66911501571, 1.51967346379, 31.9446143922, -1.34170452833, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_116_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, are approximately 1.8 to 2.2 meters in width.",
+            "label_3": [
+                "['car', 0, 1, 2.8644497211762094, 62.589993, 341.461823, 312.245907, 443.313782, 1.321753, 1.848602, 3.877434, -14.8496192724, -2.17114404387, 49.681517636, 2.57400584954, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_116_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and have a black appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 0, -1.5555905601909392, 617.687805, 806.722778, 852.268677, 1059.429565, 0.597577, 1.668315, 4.285805, -2.20878151181, 2.98602620869, 22.0085336486, -1.65561586389, 'black']",
+                "['car', 0, 0, 4.576774701887439, 1040.494873, 745.887268, 1282.201782, 972.184204, 0.675162, 1.488223, 4.17111, 1.13423234526, 2.66508109011, 23.7740898942, 4.62444731404, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_88_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "distance : 64.3 m",
+                "objectName : car",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene and are not occluded, are approximately within 64.3 meters. These vehicles have a height ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8811413486501394, 144.208298, 255.299866, 251.258286, 331.880249, 1.525412, 1.45617, 4.370805, -20.5013648944, -6.39584794024, 60.5941932644, 1.55489268501, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_88_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "objectName : car",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing me and not occluded, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7126197089985988, 530.616394, 176.588135, 575.187256, 215.863861, 1.326806, 1.292972, 4.293473, -16.9988742437, -14.6531724403, 96.0158832029, 1.5373931044, 'white']",
+                "['car', 0, 0, 1.789112708938543, 500.57959, 140.251007, 544.053162, 173.626129, 1.565566, 1.477557, 4.447604, -23.9937667811, -21.3524954801, 125.546054557, 1.60027458164, 'black']",
+                "['car', 0, 0, 1.8811413486501394, 144.208298, 255.299866, 251.258286, 331.880249, 1.525412, 1.45617, 4.370805, -20.5013648944, -6.39584794024, 60.5941932644, 1.55489268501, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_88_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance and facing me, have a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8444167290845142, 240.605667, 231.421921, 326.62207, 300.40445, 1.587032, 1.351631, 4.291134, -20.2137370131, -7.97403396997, 67.5052873227, 1.55347440361, 'black']",
+                "['car', 0, 0, 1.789112708938543, 500.57959, 140.251007, 544.053162, 173.626129, 1.565566, 1.477557, 4.447604, -23.9937667811, -21.3524954801, 125.546054557, 1.60027458164, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

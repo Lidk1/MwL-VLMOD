@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_240_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : yellow-orange",
+                "place : left",
+                "distance : 70.7 m"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and located on the left side at a distance of approximately 70 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.3568480008662188, 0.0, 327.156189, 185.038696, 412.808716, 1.356226, 1.875435, 3.949992, -19.9313690232, -2.86849826534, 47.8241586835, -0.0380257186839, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_240_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.3568480008662188, 0.0, 327.156189, 185.038696, 412.808716, 1.356226, 1.875435, 3.949992, -19.9313690232, -2.86849826534, 47.8241586835, -0.0380257186839, 'yellow-orange']",
+                "['car', 1, 0, 2.668132991682794, 1825.270874, 183.052963, 1919.0, 259.202606, 1.760107, 1.89861, 4.052357, 26.6331343873, -7.85650399795, 63.4224987382, 3.0657031468, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_240_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.3568480008662188, 0.0, 327.156189, 185.038696, 412.808716, 1.356226, 1.875435, 3.949992, -19.9313690232, -2.86849826534, 47.8241586835, -0.0380257186839, 'yellow-orange']",
+                "['car', 1, 0, 2.668132991682794, 1825.270874, 183.052963, 1919.0, 259.202606, 1.760107, 1.89861, 4.052357, 26.6331343873, -7.85650399795, 63.4224987382, 3.0657031468, 'white']",
+                "['car', 0, 1, 2.682622116778232, 1707.051147, 192.174591, 1863.530517, 252.810486, 1.40589, 1.870736, 3.954445, 23.964551961, -8.35350536048, 66.0337215406, 3.03075483781, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

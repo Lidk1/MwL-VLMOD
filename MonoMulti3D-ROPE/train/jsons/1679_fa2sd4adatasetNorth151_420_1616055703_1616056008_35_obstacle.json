@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_35_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.664676470442428, 887.189087, 212.916519, 948.719849, 278.634888, 1.6984, 1.881115, 4.557045, -0.79877697016, -9.49392564892, 74.6929019478, 4.6539827298, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_35_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.578658089218693, 977.567688, 143.80687, 1017.782715, 177.473023, 1.587171, 1.78094, 4.230653, 3.28071150698, -21.2825963975, 126.348588849, 4.60461781333, 'white']",
+                "['car', 0, 0, -1.4366950234671843, 333.32254, 592.335144, 561.760986, 763.234985, 0.730354, 2.003709, 4.203754, -5.61092643436, 1.48138529839, 25.440162508, -1.65377357251, 'white']",
+                "['car', 0, 0, 4.558090755611975, 926.464966, 138.138809, 960.122437, 172.892303, 1.698642, 1.361828, 4.288586, 0.14786449009, -22.0590704647, 129.48532668, 4.55923269524, 'silver-grey']",
+                "['car', 2, 0, -1.2789922809627652, 0.0, 833.655823, 447.838928, 1079.0, 0.859339, 2.252104, 4.226627, -5.13856367062, 3.33916380228, 15.8884688882, -1.59178962141, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_35_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.614079949204583, 641.981995, 110.455696, 671.047608, 142.091263, 2.073026, 1.957146, 4.211241, -21.6240670197, -30.5144017016, 166.562471209, 1.48497648451, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

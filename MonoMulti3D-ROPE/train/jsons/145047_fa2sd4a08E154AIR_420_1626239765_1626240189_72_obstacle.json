@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_72_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, not occluded, and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.706574790230324, 370.486481, 185.278641, 418.81131, 220.854325, 1.292053, 1.636479, 4.226408, -28.1905771252, -15.033172086, 107.70093092, 1.4505694707, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_72_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "distance : 66.5 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately within 66.5 meters, are cars with a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.611689114074212, 748.945007, 409.784454, 883.394226, 575.442749, 1.712379, 1.713526, 4.375866, -2.55732915121, -0.0127968094875, 36.5603754153, 4.54185474988, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_72_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 155.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 155.7 meters and have a white appearance, are also characterized by a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.545691763364379, 1004.324341, 549.881897, 1184.724732, 769.64209, 1.438419, 1.53207, 4.434001, 1.54622546107, 2.0002958606, 27.8732721534, 4.60110837568, 'white']",
+                "['car', 0, 0, 1.635217222322841, 490.3172, 151.149246, 528.006104, 180.478744, 1.582157, 2.148038, 4.219803, -31.5713408677, -23.5325651616, 150.625289836, 1.42860638254, 'white']",
+                "['car', 0, 0, -1.4714626614579926, 681.752563, 159.970642, 717.280212, 195.65361, 1.542146, 1.445404, 4.234442, -14.8573058091, -18.1879752717, 121.243606366, -1.59339570199, 'white']",
+                "['car', 0, 1, 4.601510348213793, 818.320679, 171.614365, 857.052185, 207.353531, 1.383018, 1.430511, 4.206433, -6.59934249577, -16.0361806878, 110.492766188, 4.54185474988, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

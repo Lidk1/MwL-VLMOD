@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_227_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are not occluded, have a height ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.42890084058689215, 50.907536, 117.471268, 155.66512, 166.58403, 2.529832, 2.302624, 4.973432, -48.4639104882, -21.8791735297, 126.736139614, 0.0636582611845, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_227_obstacle.json",
+            "public_properties": [
+                "width : 0.9 to 1.3 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "distance : 142.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, facing me, approximately within 142.8 meters, and not occluded, have a width ranging from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7558990328081094, 507.168945, 156.720642, 549.878051, 204.695846, 1.853062, 1.108259, 4.591295, -19.5606895099, -16.3530779954, 103.982614945, 1.56995703678, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_227_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 20.6 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and are not occluded, are located approximately 20 meters away, with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.2935385023252632, 123.462532, 736.699524, 466.264687, 1002.476624, 0.725008, 1.735593, 4.45466, -5.59768729865, 2.76622324647, 19.6068890509, -1.5716362866, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

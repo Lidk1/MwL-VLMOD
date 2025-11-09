@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_282_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6740112487804752, 447.070618, 221.450851, 517.280213, 280.060485, 1.353556, 1.659321, 4.394582, -15.0744639847, -8.19151362523, 84.5619456433, 1.4975990382, 'black']",
+                "['car', 0, 0, 1.7081506870432845, 342.159058, 217.655304, 420.916901, 285.747314, 1.57284, 1.695337, 4.201249, -17.5540570799, -7.76428045926, 81.7642670889, 1.49666983704, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_282_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "distance : 56.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 56.7 meters, and have a white appearance, range in length from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 2, 0, 4.638580337660662, 748.425171, 852.546021, 1057.339966, 1079.0, 1.344465, 1.767385, 4.353305, -0.620856435577, 3.81751677562, 19.0184355443, 4.60594694743, 'white']",
+                "['car', 2, 0, -1.5366709223930852, 377.79306, 789.782288, 638.223144, 1074.045288, 0.69599, 1.719456, 4.31601, -3.4085572973, 2.87005993794, 20.6950109407, -1.69990966494, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62453_fa2sd4adatasetSouth151_420_1625822986_1625823745_282_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : white",
+                "objectName : car",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are white cars located in the top left of the scene, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6935215764437364, 534.529358, 219.886703, 605.105347, 282.153594, 1.432961, 1.580879, 4.350042, -12.2064798487, -8.01759739249, 83.3387710675, 1.54808748803, 'white']",
+                "['car', 0, 1, 1.6640684964352144, 478.30838, 203.33812, 533.493408, 255.866608, 1.377169, 1.43815, 4.279528, -15.8785865657, -9.78894191318, 93.5260842072, 1.49589499455, 'white']",
+                "['car', 0, 1, 1.6831937982282328, 570.963562, 204.496536, 627.444458, 254.221374, 1.287702, 1.426412, 4.201297, -12.6813032689, -9.81433809573, 93.2898610778, 1.54808748803, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

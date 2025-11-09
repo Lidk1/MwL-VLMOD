@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_41_obstacle.json",
+            "public_properties": [
+                "length : 3.2 to 3.6 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me, partially occluded, and have a white appearance, are approximately 3.2 to 3.6 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 4.349889207909775, 1743.963867, 170.932144, 1820.544067, 212.969269, 1.471353, 2.015862, 3.43965, 35.9026531433, -15.3813619093, 96.3929308951, 4.70643246603, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_41_obstacle.json",
+            "public_properties": [
+                "length : 3.3 to 3.7 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles which are side facing me and not occluded, have a length of approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.5197562023850275, 37.461689, 192.482712, 126.307087, 230.817185, 1.591817, 2.105186, 3.546885, -45.1652047344, -16.9696279734, 111.942850648, 3.13626492789, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_41_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "place : left",
+                "occlusion : partially occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles on the left, which are partially occluded and facing me, have a height of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7395734406091272, 406.043945, 327.331268, 496.588684, 417.91394, 1.435701, 1.313012, 4.201221, -12.1753895978, -4.00081819252, 52.126100049, 1.51011168009, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

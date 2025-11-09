@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_20_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 2, 1, 1.8517930324284464, 0.0, 211.895721, 32.617275, 278.048461, 1.37512, 1.332815, 4.308103, -27.478244318, -7.65980198752, 78.2050387785, 1.51390575854, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_20_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and partially occluded, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7462269405656075, 10.990864, 232.238907, 109.941258, 296.415344, 1.192079, 1.730038, 4.208591, -23.823632965, -6.76915545502, 73.5083511561, 1.43281449133, 'white']",
+                "['car', 0, 1, 1.7395627932611515, 74.774994, 234.484451, 188.739105, 317.526947, 1.445848, 1.865244, 4.247259, -19.8343679084, -5.68946927258, 66.5406927481, 1.44986952499, 'black']",
+                "['car', 0, 1, 1.7128824508404796, 155.922836, 271.830475, 276.17691, 353.921875, 1.194829, 1.884628, 4.214261, -16.0583348241, -4.43804992009, 59.9992512787, 1.45136946288, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_20_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "distance : 77.6 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, are facing me and are approximately within 77.6 meters, with an object name of car, and have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.7836687922974512, 0.0, 271.022644, 109.11795, 361.214783, 1.323848, 1.952581, 4.210664, -19.5366702968, -4.22212844492, 58.9275230447, 1.4635355622, 'silver-grey']",
+                "['car', 0, 1, 1.7395627932611515, 74.774994, 234.484451, 188.739105, 317.526947, 1.445848, 1.865244, 4.247259, -19.8343679084, -5.68946927258, 66.5406927481, 1.44986952499, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

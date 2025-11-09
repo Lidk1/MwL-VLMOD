@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_31_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5430729528404283, 685.439697, 780.697815, 910.104797, 1014.920776, 0.670423, 1.776409, 4.41555, -1.63224454362, 2.91796593564, 24.200314234, -1.61041820149, 'white']",
+                "['car', 2, 1, -1.3820345350747822, 183.287964, 850.712097, 511.045471, 1079.0, 1.018918, 1.709409, 4.2407, -4.9838487948, 3.6518671952, 21.9573427292, -1.60523151903, 'silver-grey']",
+                "['car', 0, 1, -1.557448855053545, 1029.741699, 193.277634, 1074.405639, 234.443207, 1.372368, 1.799356, 4.251357, 2.49863671554, -13.6966797207, 114.882891718, -1.53570285957, 'black']",
+                "['car', 0, 1, 4.64427496533353, 1037.119385, 768.490479, 1272.697022, 1023.207154, 0.862838, 1.724355, 4.333508, 1.31272709154, 2.96152495659, 23.9395859544, 4.69905509923, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_31_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.7 to 1.1 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.4981498159179456, 516.051086, 1043.607544, 834.103698, 1079.0, 1.012469, 1.591631, 3.839509, -1.80337171158, 4.33140422878, 16.7766630771, -1.60523151903, 'white']",
+                "['car', 0, 0, 0.4111525625742814, 0.0, 476.546906, 60.149952, 553.800538, 0.862296, 1.853179, 4.252555, -17.2465669137, -0.513979497455, 43.7987609536, 0.0360297928455, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247688_1621247839_31_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : silver-grey",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, partially occluded, and facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.3820345350747822, 183.287964, 850.712097, 511.045471, 1079.0, 1.018918, 1.709409, 4.2407, -4.9838487948, 3.6518671952, 21.9573427292, -1.60523151903, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

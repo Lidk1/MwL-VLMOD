@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_75_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 1.8 to 2.2 meters, are positioned at a distance of approximately 50 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.6253731981048976, 932.044189, 806.315369, 1232.313598, 1079.0, 1.002748, 1.818671, 4.556541, 0.664603928959, 3.21264170199, 20.5910660712, 4.65763832147, 'white']",
+                "['car', 0, 0, 2.910195654109665, 1073.33728, 325.203461, 1340.407959, 450.965271, 1.891255, 1.875584, 4.566902, 4.20418161497, -2.27236615198, 50.8038802229, 2.99276068599, 'black']",
+                "['car', 0, 0, 4.712011725130843, 812.440369, 216.43306, 875.028565, 278.868317, 1.616773, 1.975484, 4.270637, -4.33458510943, -9.15780529304, 89.8047629442, 4.66378239298, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_75_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me",
+                "appearance : red",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me, are red, not occluded, and identified as cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.712011725130843, 812.440369, 216.43306, 875.028565, 278.868317, 1.616773, 1.975484, 4.270637, -4.33458510943, -9.15780529304, 89.8047629442, 4.66378239298, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145414_fa2sd4a10W152AIR_420_1626161301_1626161686_75_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located in the center of the scene, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5190649739327031, 653.257751, 597.785706, 850.29187, 795.337647, 0.958406, 1.745561, 4.296531, -2.19875333451, 1.5885123247, 27.9369207193, -1.59760728015, 'white']",
+                "['car', 0, 0, 2.910195654109665, 1073.33728, 325.203461, 1340.407959, 450.965271, 1.891255, 1.875584, 4.566902, 4.20418161497, -2.27236615198, 50.8038802229, 2.99276068599, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_193_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top left",
+                "distance : 79.4 m"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are approximately within 79.4 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7989539313067477, 513.067749, 206.353668, 589.786377, 261.475311, 1.327612, 1.526613, 4.250571, -14.7621377011, -8.67789412332, 72.4352688891, 1.59790946433, 'black']",
+                "['car', 0, 0, 1.888574977344481, 300.201569, 213.854599, 385.323029, 267.32309, 1.254775, 1.370519, 4.247765, -21.5223441935, -8.44515060064, 71.9479478463, 1.59790946433, 'blue']",
+                "['car', 0, 0, 1.8463883829838308, 399.481354, 209.927689, 484.812927, 262.184754, 1.230084, 1.589399, 4.243151, -18.3087541256, -8.62411889174, 72.1606045783, 1.59790946433, 'white']",
+                "['car', 0, 0, 1.7611404803091388, 601.566956, 211.258881, 672.57544, 265.20163, 1.248005, 1.461175, 4.261625, -11.6787419871, -8.39008151666, 70.9107456391, 1.59790946433, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_193_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : white",
+                "distance : 108.6 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded white cars located approximately within 108.6 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7422484707807446, 646.714722, 193.415787, 712.443787, 244.545243, 1.349446, 1.586114, 4.24861, -11.3280672381, -9.87239411328, 77.9365836807, 1.59790946433, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_193_obstacle.json",
+            "public_properties": [
+                "length : 9.2 to 9.6 m",
+                "objectName : bus",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are buses and are not occluded, have lengths ranging from approximately 9.2 to 9.6 meters.",
+            "label_3": [
+                "['bus', 2, 0, 2.4424954309977807, 0.0, 294.913727, 100.253265, 667.845947, 2.762714, 2.986183, 9.2214, -16.3840359073, 0.355574224133, 28.8607395458, 1.92616999662, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

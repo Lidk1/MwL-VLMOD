@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_20_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars located at the top of the scene facing away from me, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.67545616027957, 1028.677979, 216.420502, 1079.22168, 260.151245, 1.266213, 1.737305, 4.2156, 2.28528410202, -11.4451433095, 103.408270756, 4.69755218949, 'silver-grey']",
+                "['car', 0, 1, 4.599781843603402, 1183.462891, 186.273636, 1229.165406, 226.29567, 1.420023, 1.526469, 4.176124, 9.35427208485, -14.7481958228, 120.959094463, 4.67696240437, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_20_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which have a height ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.601666851005807, 726.245972, 162.388733, 764.30243, 196.128327, 1.447182, 1.811892, 4.271167, -12.8129050661, -18.919483269, 143.289354077, 1.51248424691, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_20_obstacle.json",
+            "public_properties": [
+                "height : 0.3 to 0.7 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are cars that are approximately 0.3 to 0.7 meters in height.",
+            "label_3": [
+                "['car', 0, 0, -1.4832964123406729, 592.469543, 1032.789185, 944.847351, 1079.0, 0.456555, 1.806643, 4.305449, -1.27056412509, 3.89954621849, 17.3944729867, -1.55621104778, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

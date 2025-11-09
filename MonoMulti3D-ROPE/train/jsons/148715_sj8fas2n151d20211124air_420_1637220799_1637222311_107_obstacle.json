@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_107_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.54681139442537, 1225.692627, 74.741982, 1289.536987, 125.978959, 1.398987, 1.608704, 4.241236, 10.3139027054, -14.5331275049, 99.596162431, 4.65000080231, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_107_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles which are facing me and have a white appearance, whose lengths range from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7450274834213853, 408.313599, 64.221313, 467.562134, 115.591377, 1.559147, 1.476232, 4.309803, -20.7289692715, -16.101092749, 107.884346914, 1.55520027898, 'white']",
+                "['car', 0, 1, 1.7501224430616167, 392.34906, 72.688461, 453.914978, 128.571502, 1.5676, 1.366429, 4.377018, -19.8509970441, -14.5859418303, 100.547556736, 1.55520027898, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_107_obstacle.json",
+            "public_properties": [
+                "length : 4.8 to 5.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 4.8 to 5.2 meters.",
+            "label_3": [
+                "['car', 2, 0, 2.547921240939997, 0.0, 308.926056, 179.94371, 469.146454, 1.382107, 1.836883, 4.965948, -14.3553607627, -1.63304719677, 41.0470180072, 2.21148725515, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

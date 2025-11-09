@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_149_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : bottom",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles located at the bottom of the scene, which are partially occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.604834635639018, 1050.300659, 838.293091, 1318.018188, 1079.0, 1.211141, 1.678945, 4.249701, 1.44012466716, 3.77073032794, 22.3177759053, 4.66927344066, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_149_obstacle.json",
+            "public_properties": [
+                "height : 2.5 to 2.9 m",
+                "occlusion : partially occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and side facing me, have a height ranging from approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 1, 1, 2.747923418061381, 1709.221069, 306.197876, 1919.0, 484.226807, 2.651094, 2.726171, 11.906156, 19.1560899552, -1.81482913283, 49.4790935548, 3.1173079147, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_149_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing away from me, and located at the top, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.6589495074636815, 955.973022, 265.332947, 1015.293029, 319.332703, 1.131562, 1.508654, 4.198507, -0.218011468798, -7.35187047393, 80.5738188417, 4.65624377823, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

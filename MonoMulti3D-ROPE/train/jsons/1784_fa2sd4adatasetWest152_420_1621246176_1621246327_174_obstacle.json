@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_174_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars located at the top of the scene, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5512433086515551, 1010.043823, 150.620087, 1050.066772, 187.774475, 1.7574, 2.136769, 4.366876, 2.10640259725, -20.6751447205, 153.356042877, -1.53750879837, 'black']",
+                "['car', 0, 1, -1.563395717808496, 1039.240723, 173.601654, 1087.927735, 218.950378, 1.751084, 2.206607, 4.365987, 3.30381254349, -15.8710665275, 127.596275841, -1.53750879837, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_174_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 69.5 m",
+                "place : top left",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 69.5 meters away in the top left area, appear white and are identified as cars, have lengths ranging from about 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.751627271137966, 402.106659, 292.000488, 498.55957, 375.402984, 1.516377, 1.519635, 4.382897, -13.3029608826, -4.97079293006, 68.0261371039, 1.55850782788, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_174_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a black appearance, are approximately 1.2 to 1.6 meters in height.",
+            "label_3": [
+                "['car', 0, 0, -1.5221575768965419, 934.252136, 150.079056, 965.420593, 177.408615, 1.354708, 1.643031, 4.210215, -2.51438133549, -22.6470565951, 163.777444244, -1.53750879837, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

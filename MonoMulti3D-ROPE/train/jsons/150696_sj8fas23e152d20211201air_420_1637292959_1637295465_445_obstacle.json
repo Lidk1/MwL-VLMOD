@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_445_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.619139803775513, 753.707642, 177.152298, 809.037476, 228.116486, 1.488447, 1.897595, 4.514383, -8.23541138115, -11.8933187677, 86.7148999377, 1.52445267712, 'black']",
+                "['car', 0, 0, -0.04563626130152506, 1081.477905, 269.391083, 1271.296509, 352.387329, 1.471295, 1.85615, 4.267507, 4.27921898023, -4.29265865779, 50.6108230954, 0.0387145737652, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_445_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top left of the scene without any occlusion, have lengths ranging from approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.686404620858512, 560.673645, 193.306076, 620.228333, 241.319916, 1.327148, 1.690716, 4.539412, -15.521312901, -11.2129318339, 85.1682083398, 1.50613989251, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_445_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : car",
+                "appearance : red",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are red cars without any occlusion, have lengths ranging approximately from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.686404620858512, 560.673645, 193.306076, 620.228333, 241.319916, 1.327148, 1.690716, 4.539412, -15.521312901, -11.2129318339, 85.1682083398, 1.50613989251, 'red']",
+                "['car', 2, 0, 4.466890469074446, 1368.834473, 809.680908, 1738.558472, 1079.0, 1.083119, 1.810893, 4.479558, 4.37039310039, 3.83551297143, 17.76241516, 4.70814543477, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

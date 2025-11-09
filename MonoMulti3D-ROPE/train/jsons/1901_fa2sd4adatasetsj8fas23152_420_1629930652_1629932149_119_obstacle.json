@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_119_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : silver-grey",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and not occluded, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5287383666664027, 1051.336548, 186.264481, 1110.272949, 233.610077, 1.222468, 1.941755, 4.209357, 3.32562274807, -10.7170170766, 79.4482383028, -1.48690380241, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_119_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me and partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.6697631726076434, 1804.484741, 181.238388, 1919.0, 250.453278, 1.575207, 1.885733, 4.214409, 26.1450467406, -8.1098246023, 63.5499472736, 3.06006639557, 'yellow-orange']",
+                "['car', 1, 1, 2.7376310023720305, 1775.736694, 175.906555, 1919.0, 236.584747, 1.52276, 1.841166, 4.247196, 27.4511762437, -9.25416176183, 69.5235115807, 3.11368758688, 'yellow-orange']",
+                "['car', 1, 1, 2.716926884362203, 1817.845947, 191.630753, 1919.0, 269.138886, 1.705308, 1.897977, 4.249936, 25.4526921059, -7.25886424041, 60.632910296, 3.11437078084, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_119_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are white trucks, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.7231714951930754, 667.188354, 101.362572, 726.976745, 160.637665, 2.642159, 2.035639, 7.538017, -16.1747105209, -20.0987802271, 121.37228701, 1.59068683858, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

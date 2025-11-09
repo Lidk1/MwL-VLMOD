@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_40_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : white",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located at the bottom right of the scene, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.46466401035813, 1370.833496, 824.084717, 1669.913208, 1069.720337, 0.555958, 1.350321, 4.459278, 4.23846990801, 3.08850506006, 22.8108133907, 4.64837854758, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_40_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.46466401035813, 1370.833496, 824.084717, 1669.913208, 1069.720337, 0.555958, 1.350321, 4.459278, 4.23846990801, 3.08850506006, 22.8108133907, 4.64837854758, 'white']",
+                "['car', 0, 1, 4.647578433397253, 1045.085205, 752.427856, 1268.660522, 969.685302, 0.632472, 1.726799, 4.558146, 1.40755626473, 2.69725400593, 25.211109852, 4.70335132538, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245873_1621246024_40_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "appearance : white",
+                "distance : 133.4 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located approximately within 133.4 meters, have a height ranging from 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.647578433397253, 1045.085205, 752.427856, 1268.660522, 969.685302, 0.632472, 1.726799, 4.558146, 1.40755626473, 2.69725400593, 25.211109852, 4.70335132538, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

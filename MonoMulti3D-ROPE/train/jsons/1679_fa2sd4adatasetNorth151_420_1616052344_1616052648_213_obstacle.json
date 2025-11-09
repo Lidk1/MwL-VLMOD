@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_213_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "distance : 62.6 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and are not occluded, are located at a distance of approximately 60 meters, with heights ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.625287906403663, 981.247986, 633.702087, 1192.384522, 920.425415, 1.320643, 1.680724, 4.59552, 1.34834387743, 2.47670712543, 21.96662287, 4.68659247399, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_213_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "place : top",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars located at the top, appear black and are not occluded, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.701502877684087, 940.890686, 185.470093, 987.463257, 227.144776, 1.346237, 1.912614, 4.190495, 0.97240660151, -13.6204230385, 92.0932583928, 4.71206141891, 'black']",
+                "['car', 0, 0, -1.5412772943860817, 842.14093, 239.188705, 906.171509, 298.217865, 1.306031, 1.854877, 4.375618, -2.03475647019, -8.11425760172, 68.153580354, -1.57112388827, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_213_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "distance : 93.1 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 93 meters, have a width ranging from 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.616936055475821, 1108.846313, 159.179901, 1193.93164, 255.766922, 2.968982, 2.572949, 6.216989, 7.90946070631, -11.3727087718, 82.8968098792, 4.71206141891, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

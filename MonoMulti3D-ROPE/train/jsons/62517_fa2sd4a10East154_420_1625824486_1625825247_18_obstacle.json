@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_18_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side facing me, have a height ranging approximately between 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.29887616617316354, 0.0, 405.15744, 121.536423, 507.581634, 1.201468, 1.880193, 3.944571, -16.6688152024, -1.28345003197, 37.1491583396, -0.122895880986, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_18_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 65.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 65 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 0.1567083526004842, 316.561646, 367.482452, 598.259095, 500.549255, 1.663319, 2.201895, 4.234612, -8.40582633995, -1.39336461485, 36.7029415615, -0.0684321456635, 'white']",
+                "['car', 0, 0, 1.8090010727079369, 461.449188, 229.773376, 552.489136, 303.058624, 1.544393, 1.568441, 4.318526, -13.2834714194, -7.65118705969, 63.660887923, 1.60329276806, 'black']",
+                "['car', 0, 0, -1.5470769414025416, 1074.086182, 631.985474, 1258.629151, 842.288819, 0.676376, 1.68017, 4.334678, 2.10778909721, 1.81125595132, 22.1888250957, -1.45236786326, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_18_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : partially occluded",
+                "appearance : white",
+                "distance : 65.5 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, white in appearance, and located within approximately 65.5 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.12651010147519737, 222.188568, 350.944885, 449.041473, 443.460449, 1.15956, 1.802094, 3.93002, -12.1492981658, -2.63899640083, 42.2257824084, -0.406665216846, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

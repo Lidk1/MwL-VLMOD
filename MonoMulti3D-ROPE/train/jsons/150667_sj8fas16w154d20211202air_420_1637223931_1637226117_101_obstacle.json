@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_101_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a height ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.0089560881327144, 1000.124451, 179.085709, 1172.329224, 247.483475, 1.7576, 1.818533, 5.031353, 3.98242696156, -9.88149525746, 66.7528560792, 3.06854473302, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_101_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side-facing me, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.400333542075305, 104.783966, 197.368362, 281.852875, 254.72229, 1.406803, 1.888546, 4.618932, -22.9010912722, -9.54127307029, 65.7887832019, 3.06535216003, 'black']",
+                "['car', 0, 0, 2.9328449413121906, 1170.778076, 166.131851, 1318.181152, 225.009277, 1.669801, 1.971017, 4.58865, 9.77701079877, -11.6415154575, 73.9144243507, 3.06435622093, 'white']",
+                "['car', 0, 0, 3.1670251871419675, 654.601685, 187.583237, 810.625672, 249.541687, 1.559608, 1.840256, 4.615587, -6.71560120855, -9.75940176405, 66.3133999493, 3.06609862289, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637223931_1637226117_101_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "place : center",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, located in the center, and have a black appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 0, -1.4792368403630303, 528.922729, 596.151428, 765.919616, 831.5625, 0.834337, 1.786531, 4.284401, -2.77686827833, 1.42165163562, 20.6227098459, -1.61308278843, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_332_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 1, 0, 4.263866957215977, 0.0, 313.823761, 169.210922, 421.94632, 1.395631, 1.947439, 4.715891, -17.4960965202, -2.76926787519, 52.8836640326, 3.94436096906, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_332_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 122.6 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 122.6 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.707995706755977, 753.456543, 372.944183, 862.37207, 478.475891, 1.119397, 1.765271, 4.340439, -2.86102331535, -1.60098124852, 47.110484936, 4.64734012668, 'black']",
+                "['car', 0, 0, 4.676536880556981, 772.321899, 582.957092, 961.412048, 764.296447, 0.94057, 1.866409, 4.263466, -1.23723252808, 1.57272313675, 29.7436408593, 4.63496430742, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_332_obstacle.json",
+            "public_properties": [
+                "length : 3.2 to 3.6 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles which are facing me, have a black appearance, and are identified as cars, have a length of approximately 3.2 to 3.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.1049384743284603, 696.517395, 300.524048, 852.843811, 392.88617, 1.406096, 1.944323, 3.362087, -4.1912325592, -3.4545149024, 57.3622445949, 1.03200203531, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

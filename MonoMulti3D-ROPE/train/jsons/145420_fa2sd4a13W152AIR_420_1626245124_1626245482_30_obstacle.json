@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_30_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 3.8 to 4.2 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 4.389713162931641, 1702.546387, 182.967697, 1782.894165, 227.450271, 1.387777, 1.888359, 4.121034, 32.9413731138, -14.4965070385, 91.9995646389, 4.73355034732, 'black']",
+                "['car', 1, 0, -1.1202734814241955, 1697.932495, 436.642212, 1919.0, 592.26886, 1.340235, 1.881966, 3.981413, 12.7017283062, -0.423496843561, 31.9868064623, -0.742275881251, 'white']",
+                "['car', 0, 0, 0.04596306345576072, 971.192749, 100.985321, 1034.139526, 130.617096, 1.706752, 1.86118, 4.185242, 2.78959185316, -29.4979749783, 149.200016877, 0.0646578794492, 'white']",
+                "['car', 0, 0, 4.699143490983497, 919.346375, 143.376617, 959.784791, 180.381225, 1.344696, 1.843784, 4.103597, -1.08993034889, -18.2962842587, 103.257173491, 4.68858839021, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_30_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : yellow-orange",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "distance : 167.9 m"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars facing sideways towards me and located within approximately 167.9 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8312392219648244, 1427.485352, 237.525711, 1592.744873, 293.206848, 1.207687, 1.879475, 4.016627, 15.257808901, -7.85974469686, 60.8119776599, 3.07706605933, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_30_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are cars that are side-facing me and partially occluded, with a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.32347883496805635, 741.719238, 102.709709, 818.586242, 134.951614, 1.682223, 1.800604, 4.487821, -11.4819588149, -26.9396993897, 137.433053492, 0.240126573515, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

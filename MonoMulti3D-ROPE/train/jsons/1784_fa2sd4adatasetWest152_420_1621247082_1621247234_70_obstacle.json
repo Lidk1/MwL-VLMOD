@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_70_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded",
+                "distance : 67.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and are located approximately within 67.2 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.712302825873542, 801.087585, 358.430695, 899.510314, 445.536927, 1.161891, 1.909956, 4.200596, -2.88311295129, -2.83227957132, 56.1241755187, 4.66097769107, 'silver-grey']",
+                "['car', 0, 0, 4.5895940555927375, 1181.405273, 495.354889, 1373.805419, 647.531921, 1.19725, 2.083741, 4.484588, 3.8521260617, 0.465919778465, 38.1233621348, 4.69029598014, 'black']",
+                "['car', 0, 0, 4.699191841754807, 986.841553, 438.45285, 1116.276245, 566.645202, 1.264573, 1.938859, 4.316647, 0.904057443174, -0.534425695048, 43.6682802582, 4.71989172526, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_70_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are cars that are not occluded and have a black appearance, with heights ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.695735031349391, 910.539612, 174.214615, 950.241272, 208.791718, 1.355329, 1.834312, 4.153934, -2.99892647846, -16.9780856968, 132.877493253, 4.67316975428, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247082_1621247234_70_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 4.3 to 4.7 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 1.6419192339973354, 647.823425, 299.485565, 733.779113, 381.472107, 1.436375, 1.728603, 4.31315, -7.23423422552, -4.73617965556, 66.6108301741, 1.53373875676, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

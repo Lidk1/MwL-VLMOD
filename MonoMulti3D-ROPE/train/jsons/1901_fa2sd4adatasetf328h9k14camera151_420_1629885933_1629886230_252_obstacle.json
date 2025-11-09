@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629885933_1629886230_252_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and partially occluded, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.3853974643473617, 37.860268, 628.833496, 345.574349, 986.347656, 1.462827, 1.470437, 4.577867, -6.02456577768, 2.45906294252, 22.3114912951, -1.64912864569, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629885933_1629886230_252_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 86.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 86.3 meters and partially occluded, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.714821730312469, 343.10611, 195.308105, 416.86377, 256.606079, 1.396185, 1.54913, 4.25839, -17.5658549893, -8.80678705111, 84.0119647806, 1.50870361706, 'white']",
+                "['car', 0, 1, 1.7684132654213125, 177.974564, 258.901825, 285.099244, 342.635407, 1.311337, 1.461552, 4.256036, -16.2757666348, -4.80835088807, 62.0846923557, 1.51202841377, 'white']",
+                "['car', 0, 1, 1.7263562728295871, 304.222443, 211.37793, 388.155732, 278.373169, 1.355563, 1.566363, 4.280435, -16.8740809926, -7.46948193973, 76.2994542656, 1.50870361706, 'black']",
+                "['car', 0, 1, 1.786045670320326, 129.850815, 225.320862, 229.050965, 300.026703, 1.388143, 1.497964, 4.266694, -19.8484482452, -6.42441039078, 70.6129506474, 1.51202841377, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629885933_1629886230_252_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "distance : 73.6 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are black vans located approximately within 73.6 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.3150767932792211, 0.0, 914.963562, 253.738434, 1079.0, 1.744979, 1.835363, 4.458176, -5.42388955645, 4.31424880957, 16.0167909781, -1.64159367355, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

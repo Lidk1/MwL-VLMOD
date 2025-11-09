@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_2_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "distance : 20.3 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing away from me, are located approximately 20 meters away, are not occluded, and have a black appearance, with a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.624610945470291, 991.192627, 928.641296, 1299.920898, 1079.0, 1.047627, 1.828716, 3.742188, 0.993408896905, 4.31548313563, 15.5996988576, 4.68820635874, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_2_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.8 to 1.2 meters, are present in the scene.",
+            "label_3": [
+                "['car', 2, 0, 4.624610945470291, 991.192627, 928.641296, 1299.920898, 1079.0, 1.047627, 1.828716, 3.742188, 0.993408896905, 4.31548313563, 15.5996988576, 4.68820635874, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_2_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 20.3 m",
+                "objectName : car",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are cars located at the bottom of the scene and are not occluded, are positioned approximately within 20 meters. These vehicles, which have a width ranging from 1.6 to 2.0 meters, are clearly visible in the foreground.",
+            "label_3": [
+                "['car', 2, 0, 4.624610945470291, 991.192627, 928.641296, 1299.920898, 1079.0, 1.047627, 1.828716, 3.742188, 0.993408896905, 4.31548313563, 15.5996988576, 4.68820635874, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

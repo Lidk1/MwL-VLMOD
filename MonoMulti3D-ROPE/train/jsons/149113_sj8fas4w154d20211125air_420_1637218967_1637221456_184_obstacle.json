@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_184_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "place : top right",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located in the top right area, which are cars, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.809024104243009, 1878.313843, 135.672592, 1919.0, 163.606842, 1.208024, 1.888544, 3.822906, 47.0665300272, -17.730433375, 111.195471761, 3.20943478854, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_184_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located in the top right of the scene, which are not occluded, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, -0.2988863683201349, 1726.398804, 118.711151, 1839.520996, 158.374496, 1.687811, 1.877645, 4.720163, 38.0521050146, -17.1690067346, 106.187743331, 0.0452054739953, 'white']",
+                "['bus', 0, 0, -0.3463318793559393, 1716.314453, 126.633682, 1848.655273, 165.745697, 1.567877, 1.875023, 5.32158, 36.095569614, -15.9830884732, 100.793839439, -0.00244793372797, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_184_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['bus', 0, 0, -0.2988863683201349, 1726.398804, 118.711151, 1839.520996, 158.374496, 1.687811, 1.877645, 4.720163, 38.0521050146, -17.1690067346, 106.187743331, 0.0452054739953, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145044_fa2sd4a06W152AIR_420_1626155724_1626155908_1_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : no occluded",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded and located in the center of the scene, have a height ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3810480302892638, 587.844543, 599.78064, 778.382629, 769.690979, 0.694513, 1.364272, 4.242406, -3.16289537413, 1.61023263188, 24.7298934993, -1.50825507514, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145044_fa2sd4a06W152AIR_420_1626155724_1626155908_1_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles which are side facing me, whose heights range approximately from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.685696321231385, 410.868347, 466.46701, 771.297302, 606.91101, 1.053551, 1.934754, 4.710173, -5.37123161651, 0.155458583751, 31.2179692129, 2.5153088217, 'black']",
+                "['car', 1, 0, 0.36771074697881534, 0.0, 370.64212, 52.04166, 428.132721, 0.836544, 1.8361, 4.279882, -21.5607757175, -2.703099843, 44.9574574916, -0.0794692349847, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145044_fa2sd4a06W152AIR_420_1626155724_1626155908_1_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 44.5 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, appear black and are located within approximately 44.5 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.306683676993281, 303.446136, 807.017517, 695.517578, 1079.0, 1.054149, 1.913684, 4.266135, -3.50770925297, 3.54784841864, 17.1654948164, -1.50825507514, 'black']",
+                "['car', 2, 0, -1.1500044593203722, 0.0, 789.690918, 373.396851, 1079.0, 0.913641, 2.154499, 4.327118, -6.68088495339, 3.35031743504, 17.8439137868, -1.50825507514, 'black']",
+                "['car', 0, 0, 2.80738100801657, 792.508484, 410.654297, 1083.733276, 520.12439, 1.21719, 1.979313, 4.613745, -0.537693972086, -0.953732525808, 37.4677084938, 2.79303112952, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_269_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top left",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are partially occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8785594064893216, 238.266403, 235.787628, 329.337616, 295.793182, 1.378433, 1.483623, 4.19098, -20.6366921668, -8.2598700643, 68.9093786541, 1.58758358726, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_269_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "occlusion : no occluded",
+                "distance : 137.7 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 137.7 meters, and have a black appearance, have a width ranging from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7911910145900602, 1572.454346, 366.246338, 1832.792481, 459.64093, 1.405396, 2.160175, 4.334044, 15.1127147623, -2.22052804865, 43.6507306224, 3.12449354709, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_269_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : black",
+                "facing_direction : facing me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are black in appearance, facing me, and identified as vans, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.8019376159840177, 354.07782, 221.926559, 444.992096, 293.128601, 1.683005, 1.742245, 4.24434, -16.7549590545, -8.23356766112, 67.9934993691, 1.56033117943, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

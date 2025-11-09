@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_284_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : black",
+                "distance : 115.6 m"
+            ],
+            "public_description": "Vehicles, which are black cars located approximately within 115.6 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688013636190666, 920.495789, 269.168915, 998.067505, 347.384278, 1.603282, 1.980266, 4.350709, -0.920158181774, -6.12276005861, 74.5293906951, 4.67566801758, 'black']",
+                "['car', 0, 0, 1.6020572743103554, 673.829163, 257.206177, 749.183045, 331.323151, 1.60111, 1.94347, 4.28304, -7.87026715068, -6.79370423673, 77.7319767978, 1.50115236796, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_284_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "distance : 88.9 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 90 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.077727952742653, 1428.580933, 305.247803, 1611.9469, 391.704956, 1.414705, 1.583935, 5.03636, 12.4752809453, -4.49640480113, 65.6566327314, 4.26549755396, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_284_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5701818337990023, 946.093933, 165.15744, 978.456238, 196.544342, 1.333046, 1.649946, 4.282989, -1.5623940108, -18.898250776, 143.295274282, -1.58108472023, 'white']",
+                "['car', 0, 1, -1.5695878553832436, 934.164856, 233.220688, 986.903564, 282.628754, 1.180828, 1.642857, 4.300709, -1.01626412418, -9.13999143691, 88.3909971534, -1.58108472023, 'white']",
+                "['truck', 0, 1, 4.631204727681471, 1077.532837, 272.339874, 1156.52771, 350.461883, 1.385336, 1.581517, 6.332945, 3.26184827234, -6.05349681241, 73.3121290781, 4.67566801758, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

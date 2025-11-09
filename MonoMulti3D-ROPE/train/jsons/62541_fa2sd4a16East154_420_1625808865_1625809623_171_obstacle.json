@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_171_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, whose lengths range from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.588957060529392, 591.821533, 127.044617, 644.386535, 171.504013, 1.58776, 2.206956, 4.115354, -15.1508420897, -17.7721271898, 98.3547177995, 1.43611557913, 'white']",
+                "['car', 0, 1, 1.5617903233162258, 724.74292, 128.966553, 773.713318, 174.284638, 1.575568, 2.059292, 4.122971, -9.04626160714, -17.2124249198, 95.8690455645, 1.46770828664, 'white']",
+                "['car', 0, 0, 1.5850084270299558, 649.518188, 124.322243, 701.637084, 174.946152, 1.810788, 2.17347, 4.100675, -12.3434913167, -17.3335695366, 96.6998336116, 1.45804752534, 'black']",
+                "['car', 0, 0, 1.9355107053945326, 0.0, 476.803436, 53.120651, 714.351074, 1.466509, 2.365499, 4.296045, -12.215881845, 0.697239611389, 24.9302817635, 1.47989363606, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_171_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "distance : 30.1 m",
+                "facing_direction : facing away from me",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are cars located approximately 30 meters away from me, are facing away from me and positioned in the center, with widths ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.554980832538962, 847.029785, 603.463501, 1036.622558, 801.8396, 0.629705, 1.685365, 4.219115, -0.09013563111, 1.28780851576, 21.5480287229, -1.55916381867, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62541_fa2sd4a16East154_420_1625808865_1625809623_171_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : truck",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are trucks and are not occluded, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.3721983690279482, 1544.342529, 314.454834, 1796.426391, 604.812195, 2.390303, 1.789038, 6.127328, 9.40793349337, -0.5667886328, 28.5679074572, -1.05406572531, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

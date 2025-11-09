@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_283_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "distance : 153.0 m",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars located at the top and facing away from me at a distance of approximately 150 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.63577389361325, 1196.299316, 200.39238, 1248.062011, 242.064911, 1.327877, 1.744841, 4.210249, 9.22235788376, -12.958458257, 111.056653123, 4.71862571655, 'silver-grey']",
+                "['car', 0, 0, -1.5503797573827163, 869.639771, 220.42511, 925.051209, 279.034699, 1.609946, 1.808279, 4.239676, -3.25137056778, -9.93789913924, 95.1429348275, -1.58454000035, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_283_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top",
+                "facing_direction : facing me",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top, facing me, partially occluded, and identified as cars, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7764069861897565, 710.280457, 241.202545, 774.899292, 300.021545, 1.421937, 1.171601, 4.232884, -7.83674459267, -8.48104082482, 86.9233601401, 1.6864931303, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_283_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : bottom right",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the bottom right of the scene, are white cars facing away from me, with a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.401396227519279, 1461.750244, 1035.078979, 1919.0, 1079.0, 0.774599, 2.069374, 4.322122, 4.54291812229, 4.30470985486, 17.8026936636, 4.65124562228, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

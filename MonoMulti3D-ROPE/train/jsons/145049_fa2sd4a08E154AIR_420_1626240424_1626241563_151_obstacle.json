@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles on the right side of the scene, which are not occluded and have a width ranging from approximately 1.6 to 2.0 meters, are clearly visible.",
+            "label_3": [
+                "['car', 0, 0, -0.20124938365701953, 1383.254028, 309.446564, 1645.077514, 434.824127, 1.862871, 1.822482, 4.620347, 10.530468636, -2.19504949046, 42.5162446027, 0.0415455620056, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : top right",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars located in the top right of the scene and are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.68470042937187, 1791.689575, 287.38147, 1919.0, 386.533081, 1.564741, 1.842116, 3.758369, 19.7089239984, -3.3279475174, 46.4267006592, 3.08616190609, 'red']",
+                "['car', 0, 1, 2.750296372807261, 1633.759766, 279.20755, 1836.009156, 368.21878, 1.479567, 1.833544, 3.839317, 17.2083751559, -3.90030463846, 49.2946941468, 3.08616190609, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145049_fa2sd4a08E154AIR_420_1626240424_1626241563_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : red",
+                "distance : 52.4 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are red cars partially occluded and located within approximately 52.4 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.68470042937187, 1791.689575, 287.38147, 1919.0, 386.533081, 1.564741, 1.842116, 3.758369, 19.7089239984, -3.3279475174, 46.4267006592, 3.08616190609, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

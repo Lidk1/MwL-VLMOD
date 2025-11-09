@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_68_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "occlusion : partially occluded",
+                "place : top",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located at the top of the scene, are identified as trucks, with heights ranging approximately from 2.8 to 3.2 meters.",
+            "label_3": [
+                "['truck', 0, 1, 4.681831751712978, 973.617981, 71.385872, 1007.3396, 117.606438, 3.032992, 2.354991, 6.071601, 2.15274270035, -34.1865986642, 167.908536724, 4.69465197397, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_68_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned on the top of the scene, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6137513167294821, 830.471802, 140.460083, 867.119263, 175.696304, 1.277765, 1.562032, 4.233404, -5.38593587373, -18.5927151552, 103.76305787, 1.56189175533, 'white']",
+                "['car', 0, 1, 2.545720125874627, 923.935486, 229.579422, 1093.877319, 300.657928, 1.390829, 2.129521, 3.978538, 1.2390760631, -7.38956628563, 57.9088595827, 2.56711386472, 'blue']",
+                "['car', 0, 0, 1.6373733799374568, 819.799866, 147.865341, 861.43042, 190.137161, 1.413201, 1.537234, 4.220762, -5.28606150274, -16.458788943, 95.0104096183, 1.58179402387, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_68_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 2.2 to 2.6 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.936959337851406, 806.484741, 103.277924, 905.888183, 149.709595, 2.281445, 2.463017, 5.242435, -6.05647283972, -23.5116787955, 124.038883977, 2.88817087373, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

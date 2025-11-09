@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_194_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing away from me, and have a black appearance, are approximately 1.2 to 1.6 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 4.649866569764939, 955.765442, 276.68811, 1020.956909, 343.590332, 1.20935, 1.494978, 4.291252, 1.25868745268, -5.95518838825, 59.0972431129, 4.67116193165, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_194_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "distance : 131.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 131.0 meters and not occluded, have a height ranging from 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.335544327100118, 131.3452, 736.249939, 467.248825, 1003.251709, 0.764126, 1.861639, 4.249734, -5.51615777278, 2.76799592997, 19.4404724822, -1.61202337553, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_194_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing away from me",
+                "distance : 40.7 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing away from me and located within approximately 40 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5579664522254144, 765.868164, 352.184662, 873.734497, 496.015503, 1.780169, 1.858543, 4.528486, -2.19551977324, -1.68187566077, 40.5753911936, -1.61202337553, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

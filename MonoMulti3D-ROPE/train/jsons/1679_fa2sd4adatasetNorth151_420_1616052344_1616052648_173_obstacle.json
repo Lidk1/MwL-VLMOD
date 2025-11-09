@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_173_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.9165429032213654, 58.813759, 246.548904, 173.423782, 321.663787, 1.503925, 1.364199, 4.999553, -23.481033838, -6.89284893698, 62.5324708009, 1.55733267272, 'white']",
+                "['car', 0, 1, 4.650368761473127, 920.504272, 152.254639, 952.712158, 182.112076, 1.303045, 1.518896, 4.239876, -0.232177935142, -20.0708879488, 120.533264501, 4.64844250776, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_173_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "distance : 75.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, are located approximately within 75 meters and are not occluded, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.908914533833082, 207.01944, 246.858276, 301.710022, 313.233368, 1.404843, 1.25494, 4.220874, -20.0821954451, -7.24830169741, 64.2047913736, 1.60577146431, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_173_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.650368761473127, 920.504272, 152.254639, 952.712158, 182.112076, 1.303045, 1.518896, 4.239876, -0.232177935142, -20.0708879488, 120.533264501, 4.64844250776, 'black']",
+                "['car', 0, 0, 4.658642701161101, 936.48822, 173.115204, 975.43518, 210.833939, 1.348186, 1.572586, 4.290156, 0.69306579935, -15.617961286, 100.984612229, 4.66550567665, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

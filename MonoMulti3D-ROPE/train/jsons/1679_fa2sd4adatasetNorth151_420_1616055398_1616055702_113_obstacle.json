@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_113_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and white in appearance, have a height ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.83053482115192, 1383.019409, 301.309967, 1756.650146, 452.973602, 2.46478, 2.529579, 6.59521, 12.4766883566, -2.40481607352, 43.9659401549, 3.10704597872, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_113_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top left",
+                "appearance : black",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, have a black appearance, are identified as cars, and are partially occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.726024247541458, 469.691528, 199.628098, 527.585876, 244.496094, 1.269229, 1.476411, 4.257263, -16.7948379528, -11.7295709531, 83.2633120119, 1.52698736143, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_113_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 45.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 45 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.0141550930367305, 883.608459, 347.664642, 1137.135864, 452.933593, 1.534893, 2.148888, 4.662119, 1.30542636216, -2.32142713899, 42.5769798367, 3.04480587049, 'black']",
+                "['car', 0, 0, 0.049817063022649294, 444.353424, 373.098785, 732.964905, 497.624359, 1.655996, 1.898396, 4.805807, -6.07465869761, -1.38389824767, 38.3292694138, -0.107361797818, 'black']",
+                "['van', 1, 0, 0.27182131642432344, 0.0, 352.000183, 206.422043, 470.600342, 1.701597, 1.952113, 3.515059, -15.580078119, -1.88499742791, 40.3049228846, -0.0970412701715, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244207_1621244359_113_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "place : top",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and are partially occluded, have lengths ranging from approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6618714723586858, 700.616272, 249.369995, 759.084106, 299.42453, 1.012506, 1.260226, 4.594236, -7.58574559, -7.8532742282, 80.0345094132, 1.56737283702, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244207_1621244359_113_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "place : center",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars located in the center and facing away from me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.632268363757715, 1023.72168, 620.424622, 1191.020508, 784.328919, 0.819253, 1.579732, 4.42258, 1.26517104671, 1.72919039438, 32.0251566929, 4.67175336911, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244207_1621244359_113_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, facing me, and have a yellow-orange appearance, are approximately 1.1 to 1.5 meters in width.",
+            "label_3": [
+                "['car', 2, 1, 2.096678241282989, 0.0, 289.497681, 112.992386, 370.795166, 1.530205, 1.263109, 4.252315, -23.9704382985, -5.2154900589, 70.0143358574, 1.76682158221, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

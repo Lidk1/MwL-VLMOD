@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_263_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.40778565587694, 314.741943, 725.414063, 587.898193, 982.876709, 0.958573, 1.635446, 4.518038, -4.71115292086, 2.7313826043, 24.6901450604, -1.59633029336, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_263_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6490713487566102, 693.185608, 234.835678, 766.669861, 312.522217, 1.863059, 1.826055, 4.315412, -7.82739822705, -7.7374661071, 82.7436135068, 1.5547538081, 'white']",
+                "['car', 0, 0, 1.660291301070094, 656.458374, 291.994293, 740.023437, 374.625854, 1.491357, 1.624128, 4.318617, -7.15767873215, -4.95347980186, 67.5692051682, 1.5547538081, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_263_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, are white cars that have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.660291301070094, 656.458374, 291.994293, 740.023437, 374.625854, 1.491357, 1.624128, 4.318617, -7.15767873215, -4.95347980186, 67.5692051682, 1.5547538081, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

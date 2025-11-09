@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_187_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6610387685107533, 662.409119, 285.974213, 742.971924, 367.34018, 1.510015, 1.587578, 4.257592, -7.17241403598, -5.19814288464, 68.7309164632, 1.55706013077, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_187_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "distance : 25.2 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located approximately within 25.2 meters, and partially occluded, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5376777247564322, 709.526367, 753.316956, 921.329773, 972.819642, 0.68075, 1.739213, 4.362201, -1.51829937408, 2.71983285867, 25.0028254812, -1.59832835925, 'white']",
+                "['van', 2, 1, 4.4772637085309075, 1403.541138, 799.624451, 1796.440552, 1079.0, 1.643976, 1.784097, 4.652547, 4.42092526104, 3.81433802684, 20.9892939931, 4.68485694793, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_187_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.513240303576999, 567.774292, 1036.22876, 903.059082, 1079.0, 0.750589, 1.875718, 4.31755, -1.52998465311, 4.29890070813, 17.9377764165, -1.59832835925, 'white']",
+                "['car', 0, 1, -1.5376777247564322, 709.526367, 753.316956, 921.329773, 972.819642, 0.68075, 1.739213, 4.362201, -1.51829937408, 2.71983285867, 25.0028254812, -1.59832835925, 'white']",
+                "['car', 0, 0, 1.6610387685107533, 662.409119, 285.974213, 742.971924, 367.34018, 1.510015, 1.587578, 4.257592, -7.17241403598, -5.19814288464, 68.7309164632, 1.55706013077, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

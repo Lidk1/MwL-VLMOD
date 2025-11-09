@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_70_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are black in appearance, partially occluded, and located on the right side, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.819301212693231, 1773.960938, 314.127625, 1919.0, 408.490845, 1.590684, 1.927784, 4.584224, 19.5058009116, -3.12657464561, 58.3193839592, 3.14207004685, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_70_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "appearance : black",
+                "distance : 61.6 m"
+            ],
+            "public_description": "Vehicles, which are black cars facing sideways towards me and located approximately within 61.6 meters, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.819301212693231, 1773.960938, 314.127625, 1919.0, 408.490845, 1.590684, 1.927784, 4.584224, 19.5058009116, -3.12657464561, 58.3193839592, 3.14207004685, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_70_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "distance : 61.6 m",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans located approximately within 61.6 meters and are not occluded, have lengths ranging from 4.6 to 5.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.901889148230441, 1524.038086, 311.267731, 1783.390259, 418.738343, 1.729261, 2.00154, 4.611976, 13.5413289135, -2.78757001057, 55.2913927276, 3.14207004685, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

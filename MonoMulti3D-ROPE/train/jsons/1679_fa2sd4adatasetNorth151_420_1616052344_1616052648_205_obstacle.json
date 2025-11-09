@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_205_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.684765885570229, 929.646179, 142.372467, 962.782348, 174.594818, 1.523096, 1.806369, 4.342691, 0.31336257217, -21.5554759593, 127.055646017, 4.68723222175, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_205_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.74682906891697, 344.085602, 222.622757, 433.429138, 297.027893, 1.733203, 1.841801, 4.470296, -17.0054328287, -8.10323508081, 67.6758678429, 1.50064827648, 'white']",
+                "['car', 0, 0, 1.6936848065015748, 482.12146, 156.448425, 525.386658, 190.769394, 1.399118, 1.61876, 4.281292, -22.4446159442, -18.3258327813, 112.454821757, 1.49668557743, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_205_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 137.7 m",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are approximately 137.7 meters away and facing me, are cars with a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6688329044752843, 431.069611, 244.538437, 517.620423, 306.507691, 1.292653, 2.058995, 4.270881, -13.8404201881, -7.55035114816, 65.1756533374, 1.45958560013, 'black']",
+                "['car', 0, 0, 1.6936848065015748, 482.12146, 156.448425, 525.386658, 190.769394, 1.399118, 1.61876, 4.281292, -22.4446159442, -18.3258327813, 112.454821757, 1.49668557743, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

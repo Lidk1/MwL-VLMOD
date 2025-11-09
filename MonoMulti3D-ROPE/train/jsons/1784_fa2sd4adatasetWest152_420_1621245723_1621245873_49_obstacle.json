@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_49_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : center",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located near the center of the scene and are partially occluded, have heights ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.4174270360644663, 788.179688, 369.457428, 903.098389, 463.194122, 1.207471, 1.620848, 4.26811, -2.84745395618, -2.443452068, 54.4558252627, -1.46966870268, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_49_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : silver-grey",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and located on the left, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.3212106340530266, 155.522278, 474.34613, 480.02536, 592.219299, 1.316489, 1.881776, 4.240947, -9.94842655184, 0.0170712175625, 40.9994423849, 0.0831635215674, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245723_1621245873_49_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "objectName : van",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded and are identified as vans located in the center of the scene, have lengths ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 0.007896656695226423, 814.584412, 440.119843, 1108.487183, 577.818116, 1.680544, 1.885715, 4.30396, -0.451965610934, -0.159113400875, 41.6193676274, -0.00296241857117, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

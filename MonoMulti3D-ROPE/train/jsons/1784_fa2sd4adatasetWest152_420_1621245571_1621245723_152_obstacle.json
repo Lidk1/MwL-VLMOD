@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_152_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and partially occluded, have a height ranging from approximately 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.538983526066991, 1317.435669, 735.525024, 1577.814209, 971.120483, 0.892658, 1.616437, 4.355775, 4.10211154655, 2.78720283216, 25.5614114502, 4.69810739116, 'white']",
+                "['car', 2, 1, -1.5058280853976571, 624.563538, 876.837036, 893.046143, 1079.0, 0.802016, 1.742962, 4.217484, -1.67875490551, 3.56546816288, 21.1387068804, -1.58507791602, 'white']",
+                "['car', 0, 1, 4.665293785332048, 986.168518, 727.273315, 1196.629394, 941.419189, 0.844695, 1.782768, 4.08486, 0.858093813112, 2.6611500021, 26.1411627899, 4.69810739116, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_152_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, whose heights range from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.7200325528942515, 471.098846, 266.565857, 554.426574, 327.977448, 1.274398, 1.671153, 4.265969, -13.5256880296, -6.90573180814, 78.0813868133, 1.54850916503, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_152_obstacle.json",
+            "public_properties": [
+                "length : 9.4 to 9.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 9.4 to 9.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.6228948124103677, 632.468689, 207.470505, 764.956238, 383.418335, 3.196935, 2.603231, 9.572044, -6.96229040617, -5.01633163014, 66.8310417364, 1.5190917615, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

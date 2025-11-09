@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_136_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "distance : 103.2 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, are located at a distance of approximately 100 meters and are partially occluded, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7695275523410117, 222.806702, 211.474243, 305.345185, 268.509857, 1.316766, 1.638786, 4.221318, -23.2791607524, -8.61626808962, 85.7727348845, 1.50450652017, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_136_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "distance : 46.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, are located approximately within 46.3 meters, and their widths range from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6195913351266613, 199.168854, 362.302673, 484.980469, 493.372314, 1.484655, 1.784912, 4.124885, -10.8945506745, -1.29842758803, 44.9367948367, 2.38173896665, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629894103_1629895097_136_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me and not occluded, have a height of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.0616406042146362, 1041.514404, 304.219086, 1245.203125, 391.314179, 1.501965, 1.836509, 4.242844, 2.67649572582, -3.56525440087, 60.232619858, 3.10604737559, 'white']",
+                "['car', 0, 0, 2.8995941016826854, 499.652985, 321.181763, 752.271058, 422.230439, 1.510263, 1.820588, 4.465278, -7.50824004853, -2.64096382849, 53.1459618353, 2.75924707228, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

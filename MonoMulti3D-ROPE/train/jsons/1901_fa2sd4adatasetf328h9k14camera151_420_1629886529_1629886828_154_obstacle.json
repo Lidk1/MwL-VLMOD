@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_154_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded, white in appearance, facing away from me, and located at the top, have a height ranging from approximately 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.636832187859492, 846.393921, 287.554718, 937.008911, 364.443329, 1.060739, 1.620441, 4.120527, -1.50365419444, -4.15695465608, 59.0025886003, 4.6113531566, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_154_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "distance : 97.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and located within approximately 97.3 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.6669799801443705, 836.131348, 228.451508, 909.957154, 295.042572, 1.26, 1.755771, 4.137968, -2.34088642393, -6.75660841128, 73.0839687144, 4.63496083243, 'white']",
+                "['car', 0, 1, 4.580891185988788, 934.124023, 184.87619, 1001.454528, 231.085281, 1.140251, 1.745255, 4.057916, 0.205355952735, -10.508016206, 92.9724136052, 4.58309996611, 'black']",
+                "['car', 0, 1, 1.7542141094771582, 206.320877, 200.99678, 291.422455, 261.020538, 1.298847, 1.628239, 4.156783, -20.7508109911, -8.37173912241, 80.9606733006, 1.50330803705, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_154_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.693715711483434, 689.45752, 242.003204, 776.832276, 360.553955, 1.88797, 1.746379, 4.531209, -4.88500683377, -4.26993071038, 59.1768417137, 4.6113531566, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

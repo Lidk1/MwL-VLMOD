@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_77_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "distance : 62.0 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 62.0 meters, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.12848470891336883, 0.0, 429.048737, 71.94603, 513.605957, 0.899385, 1.801649, 4.240323, -18.6793488047, -1.35369511567, 48.873227873, -0.493552737779, 'white']",
+                "['car', 0, 1, -1.5054595807296038, 704.528198, 753.851624, 923.409973, 974.774231, 0.735389, 1.675225, 4.238904, -1.52244334694, 2.75176842273, 24.9210689353, -1.56647436421, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_77_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "objectName : car",
+                "distance : 62.0 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and partially occluded, are located approximately within 62.0 meters, with heights ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.0001206002499157, 826.373352, 328.140045, 976.112427, 404.313629, 1.150578, 1.280213, 4.224749, -1.99611741939, -3.9368429499, 61.7994003586, -1.0324093226, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243444_1621243597_77_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "appearance : silver-grey",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are silver-grey cars located in the top left of the scene, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7333581272510674, 505.724487, 313.886108, 594.571045, 382.537353, 1.102563, 1.37919, 4.238105, -10.4123704375, -4.61315931159, 65.2510816228, 1.57511834387, 'silver-grey']",
+                "['car', 0, 1, 1.8106190351334885, 276.031769, 298.995117, 379.179993, 380.673401, 1.449923, 1.405435, 4.241182, -16.0300461328, -4.75896341334, 66.8048969849, 1.57511834387, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

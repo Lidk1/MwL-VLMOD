@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_162_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "distance : 53.8 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and identified as cars within approximately 53.8 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6502305888189777, 589.728821, 374.194366, 854.763001, 477.514221, 1.209147, 1.925624, 4.109256, -5.08556395488, -1.58504136088, 47.8344697845, 2.54431257489, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_162_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded cars, have heights ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7817665051912317, 261.734528, 174.972336, 324.776734, 218.781082, 1.313042, 1.476284, 4.358613, -28.1911985726, -12.5865525478, 107.981758603, 1.52639298468, 'black']",
+                "['car', 0, 1, 2.951821408949467, 809.252502, 339.862701, 1041.711547, 428.634643, 1.379582, 1.827813, 4.212874, -1.82330957701, -2.51359079969, 53.8325381595, 2.91796432366, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_162_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 53.8 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 53.8 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6502305888189777, 589.728821, 374.194366, 854.763001, 477.514221, 1.209147, 1.925624, 4.109256, -5.08556395488, -1.58504136088, 47.8344697845, 2.54431257489, 'white']",
+                "['car', 0, 0, -1.5394800136868394, 635.207703, 750.572876, 864.619324, 997.373535, 0.720914, 1.703904, 4.254158, -2.13933086706, 2.70713031629, 22.8765381576, -1.63272519794, 'white']",
+                "['car', 0, 0, 4.600538003851542, 1037.804199, 790.803955, 1300.948242, 1033.601196, 0.611621, 1.639983, 4.246861, 1.12693590498, 2.91236098323, 22.5551296589, 4.65046010924, 'silver-grey']",
+                "['car', 0, 0, 4.613877138441753, 1571.937622, 757.974548, 1847.796143, 1019.195556, 0.730685, 1.756914, 4.416584, 5.67872775538, 2.85538731593, 23.2870802195, 4.85306626507, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

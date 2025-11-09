@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_185_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 42.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 42.5 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5170173128751088, 699.013733, 793.897827, 924.220703, 1034.523193, 0.721915, 1.657135, 4.171759, -1.44208359092, 2.98917642038, 23.3930270383, -1.57858527501, 'silver-grey']",
+                "['car', 2, 1, 4.6311829324454665, 1044.340576, 854.038269, 1285.562256, 1079.0, 0.952724, 1.570869, 4.121156, 1.28541273367, 3.60805343128, 22.0844171761, 4.6893218504, 'white']",
+                "['car', 0, 1, 4.511565071979955, 1346.61792, 819.359436, 1663.493652, 1076.458984, 0.613682, 1.660982, 4.622684, 4.1109980189, 3.12659506777, 22.8829950777, 4.6893218504, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_185_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : bottom",
+                "distance : 124.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located at the bottom of the scene, which are approximately within 124.6 meters and not occluded, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5253051182905886, 616.753906, 1030.492554, 951.05133, 1079.0, 0.873601, 1.839127, 4.19452, -1.19809272805, 4.27815905332, 17.4481333097, -1.59386345678, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244510_1621244663_185_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "place : bottom",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and are partially occluded, have a height ranging from approximately 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5170173128751088, 699.013733, 793.897827, 924.220703, 1034.523193, 0.721915, 1.657135, 4.171759, -1.44208359092, 2.98917642038, 23.3930270383, -1.57858527501, 'silver-grey']",
+                "['car', 2, 1, 4.6311829324454665, 1044.340576, 854.038269, 1285.562256, 1079.0, 0.952724, 1.570869, 4.121156, 1.28541273367, 3.60805343128, 22.0844171761, 4.6893218504, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

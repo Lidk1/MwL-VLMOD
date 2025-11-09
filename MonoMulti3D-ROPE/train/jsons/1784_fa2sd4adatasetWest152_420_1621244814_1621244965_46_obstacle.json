@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244814_1621244965_46_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : top",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars located on the top and partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6545452827316922, 728.794739, 222.010849, 791.054566, 280.348816, 1.570631, 1.731671, 4.23874, -7.85492052479, -9.73979823141, 93.6270525414, 1.57084544636, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244814_1621244965_46_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 79.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 80 meters, have heights ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5418928143535808, 664.225281, 274.851288, 743.786682, 357.742584, 1.625681, 1.896012, 4.244031, -7.49648445655, -5.64400191769, 71.5928195634, 1.43756299855, 'black']",
+                "['car', 0, 0, 0.28954116861097523, 772.790649, 286.750183, 961.322326, 370.941376, 1.715464, 1.844088, 4.296047, -3.08481540875, -5.0088304994, 68.4340480494, 0.244494461027, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244814_1621244965_46_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.62194943568348, 1036.517944, 1016.589294, 1410.902221, 1079.0, 0.984706, 1.92032, 4.533335, 1.3121884406, 4.36717163953, 17.5892289589, 4.69641331594, 'white']",
+                "['car', 0, 1, 4.526176868432915, 1335.950439, 744.032654, 1626.834106, 984.845886, 0.802336, 1.740041, 4.638722, 4.31658022473, 2.78850727373, 25.1109600279, 4.69641331594, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

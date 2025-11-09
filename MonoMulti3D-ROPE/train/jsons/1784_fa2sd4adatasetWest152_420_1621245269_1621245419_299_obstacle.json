@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_299_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : black",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are black in appearance and facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.2014457787938433, 846.643616, 298.491974, 968.782959, 367.905884, 1.209134, 1.650097, 4.247759, -2.08503195719, -5.24168498957, 69.3287906879, -1.23151126321, 'black']",
+                "['car', 2, 1, -1.4157574473000254, 241.050858, 824.038696, 531.699296, 1079.0, 1.02789, 1.612112, 4.246821, -4.79645394926, 3.48748894844, 22.4565190846, -1.6261840687, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_299_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me",
+                "distance : 69.6 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing me and are approximately within 69.6 meters, appear white and have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.706708939602205, 522.364136, 271.391602, 619.965515, 374.707673, 2.004183, 1.758509, 4.21548, -10.291221349, -4.96401167599, 67.8287120016, 1.55613367555, 'white']",
+                "['car', 0, 0, 2.404512686677964, 18.685329, 549.305542, 363.587184, 712.264282, 1.114133, 1.862445, 3.870964, -9.98419091753, 1.13933543865, 34.7368162688, 2.12463316332, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245269_1621245419_299_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : silver-grey",
+                "occlusion : no occluded",
+                "distance : 68.3 m"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, are not occluded and are located within approximately 68.3 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 0, 3.1673147560722072, 829.007507, 371.122009, 1065.468383, 495.987365, 1.839179, 2.148413, 4.103538, -0.770757761702, -1.5351380144, 49.2391756198, 3.15166269023, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

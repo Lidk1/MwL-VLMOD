@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_147_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles which are side facing me, have a width ranging from approximately 2.4 to 2.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, -0.29092431542027775, 1674.522461, 115.330872, 1836.556152, 168.112931, 2.250444, 2.550789, 6.884579, 36.8383969568, -16.8263281854, 106.670408174, 0.0416000599442, 'white']",
+                "['truck', 0, 0, 2.826880722084267, 1619.934448, 83.227791, 1724.609375, 126.629692, 2.57658, 2.648406, 6.011646, 44.9642206609, -25.6026227071, 146.115272651, 3.12541513485, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_147_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "distance : 106.2 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, and located within approximately 100 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.729583696746889, 618.41687, 204.650116, 691.368103, 257.0354, 1.261225, 1.724008, 4.222357, -11.4099539213, -8.86313705339, 72.8809777575, 1.57428826723, 'black']",
+                "['car', 0, 1, 1.6904855682819668, 716.167664, 158.445755, 769.06897, 198.126404, 1.347674, 1.794073, 4.259585, -11.2462166298, -14.038352429, 96.3495377212, 1.57428826723, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_147_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 2.1 to 2.5 meters in height.",
+            "label_3": [
+                "['bus', 0, 0, -0.3227857032350387, 1683.655273, 128.670471, 1874.394043, 189.71643, 2.399686, 2.876931, 7.456407, 35.2644821653, -14.7403401087, 99.123169101, 0.0190150677361, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

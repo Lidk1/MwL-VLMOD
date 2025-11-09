@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_15_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 67.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 67 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.9536218877865035, 1340.193359, 298.760712, 1538.04602, 378.599793, 1.452941, 1.720072, 4.052413, 10.3403700534, -3.88697510626, 61.6231437075, 3.11987316805, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_15_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.9536218877865035, 1340.193359, 298.760712, 1538.04602, 378.599793, 1.452941, 1.720072, 4.052413, 10.3403700534, -3.88697510626, 61.6231437075, 3.11987316805, 'white']",
+                "['car', 0, 0, 1.6915785238463228, 447.93689, 223.046951, 518.273011, 279.263305, 1.281398, 1.587218, 4.442771, -15.0547742011, -8.22073832755, 84.6086509351, 1.51548725437, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_15_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : facing away from me",
+                "objectName : van",
+                "distance : 135.2 m"
+            ],
+            "public_description": "Vehicles, which are vans facing away from me and located approximately within 135 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.543199353357825, 714.969299, 148.077972, 750.375915, 190.968673, 1.721856, 1.586558, 4.462328, -11.7077220521, -16.8279846228, 133.587383837, -1.63061692006, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

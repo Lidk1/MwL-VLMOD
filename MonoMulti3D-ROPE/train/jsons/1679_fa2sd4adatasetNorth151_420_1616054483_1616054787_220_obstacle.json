@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_220_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "appearance : blue",
+                "distance : 140.5 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear blue, and are located within approximately 140 meters, have a width ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.789178414952759, 335.35968, 202.034485, 405.576111, 258.701416, 1.569938, 1.497158, 4.244068, -20.5328684458, -10.6618390046, 78.9508016555, 1.53474320657, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_220_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.555577546387816, 932.852234, 140.718781, 968.89032, 176.312104, 1.686952, 2.002357, 4.29205, 0.60981481058, -21.2103446626, 125.568837937, -1.5507211662, 'dark-brown']",
+                "['car', 0, 1, 1.658066092912698, 651.765869, 140.852142, 686.686279, 175.327285, 1.604122, 1.562324, 4.247816, -15.3664416942, -20.9941614455, 123.971005689, 1.53474320657, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054483_1616054787_220_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 126.7 m",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are located approximately 126.7 meters away in the bottom left area, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3442124301506106, 134.360596, 708.369995, 449.149659, 973.539184, 0.86931, 1.795458, 4.285238, -5.80559173275, 2.66482441235, 20.1745606401, -1.62440971791, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

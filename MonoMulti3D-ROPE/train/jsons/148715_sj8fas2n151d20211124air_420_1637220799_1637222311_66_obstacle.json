@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_66_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance, not occluded, and identified as cars, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.577476120237484, 401.073578, 337.362701, 553.515381, 468.416961, 0.999734, 1.550285, 4.311855, -7.12390435926, -1.5502055197, 39.7912174654, 4.40032088525, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_66_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.577476120237484, 401.073578, 337.362701, 553.515381, 468.416961, 0.999734, 1.550285, 4.311855, -7.12390435926, -1.5502055197, 39.7912174654, 4.40032088525, 'black']",
+                "['car', 2, 0, -1.2903997244754275, 0.0, 840.906433, 340.927368, 1079.0, 1.177086, 2.00084, 4.27471, -5.56122482574, 3.5932312832, 18.0807375581, -1.58879361107, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_66_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 61.0 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 60 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.9074272319205803, 0.0, 261.106689, 236.814331, 377.388183, 1.421005, 1.810613, 4.404998, -15.0404287412, -3.0881792878, 47.8903658827, 3.60312215737, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

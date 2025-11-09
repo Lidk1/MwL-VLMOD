@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_470_obstacle.json",
+            "public_properties": [
+                "length : 3.7 to 4.1 m",
+                "place : right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles on the right side of the road, which are not occluded and have a length of approximately 3.7 to 4.1 meters, are clearly visible.",
+            "label_3": [
+                "['car', 0, 0, -0.270145695823619, 1224.509644, 413.874115, 1437.973633, 502.831635, 1.364907, 1.912248, 3.951117, 7.55048587259, -1.36534548329, 45.0014679833, -0.103910954492, 'red']",
+                "['van', 0, 0, -0.3433399725600355, 1527.815308, 432.30835, 1777.476685, 549.631409, 1.688541, 1.869646, 3.914335, 12.6417921616, -0.427613680994, 40.2072680623, -0.0387108876488, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_470_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.7019452623514253, 1808.483887, 318.914093, 1919.0, 381.505066, 1.541469, 1.860722, 4.091459, 28.0682357956, -5.29212481816, 66.0625838278, 3.10370868885, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_470_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 20.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 20.8 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.3846247793255246, 168.428864, 850.19104, 507.406922, 1079.0, 1.197256, 1.935346, 4.211295, -5.15879283537, 4.14015175906, 18.6711631483, -1.65419672251, 'white']",
+                "['car', 2, 0, 4.659455152234123, 699.441772, 854.862, 955.365234, 1079.0, 1.048282, 1.85291, 4.396199, -1.24339726066, 4.01398518414, 18.210223923, 4.59128079379, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

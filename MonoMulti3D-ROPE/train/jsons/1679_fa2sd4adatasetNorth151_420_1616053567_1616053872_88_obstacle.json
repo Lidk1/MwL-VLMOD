@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_88_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "distance : 105.2 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 105 meters, have widths ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7543888177254259, 477.606567, 195.68103, 537.772766, 241.575973, 1.343811, 1.497313, 4.200226, -16.7095584203, -12.0120210548, 84.5827244354, 1.55934738857, 'white']",
+                "['car', 0, 0, 1.8910751535637147, 165.851044, 258.323242, 265.309143, 324.234863, 1.300303, 1.324515, 4.264534, -20.4112795044, -6.70258980088, 61.7670151998, 1.57191644918, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_88_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "distance : 137.7 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear white and are located within approximately 137.7 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.5834634461275785, 1204.859497, 172.819168, 1254.174438, 206.399383, 1.210025, 1.750375, 4.264484, 13.5980462923, -16.1267912095, 103.071129043, 4.71463468646, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_88_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "objectName : truck",
+                "place : top left",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are trucks located at the top left of the scene, are side-facing me and not occluded, with widths ranging from approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, 3.5123275255755075, 50.435909, 117.601776, 153.729748, 169.080017, 2.640671, 2.686146, 4.757004, -48.6160323188, -21.7972122508, 126.983391703, 3.14668945974, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

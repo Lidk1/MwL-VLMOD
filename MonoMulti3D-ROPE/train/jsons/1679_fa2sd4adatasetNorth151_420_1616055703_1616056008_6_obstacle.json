@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_6_obstacle.json",
+            "public_properties": [
+                "length : 6.0 to 6.4 m",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing me and have a white appearance, are approximately 6.0 to 6.4 meters in length.",
+            "label_3": [
+                "['truck', 0, 1, 1.7858098010061765, 447.906036, 125.15329, 506.719604, 188.658035, 2.717421, 1.555411, 6.212137, -23.678945764, -18.4253947345, 112.116264772, 1.5776686493, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_6_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "objectName : car",
+                "distance : 50.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are located within approximately 50 meters, are not occluded and have a height ranging from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.289945377820063, 1597.342896, 526.585388, 1844.004029, 670.287414, 0.828149, 1.485589, 4.421413, 10.6284767657, 0.737482062934, 30.1813524827, 4.62853762456, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_6_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "distance : 84.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black in appearance and partially occluded, are located within approximately 84.5 meters, and their widths range from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7597342633489024, 447.378387, 194.936096, 519.784912, 244.200409, 1.388451, 1.815539, 4.29147, -16.9669652286, -11.4814076534, 81.397326409, 1.55423068312, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_132_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 54.7 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars that are partially occluded and have a black appearance, are located at a distance of approximately 54.7 meters, and their lengths range from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8118301194075517, 593.291016, 352.109589, 748.12555, 526.736634, 1.616856, 1.228978, 4.465909, -4.23044565584, -1.34847564422, 32.2709942054, 1.68148213017, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_132_obstacle.json",
+            "public_properties": [
+                "length : 5.1 to 5.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 5.1 to 5.5 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.441244804378915, 799.5177, 108.74131, 894.562073, 153.713882, 2.141138, 2.04267, 5.309972, -6.4883884549, -23.1533227847, 123.038248281, 2.38855888004, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_132_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top right",
+                "appearance : black",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the top right of the scene, appear black, are partially occluded, and are facing away from me, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.412509451106023, 1727.90918, 159.371719, 1803.695801, 201.199279, 1.311203, 1.709266, 4.308595, 33.8691443882, -15.496291277, 91.8587777705, 4.76575321806, 'black']",
+                "['car', 0, 1, 4.385776013678146, 1794.171265, 148.922409, 1870.674927, 186.975891, 1.195171, 1.630367, 4.319617, 36.9105597343, -16.142135228, 92.4181943826, 4.76575321806, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

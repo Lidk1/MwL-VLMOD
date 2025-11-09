@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62534_fa2sd4a16North153_420_1625809619_1625810159_152_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 4.499226785429889, 1325.759644, 605.679016, 1578.096192, 879.032226, 1.433784, 1.398138, 4.463755, 4.26231307957, 2.22550698746, 26.3296543594, 4.65971712149, 'white']",
+                "['van', 0, 1, 1.7959120634429973, 437.372986, 217.617065, 523.790466, 299.353637, 1.99131, 1.533269, 4.51845, -15.277476195, -7.55405270739, 83.2051203933, 1.61432249246, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62534_fa2sd4a16North153_420_1625809619_1625810159_152_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are not occluded and located in the top right of the scene, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.907917145235772, 1551.719604, 298.944336, 1776.951416, 383.113373, 1.575847, 1.894121, 4.496739, 14.9472279922, -3.82026005358, 61.7283130302, 3.14548970569, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62534_fa2sd4a16North153_420_1625809619_1625810159_152_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "distance : 87.6 m"
+            ],
+            "public_description": "Vehicles which are facing me and located at a distance of approximately 87.6 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.89901538495417, 111.254562, 246.58551, 197.976394, 301.940307, 1.256549, 1.152508, 4.248498, -25.1852279792, -7.50140054036, 83.5522389276, 1.60624634034, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

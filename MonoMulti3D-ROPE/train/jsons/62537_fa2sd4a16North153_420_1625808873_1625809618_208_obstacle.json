@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_208_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : black",
+                "distance : 88.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance, are located at a distance of approximately 88 meters and are not occluded, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.4249562897061345, 1402.951294, 948.080261, 1902.062134, 1079.0, 0.943324, 1.886405, 4.887088, 4.22821614615, 4.10541070717, 18.6782730897, 4.64757512227, 'black']",
+                "['car', 0, 0, -1.4208197091253552, 243.499802, 580.000732, 504.803635, 806.387024, 1.217487, 1.889773, 4.439009, -6.13538098642, 1.77914050688, 28.1238619182, -1.63561018491, 'black']",
+                "['car', 0, 0, -1.5034159076472704, 482.490814, 725.866882, 737.123962, 975.942199, 0.870987, 1.829548, 4.257631, -3.138933687, 2.65925741558, 23.6063752775, -1.63561018491, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_208_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.628005601435236, 594.389038, 185.927155, 646.031494, 226.73491, 1.381347, 1.877997, 4.838018, -15.7462466967, -13.4780837742, 117.84242124, 1.49517123338, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_208_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles located at the bottom of the scene, which have a length ranging approximately from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.650667843945534, 887.944153, 676.739929, 1094.675781, 889.578918, 0.743923, 1.634947, 4.649535, -0.080248329464, 2.2394658414, 25.9473958284, 4.64757512227, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

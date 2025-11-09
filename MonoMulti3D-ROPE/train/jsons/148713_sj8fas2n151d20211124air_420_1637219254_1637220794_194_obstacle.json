@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_194_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "place : top left",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are not occluded and are identified as cars, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7578625700873702, 377.467102, 125.759331, 452.12207, 184.025681, 1.171278, 1.280419, 4.259619, -15.8945837212, -10.0879634902, 79.3362509881, 1.56013575571, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_194_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : white",
+                "distance : 96.7 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded white cars located approximately within 96.7 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 1, 1.9296959518588956, 0.0, 194.319, 39.871296, 280.66333, 1.235146, 1.84262, 4.194455, -21.6353381093, -5.7255141124, 59.4045577566, 1.58042428286, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_194_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 2, 1, 1.9046033823227086, 0.0, 126.39872, 100.856148, 205.943299, 1.633445, 1.906952, 4.226056, -25.5583255929, -9.13092711691, 76.058769573, 1.58042428286, 'black']",
+                "['car', 0, 1, 1.9228545935577366, 67.808228, 71.006966, 131.262894, 114.188301, 1.281551, 0.887443, 4.289433, -34.1924261702, -16.2690280749, 108.713813193, 1.6181325289, 'black']",
+                "['car', 0, 1, 1.7717822666633298, 336.950317, 89.081886, 411.844848, 154.838699, 1.617069, 1.437322, 4.342855, -19.1035952631, -12.1440903813, 88.9100226467, 1.56013575571, 'black']",
+                "['car', 0, 1, 1.7485012254291028, 406.975891, 111.372757, 476.945373, 163.145981, 1.144059, 1.374222, 4.206705, -16.4324726929, -11.5368075649, 86.2029626129, 1.56013575571, 'black']",
+                "['car', 0, 1, 1.771534160579566, 292.944092, 82.488686, 358.762085, 131.829804, 1.335432, 1.429447, 4.278137, -23.2697874611, -14.3999904488, 100.027348143, 1.54296531385, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

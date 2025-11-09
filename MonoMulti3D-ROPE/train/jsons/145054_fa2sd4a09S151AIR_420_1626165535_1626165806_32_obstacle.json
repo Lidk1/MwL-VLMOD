@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145054_fa2sd4a09S151AIR_420_1626165535_1626165806_32_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a black appearance, and are identified as cars, have lengths ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.641484984141483, 1112.614868, 649.009705, 1324.216186, 871.866639, 0.785059, 1.742491, 4.372612, 2.35741275725, 2.03214558661, 21.7025580894, 4.74968448969, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145054_fa2sd4a09S151AIR_420_1626165535_1626165806_32_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "objectName : van",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, appear white, are identified as vans, and are not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.648570391257565, 609.973755, 190.905319, 669.308289, 263.348694, 2.267658, 1.867969, 4.43981, -12.6731413346, -11.3847248831, 83.9051650279, 1.49866225831, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145054_fa2sd4a09S151AIR_420_1626165535_1626165806_32_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, are cars that are not occluded and have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.616381806732111, 684.609131, 215.552002, 738.411255, 261.931549, 1.335959, 1.847349, 4.206707, -9.92203330505, -11.4233334184, 83.8956504316, 1.49866225831, 'white']",
+                "['car', 0, 0, 1.6788345465347922, 543.598877, 212.38208, 600.925842, 257.689484, 1.333033, 1.734504, 4.289995, -15.6145348532, -11.8248323682, 85.7246597875, 1.49866225831, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]
