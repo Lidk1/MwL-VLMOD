@@ -1,9 +1,10 @@
+# -*- coding: utf-8 -*-
 """
-VLMOD 基础库：
-- 数据解析（Object3D、JSON 读取）
-- 文本约束解析（颜色/方位/对象/数值范围/关系）
-- 规则匹配与可选的 KAN 排序器
-- 文本约束监督评分器（TextConstraintScorer）与训练函数
+VLMOD core library:
+- Data parsing (Object3D, JSON loaders)
+- Text constraint parsing (colors/places/objects/numeric ranges/relations)
+- Rule-based matching and optional KAN scorer
+- Supervised text-aware scorer (TextConstraintScorer) and training
 """
 
 import torch
@@ -419,26 +420,20 @@ def load_json_annotation(json_path: str) -> Dict[str, Any]:
 # -----------------------------
 
 _COLOR_MAP = {
-    # English
     "black": "black", "white": "white", "red": "red", "silver-grey": "silver-grey",
     "silver": "silver-grey", "grey": "silver-grey", "gray": "silver-grey",
-    # Chinese
-    "黑色": "black", "白色": "white", "红色": "red", "银灰色": "silver-grey", "灰色": "silver-grey"
+    "\u9ed1\u8272": "black", "\u767d\u8272": "white", "\u7ea2\u8272": "red", "\u94f6\u7070\u8272": "silver-grey", "\u7070\u8272": "silver-grey"
 }
 
 _PLACE_TOKENS = {
-    # English
     "left": "left", "right": "right", "top": "top", "bottom": "bottom",
     "top left": "top-left", "top-right": "top-right", "bottom-left": "bottom-left", "bottom-right": "bottom-right",
-    # Chinese
-    "左": "left", "右": "right", "上": "top", "下": "bottom", "左上": "top-left", "右上": "top-right", "左下": "bottom-left", "右下": "bottom-right"
+    "\u5de6": "left", "\u53f3": "right", "\u4e0a": "top", "\u4e0b": "bottom", "\u5de6\u4e0a": "top-left", "\u53f3\u4e0a": "top-right", "\u5de6\u4e0b": "bottom-left", "\u53f3\u4e0b": "bottom-right"
 }
 
 _OBJECT_NAME_MAP = {
-    # English
     "car": "car", "van": "van", "truck": "truck", "bus": "bus",
-    # Chinese (common)
-    "汽车": "car", "货车": "truck", "面包车": "van", "巴士": "bus"
+    "\u6c7d\u8f66": "car", "\u8d27\u8f66": "truck", "\u9762\u5305\u8f66": "van", "\u5df4\u58eb": "bus"
 }
 
 
@@ -468,28 +463,26 @@ def extract_constraints(text: str) -> Dict[str, Any]:
         if k in t:
             constraints["objects"].add(_OBJECT_NAME_MAP[k])
 
-    # Relations: very simple detection
     relations = []
-    if ("left of" in t) or ("左侧" in t) or ("左边" in t):
+    if ("left of" in t) or ("\u5de6\u4fa7" in t) or ("\u5de6\u8fb9" in t):
         relations.append("left-of")
-    if ("right of" in t) or ("右侧" in t) or ("右边" in t):
+    if ("right of" in t) or ("\u53f3\u4fa7" in t) or ("\u53f3\u8fb9" in t):
         relations.append("right-of")
     constraints["relations"] = relations
 
-    # Numeric ranges: length/width/height (e.g., "length: 4.1 to 4.5 m", "4.1到4.5米长")
+    # Numeric ranges: length/width/height (e.g., "length: 4.1 to 4.5 m", "4.1��4.5�׳�")
     range_patterns = [
-        (r"(length|长度)\s*[:：]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|到)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|米)", "length"),
-        (r"(width|宽度)\s*[:：]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|到)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|米)", "width"),
-        (r"(height|高度)\s*[:：]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|到)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|米)", "height"),
-        # Generic: "X to Y m" + qualifier word
-        (r"([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|到)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|米)\s*(长|宽|高|long|wide|tall)?", None),
+        (r"(length|\u957f\u5ea6)\s*[:\uff1a]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|\u5230)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|\u7c73)", "length"),
+        (r"(width|\u5bbd\u5ea6)\s*[:\uff1a]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|\u5230)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|\u7c73)", "width"),
+        (r"(height|\u9ad8\u5ea6)\s*[:\uff1a]?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|\u5230)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|\u7c73)", "height"),
+        (r"([0-9]+(?:\.[0-9]+)?)\s*(?:to|-|~|\u5230)\s*([0-9]+(?:\.[0-9]+)?)\s*(m|\u7c73)\s*(\u957f|\u5bbd|\u9ad8|long|wide|tall)?", None),
     ]
     for pat, key in range_patterns:
         for m in re.finditer(pat, t):
             if key is None:
                 low = float(m.group(1)); high = float(m.group(2))
                 qual = (m.group(4) or "").lower()
-                qmap = {"长": "length", "long": "length", "宽": "width", "wide": "width", "高": "height", "tall": "height"}
+                qmap = {"\u957f": "length", "long": "length", "\u5bbd": "width", "wide": "width", "\u9ad8": "height", "tall": "height"}
                 dim_key = qmap.get(qual)
                 if dim_key:
                     constraints["dims_ranges"][dim_key] = (low, high)
@@ -497,17 +490,17 @@ def extract_constraints(text: str) -> Dict[str, Any]:
                 low = float(m.group(2)); high = float(m.group(3))
                 constraints["dims_ranges"][key] = (low, high)
 
-    # Distance: e.g., "distance: 107.4 m", "距离107米", "about 100 m away"
+    # Distance: e.g., "distance: 107.4 m", "����107��", "about 100 m away"
     dist_patterns = [
-        r"distance\s*[:：]?\s*([0-9]+(?:\.[0-9]+)?)\s*m",
-        r"距离\s*([0-9]+(?:\.[0-9]+)?)\s*米",
-        r"([0-9]+(?:\.[0-9]+)?)\s*m\s*(away|远|处)",
+        r"distance\s*[:\uff1a]?\s*([0-9]+(?:\.[0-9]+)?)\s*m",
+        r"\u8ddd\u79bb\s*([0-9]+(?:\.[0-9]+)?)\s*\u7c73",
+        r"([0-9]+(?:\.[0-9]+)?)\s*m\s*(away|\u8fdc|\u5904)",
     ]
     for pat in dist_patterns:
         dm = re.search(pat, t)
         if dm:
             d = float(dm.group(1))
-            tol = max(5.0, 0.1 * d)  # ±10% or ±5m
+            tol = max(5.0, 0.1 * d)  # ��10% or ��5m
             constraints["distance_range"] = (d - tol, d + tol)
             break
     return constraints
@@ -961,3 +954,46 @@ def ground_from_json_precise(json_path: str, query: str, model_path: str) -> Dic
         "query": query,
         "matches": [dict(score=s, **o.as_output()) for s, o in ranked]
     }
+
+
+def evaluate_text_scorer(
+    json_root: str,
+    model_path: str,
+    file_limit: Optional[int] = None,
+    topks: Tuple[int, int] = (1, 5),
+) -> Dict[str, Any]:
+    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    scorer = load_text_scorer(model_path, device=str(dev))
+    files = [f for f in os.listdir(json_root) if f.endswith("_obstacle.json")]
+    if file_limit:
+        files = files[:file_limit]
+    total = 0
+    hit1 = 0
+    hit5 = 0
+    for fname in files:
+        bundle = load_json_annotation(os.path.join(json_root, fname))
+        anns = bundle["annotations"]
+        scene_objs = _collect_scene_objects(anns)
+        if not scene_objs:
+            continue
+        all_set = {_obj_key(o): o for o in scene_objs}
+        for ann in anns:
+            pos_objs = ann["objects"]
+            if not pos_objs:
+                continue
+            text_src = ann.get("public_description", "") or ann.get("text", "")
+            constraints = extract_constraints(text_src)
+            ranked = rank_with_text_scorer(scene_objs, constraints, scorer)
+            pos_keys = {_obj_key(o) for o in pos_objs}
+            total += 1
+            if ranked:
+                top1_key = _obj_key(ranked[0][1])
+                if top1_key in pos_keys:
+                    hit1 += 1
+                k = min(topks[1], len(ranked))
+                topk_keys = {_obj_key(ranked[i][1]) for i in range(k)}
+                if topk_keys & pos_keys:
+                    hit5 += 1
+    acc1 = (hit1 / total) if total else 0.0
+    acc5 = (hit5 / total) if total else 0.0
+    return {"total": total, "top1_acc": acc1, "top5_acc": acc5}
